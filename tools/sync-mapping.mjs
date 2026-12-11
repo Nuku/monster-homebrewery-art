@@ -56,45 +56,42 @@ for (const actor of actors) {
 
   if (foundPortrait || foundToken) {
     const prev = prevPackMap[actor.id] || {};
-    const entry = {};
+    const prevToken = prev.token && typeof prev.token === "object" ? prev.token : {};
+    const prevRing = prevToken.ring && typeof prevToken.ring === "object" ? prevToken.ring : {};
+    const prevSubject = prevRing.subject && typeof prevRing.subject === "object" ? prevRing.subject : {};
+    const meta = readTokenMeta(tokenRel);
+    const subjectScale = meta?.subjectScale ?? prevSubject.scale ?? prevToken.texture?.scaleX ?? prevToken.scale ?? 2;
 
-    if (foundPortrait) {
-      entry.actor = foundPortrait;
-    } else if (foundToken) {
-      // Fallback: use token image as portrait if only token exists
-      entry.actor = foundToken;
-    }
+    const actorPath = foundPortrait || foundToken;
+    const tokenPath = foundToken || foundPortrait;
 
-    if (foundToken) {
-      // Preserve custom scale / randomImg / ring settings if already configured,
-      // and default to Paizo-style Foundry v13/v14 Dynamic Token Ring metadata.
-      const prevToken = prev.token && typeof prev.token === "object" ? prev.token : {};
-      const prevRing = prevToken.ring && typeof prevToken.ring === "object" ? prevToken.ring : {};
-      const prevSubject = prevRing.subject && typeof prevRing.subject === "object" ? prevRing.subject : {};
-      const meta = readTokenMeta(tokenRel);
-      const subjectScale = meta?.subjectScale ?? prevSubject.scale ?? prevToken.scale ?? 1.75;
-
-      entry.token = {
-        ...prevToken,
-        img: foundToken,
-        scale: subjectScale,
+    // Foundry V12-V14 native `compendiumArtMappings` PrototypeToken schema
+    // (matches official `pf2e-tokens-bestiaries` and `pf2e-tokens-monster-core-2`).
+    nextPackMap[actor.id] = {
+      actor: actorPath,
+      token: {
+        randomImg: typeof prevToken.randomImg === "boolean" ? prevToken.randomImg : false,
+        texture: {
+          src: tokenPath,
+          scaleX: subjectScale,
+          scaleY: subjectScale,
+        },
         ring: {
-          enabled: prevRing.enabled ?? true,
-          colors: prevRing.colors ?? { ring: null, background: null },
-          effects: prevRing.effects ?? 1,
-          ...prevRing,
+          enabled: prevRing.enabled ?? Boolean(foundToken),
           subject: {
-            ...prevSubject,
+            texture: tokenPath,
             scale: subjectScale,
-            texture: foundToken,
           },
         },
-      };
-    } else if (foundPortrait) {
-      entry.token = foundPortrait;
-    }
+        flags: {
+          pf2e: {
+            linkToActorSize: true,
+            autoscale: false,
+          },
+        },
+      },
+    };
 
-    nextPackMap[actor.id] = entry;
     mappedCount += 1;
     folderStats[folder].mapped += 1;
   }

@@ -51,13 +51,9 @@ https://github.com/Nuku/monster-homebrewery-art/releases/latest/download/module.
 
 ## How It Works
 
-PF2e's built-in declarative `flags.<module-id>["pf2e-art"]` loader only resolves packs in the `pf2e.*` namespace, while `ActorPF2e` looks up `game.pf2e.system.moduleArt.map.get("Compendium.<pack>.Actor.<id>")` for **any** pack.
+This module uses **Foundry VTT V12–V14's native `compendiumArtMappings`** and **`tokenRingSubjectMappings`** flags in `module.json` (matching the official *Pathfinder Tokens: Bestiaries* and *Monster Core 2* packs), with [`art-mapping.json`](art-mapping.json) formatted as direct `PrototypeToken` partials (`token.texture.{src, scaleX, scaleY}`, `token.ring.subject.{texture, scale}`, `token.randomImg`, and `token.flags.pf2e`).
 
-[`scripts/art-mapping.mjs`](scripts/art-mapping.mjs) bridges that gap by:
-1. Loading [`art-mapping.json`](art-mapping.json) on `ready`.
-2. Injecting each mapped actor into `game.pf2e.system.moduleArt.map` under `Compendium.monster-homebrewery.creatures.Actor.<id>` with Paizo-style `prototypeToken.ring` metadata (`ring.enabled: true`, `ring.subject.scale`, `ring.subject.texture`, `texture.scaleX/Y`, and `flags.pf2e.autoscale: false`).
-3. Updating the compendium `index` entry's `img` so portraits appear in the Compendium sidebar.
-4. Wrapping `game.pf2e.system.moduleArt.refresh()` so mappings survive any PF2e art refresh.
+[`scripts/art-mapping.mjs`](scripts/art-mapping.mjs) also mirrors the same entries into `game.pf2e.system.moduleArt.map` and wraps `moduleArt.refresh()` as a belt-and-suspenders fallback for PF2e's `ActorPF2e._initializeSource`.
 
 ---
 

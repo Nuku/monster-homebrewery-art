@@ -4,8 +4,9 @@ const DEFAULT_MAPPING_PATH = `modules/${MODULE_ID}/art-mapping.json`;
 let refreshWrapped = false;
 
 /**
- * Convert a mapping entry into the ActorArtPartial shape expected by PF2e's
- * `game.pf2e.system.moduleArt.map` (merged onto compendium actors via `mergeObject`).
+ * Convert a Foundry `compendiumArtMappings` entry into the ActorArtPartial shape
+ * expected by PF2e's `game.pf2e.system.moduleArt.map` as a belt-and-suspenders
+ * mirror alongside Foundry V14's native `game.compendiumArt`.
  */
 function buildActorArtPartial(entry) {
   if (!entry || typeof entry !== "object") return null;
@@ -22,29 +23,19 @@ function buildActorArtPartial(entry) {
     };
   } else if (entry.token && typeof entry.token === "object") {
     const tokenSpec = entry.token;
-    const prototypeToken = {};
+    const prototypeToken = foundry.utils.deepClone(tokenSpec);
 
-    if (typeof tokenSpec.img === "string" && tokenSpec.img.trim().length > 0) {
-      prototypeToken.texture = { src: tokenSpec.img.trim() };
-    }
-
-    if (typeof tokenSpec.scale === "number" && tokenSpec.scale > 0) {
+    // Support legacy `{ img, scale }` shape if present alongside native `{ texture, ring }`
+    if (typeof prototypeToken.img === "string") {
       prototypeToken.texture ??= {};
-      prototypeToken.texture.scaleX = tokenSpec.scale;
-      prototypeToken.texture.scaleY = tokenSpec.scale;
-      prototypeToken.flags = { pf2e: { linkToActorSize: true, autoscale: false } };
+      prototypeToken.texture.src ??= prototypeToken.img;
+      delete prototypeToken.img;
     }
-
-    if (typeof tokenSpec.randomImg === "boolean") {
-      prototypeToken.randomImg = tokenSpec.randomImg;
-    }
-
-    if (tokenSpec.ring && typeof tokenSpec.ring === "object") {
-      prototypeToken.ring = foundry.utils.deepClone(tokenSpec.ring);
-      const ringScale = prototypeToken.ring?.subject?.scale;
-      if (typeof ringScale === "number" && ringScale > 0 && !prototypeToken.flags?.pf2e) {
-        prototypeToken.flags = { pf2e: { linkToActorSize: true, autoscale: false } };
-      }
+    if (typeof prototypeToken.scale === "number" && prototypeToken.scale > 0) {
+      prototypeToken.texture ??= {};
+      prototypeToken.texture.scaleX ??= prototypeToken.scale;
+      prototypeToken.texture.scaleY ??= prototypeToken.scale;
+      delete prototypeToken.scale;
     }
 
     if (Object.keys(prototypeToken).length > 0) {
@@ -60,7 +51,10 @@ function buildActorArtPartial(entry) {
  */
 async function loadArtMapping() {
   const mod = game.modules.get(MODULE_ID);
-  const mappingPath = mod?.flags?.[MODULE_ID]?.mapping || DEFAULT_MAPPING_PATH;
+  const mappingPath =
+    mod?.flags?.compendiumArtMappings?.pf2e?.mapping ||
+    mod?.flags?.[MODULE_ID]?.mapping ||
+    DEFAULT_MAPPING_PATH;
 
   try {
     const response = await fetch(mappingPath);
@@ -77,19 +71,13 @@ async function loadArtMapping() {
 }
 
 /**
- * Apply mapped portraits and tokens into PF2e's `moduleArt.map` and compendium indexes.
- *
- * PF2e's built-in `ModuleArt#refresh()` only reads packs in the `pf2e.*` namespace,
- * whereas `ActorPF2e` looks up `game.pf2e.system.moduleArt.map.get(uuid)` for any pack.
- * Injecting third-party pack UUIDs here bridges that gap cleanly without modifying
- * the upstream LevelDB compendiums.
+ * Mirror third-party pack entries into PF2e's `moduleArt.map` and compendium indexes
+ * so both Foundry Core `game.compendiumArt` and PF2e's `ActorPF2e._initializeSource`
+ * resolve portraits and Dynamic Token Ring subjects seamlessly.
  */
 async function applyThirdPartyArtMapping() {
   const moduleArt = game.pf2e?.system?.moduleArt;
-  if (!moduleArt?.map) {
-    console.warn(`${MODULE_ID} | PF2e moduleArt registry not available.`);
-    return;
-  }
+  if (!moduleArt?.map) return;
 
   const mapping = await loadArtMapping();
   if (!mapping) return;
@@ -100,10 +88,7 @@ async function applyThirdPartyArtMapping() {
     if (!actorEntries || typeof actorEntries !== "object") continue;
 
     const pack = game.packs.get(packKey);
-    if (!pack) {
-      console.warn(`${MODULE_ID} | Compendium pack not found: ${packKey}`);
-      continue;
-    }
+    if (!pack) continue;
 
     const index = pack.indexed ? pack.index : await pack.getIndex();
 
@@ -124,7 +109,7 @@ async function applyThirdPartyArtMapping() {
   }
 
   if (appliedCount > 0) {
-    console.log(`${MODULE_ID} | Applied art mappings to ${appliedCount} compendium actor(s).`);
+    console.log(`${MODULE_ID} | Synced ${appliedCount} actor art mapping(s) into PF2e moduleArt.`);
 
     const instances = foundry.applications?.instances?.values?.();
     if (instances) {
@@ -138,10 +123,6 @@ async function applyThirdPartyArtMapping() {
   }
 }
 
-/**
- * Wrap `game.pf2e.system.moduleArt.refresh()` so third-party mappings survive
- * any subsequent PF2e art refresh (which calls `this.map.clear()`).
- */
 function wrapModuleArtRefresh() {
   if (refreshWrapped) return;
   const moduleArt = game.pf2e?.system?.moduleArt;
