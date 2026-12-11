@@ -6,14 +6,14 @@
         "randomImg": false,
         "texture": {
           "src": "modules/monster-homebrewery-art/art/tokens/abyss-creatures/abyss-swarm.webp",
-          "scaleX": 2,
-          "scaleY": 2
+          "scaleX": 1.75,
+          "scaleY": 1.75
         },
         "ring": {
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/abyss-creatures/abyss-swarm.webp",
-            "scale": 2
+            "scale": 1.75
           }
         },
         "flags": {
@@ -9726,14 +9726,14 @@
         "randomImg": false,
         "texture": {
           "src": "modules/monster-homebrewery-art/art/tokens/grim-hollow/blightscale-dragon/blightscale-dragon-young.webp",
-          "scaleX": 1.75,
-          "scaleY": 1.75
+          "scaleX": 2,
+          "scaleY": 2
         },
         "ring": {
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/grim-hollow/blightscale-dragon/blightscale-dragon-young.webp",
-            "scale": 1.75
+            "scale": 2
           }
         },
         "flags": {
