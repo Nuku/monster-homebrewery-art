@@ -1,0 +1,14 @@
+# Build / release outputs
+dist/
+*.zip
+
+# Python & OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Local secrets / scratch
+.env
+.env.*
+scratch/
