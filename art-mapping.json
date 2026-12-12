@@ -7464,6 +7464,30 @@
         }
       }
     },
+    "N3xOL97NXClOQhxf": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/fairy-tales/snow-white.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/fairy-tales/snow-white.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/fairy-tales/snow-white.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "F6ey7Ma03JjqsBUr": {
       "actor": "modules/monster-homebrewery-art/art/portraits/fairy-tales/talking-cricket.webp",
       "token": {
@@ -9672,6 +9696,30 @@
         }
       }
     },
+    "nQcjH8IdYc3J6k4x": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/grim-hollow/xakalonus.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/grim-hollow/xakalonus.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/grim-hollow/xakalonus.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "FUqtJ7yx17GxzffW": {
       "actor": "modules/monster-homebrewery-art/art/portraits/grim-hollow/blightscale-dragon/blightscale-dragon-adult.webp",
       "token": {
@@ -9744,6 +9792,102 @@
         }
       }
     },
+    "zHXMWVTj1SJeLrkI": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/grim-hollow/chapped-brute/awakened-chapped-brute.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/grim-hollow/chapped-brute/awakened-chapped-brute.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/grim-hollow/chapped-brute/awakened-chapped-brute.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "wJrAgXTOcSRYg7BY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/grim-hollow/chapped-brute/chapped-brute.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/grim-hollow/chapped-brute/chapped-brute.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/grim-hollow/chapped-brute/chapped-brute.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MGePRAgtQmER3Tqz": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/grim-hollow/chapped-brute/chapped-brute-abomination.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/grim-hollow/chapped-brute/chapped-brute-abomination.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/grim-hollow/chapped-brute/chapped-brute-abomination.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "WnQ4AK0alUvcP5SN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/grim-hollow/hurrocks/ancient-hurrock.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/grim-hollow/hurrocks/ancient-hurrock.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/grim-hollow/hurrocks/ancient-hurrock.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "cjtB4Y7KfWBBatDj": {
       "actor": "modules/monster-homebrewery-art/art/portraits/grim-hollow/hurrocks/elder-hurrock.webp",
       "token": {
@@ -9757,6 +9901,30 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/grim-hollow/hurrocks/elder-hurrock.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "68SUYWjC0hzA9QeB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/grim-hollow/hurrocks/hurrock.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/grim-hollow/hurrocks/hurrock.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/grim-hollow/hurrocks/hurrock.webp",
             "scale": 2
           }
         },
@@ -9816,6 +9984,30 @@
         }
       }
     },
+    "vvjj1Uzrdh4AQCfr": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/grim-hollow/inquisitors/inquisitor-knight.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/grim-hollow/inquisitors/inquisitor-knight.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/grim-hollow/inquisitors/inquisitor-knight.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "JboE1jANLGc1xgb9": {
       "actor": "modules/monster-homebrewery-art/art/portraits/grim-hollow/inquisitors/inquisitor-priest.webp",
       "token": {
@@ -9840,6 +10032,78 @@
         }
       }
     },
+    "CH6mzhYIQiaAxD2z": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/grim-hollow/inquisitors/inquisitor-warden.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/grim-hollow/inquisitors/inquisitor-warden.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/grim-hollow/inquisitors/inquisitor-warden.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "x4NCEFn3zu0PabXi": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/heroes-of-horror/dusk-giant.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/heroes-of-horror/dusk-giant.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/heroes-of-horror/dusk-giant.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "hi2aXhdi6gbAeySd": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/heroes-of-horror/grey-jester.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/heroes-of-horror/grey-jester.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/heroes-of-horror/grey-jester.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "EHlsH9tYRr7fTjNP": {
       "actor": "modules/monster-homebrewery-art/art/portraits/icewind-dale/auril-first-form.webp",
       "token": {
@@ -9853,6 +10117,30 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/icewind-dale/auril-first-form.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "BakF8HZJiXASTfUc": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/icewind-dale/auril-second-form.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/icewind-dale/auril-second-form.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/icewind-dale/auril-second-form.webp",
             "scale": 2
           }
         },
