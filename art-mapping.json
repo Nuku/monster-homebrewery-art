@@ -10416,6 +10416,54 @@
         }
       }
     },
+    "kJV1avhGv3nudX7O": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/infinite-planes/baernoloth.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/infinite-planes/baernoloth.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/infinite-planes/baernoloth.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "qtJDtxisQLgoKuXq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/ixalan/elder-dinosaur.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/ixalan/elder-dinosaur.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/ixalan/elder-dinosaur.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "SrAZzzY8ni35zoDG": {
       "actor": "modules/monster-homebrewery-art/art/portraits/ixalan/etali-the-primal-storm.webp",
       "token": {
@@ -10429,6 +10477,198 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/ixalan/etali-the-primal-storm.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "yWUCpL2b5PzmORFj": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/ixalan/frilled-deathspitter.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/ixalan/frilled-deathspitter.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/ixalan/frilled-deathspitter.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "z2AmsXXMzdFwMUlK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/ixalan/ghalta-primal-hunger.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/ixalan/ghalta-primal-hunger.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/ixalan/ghalta-primal-hunger.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "fAN5qaCQnql5khT9": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/ixalan/ghishat-sun-s-avatar.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/ixalan/ghishat-sun-s-avatar.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/ixalan/ghishat-sun-s-avatar.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "uXzvjszzdscczkBT": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/ixalan/nezahal-primal-tide.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/ixalan/nezahal-primal-tide.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/ixalan/nezahal-primal-tide.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "xeeE4tYN1ZW8obZs": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/ixalan/tetzimoc-primal-death.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/ixalan/tetzimoc-primal-death.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/ixalan/tetzimoc-primal-death.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MiYReOSycgh36rXg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/ixalan/zacama-primal-calamity.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/ixalan/zacama-primal-calamity.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/ixalan/zacama-primal-calamity.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "YfEUGH2qOBkYyq6I": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/ixalan/zetalpa-primal-dawn.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/ixalan/zetalpa-primal-dawn.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/ixalan/zetalpa-primal-dawn.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "YySGd24UAzAzbimV": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/ixor/acrynix.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/ixor/acrynix.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/ixor/acrynix.webp",
             "scale": 2
           }
         },
@@ -10454,6 +10694,102 @@
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/ixor/armalug.webp",
             "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "WPmRenmn81EGLiwG": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/ixor/magma-bulette-adult.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/ixor/magma-bulette-adult.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/ixor/magma-bulette-adult.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "du5swLFOoNHnSNZu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/ixor/magma-bulette-baby.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/ixor/magma-bulette-baby.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/ixor/magma-bulette-baby.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "mMHgnpfiTXdZozi8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/kaladesh/servo.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/kaladesh/servo.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/kaladesh/servo.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "DdolVt6p71yxfXRb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/kaladesh/servo-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/kaladesh/servo-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/kaladesh/servo-swarm.webp",
+            "scale": 1.75
           }
         },
         "flags": {
