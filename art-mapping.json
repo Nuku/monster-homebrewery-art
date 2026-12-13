@@ -10800,6 +10800,78 @@
         }
       }
     },
+    "9iegDzrACEbF8c00": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/kaladesh/sky-leviathan.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/kaladesh/sky-leviathan.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/kaladesh/sky-leviathan.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "hhtBhcwsrpRYm2dX": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/kibbles-compendium/harbinger-skeleton.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/kibbles-compendium/harbinger-skeleton.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/kibbles-compendium/harbinger-skeleton.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "LJUgiCACGcgQZtpO": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/kibbles-compendium/time-stalker.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/kibbles-compendium/time-stalker.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/kibbles-compendium/time-stalker.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "5Kvbk5pj1fwvxhvD": {
       "actor": "modules/monster-homebrewery-art/art/portraits/liber-mortis/slaymate.webp",
       "token": {
