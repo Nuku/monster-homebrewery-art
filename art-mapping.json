@@ -10848,6 +10848,30 @@
         }
       }
     },
+    "XrKqfQtw863ekdrk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/kibbles-compendium/spectral-swordmaster.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/kibbles-compendium/spectral-swordmaster.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/kibbles-compendium/spectral-swordmaster.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "LJUgiCACGcgQZtpO": {
       "actor": "modules/monster-homebrewery-art/art/portraits/kibbles-compendium/time-stalker.webp",
       "token": {
@@ -10861,6 +10885,174 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/kibbles-compendium/time-stalker.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "n80KcUwDy500naQd": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/kibbles-compendium/vanguard-of-desolation.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/kibbles-compendium/vanguard-of-desolation.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/kibbles-compendium/vanguard-of-desolation.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "OnWKn9yOHNUmln9g": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/liber-mortis/angel-of-decay.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/liber-mortis/angel-of-decay.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/liber-mortis/angel-of-decay.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "WqNc1Ct63rFsgHS4": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/liber-mortis/bleakborn.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/liber-mortis/bleakborn.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/liber-mortis/bleakborn.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "FZ2VvOKEyYNMRp7Y": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/liber-mortis/carcass-eater.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/liber-mortis/carcass-eater.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/liber-mortis/carcass-eater.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "17VlFTA2HM5eZzCl": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/liber-mortis/hulking-corpse.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/liber-mortis/hulking-corpse.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/liber-mortis/hulking-corpse.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4nPMwxeMeL3uhISu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/liber-mortis/quell.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/liber-mortis/quell.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/liber-mortis/quell.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "oRcRMg7ztqtSSqDD": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/liber-mortis/skirr.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/liber-mortis/skirr.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/liber-mortis/skirr.webp",
             "scale": 2
           }
         },
@@ -10896,6 +11088,30 @@
         }
       }
     },
+    "WX2kvu91xS5dKpfV": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/liber-mortis/visage.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/liber-mortis/visage.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/liber-mortis/visage.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "Jc4EKWpPFyhQfPc2": {
       "actor": "modules/monster-homebrewery-art/art/portraits/liber-mortis/wheep.webp",
       "token": {
@@ -10920,6 +11136,78 @@
         }
       }
     },
+    "7yGd3nUVL9ZY8PLY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/music-mascots/antipapa.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/music-mascots/antipapa.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/music-mascots/antipapa.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "9mUdhPP1wXxY4Q9h": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/music-mascots/father-wolf.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/music-mascots/father-wolf.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/music-mascots/father-wolf.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "XqYbnD0YbxUe81UT": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/music-mascots/hector.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/music-mascots/hector.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/music-mascots/hector.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "jBLke6sS9ROmrEl4": {
       "actor": "modules/monster-homebrewery-art/art/portraits/music-mascots/snaggertooth.webp",
       "token": {
@@ -10933,6 +11221,54 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/music-mascots/snaggertooth.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6FavFc5NWTYQS3DG": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/music-mascots/the-great-warrior.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/music-mascots/the-great-warrior.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/music-mascots/the-great-warrior.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "B3FTNoekskMeBnLc": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/music-mascots/the-grim-reaper.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/music-mascots/the-grim-reaper.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/music-mascots/the-grim-reaper.webp",
             "scale": 2
           }
         },
