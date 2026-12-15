@@ -2,7 +2,7 @@
 
 Companion Foundry VTT (**v14 / Pathfinder 2e**) module providing full-body sheet portraits and Foundry V14 **Dynamic Token Ring** pop-out subjects (`subjectScale: 2`) for actors in [Birreria dei Mostri](https://github.com/SolMayer/Birreria-dei-Mostri) (`monster-homebrewery`) without modifying its upstream LevelDB packs.
 
-**Current coverage (`v0.1.0`):** **418 / 474 actors (88.2%)** mapped across 31 folders (23 folders 100% complete).
+**Current coverage (`v1.0.0`):** **474 / 474 actors (100.0%)** mapped across all **37 folders** (948 transparent `1024×1024` WebP assets).
 
 ---
 

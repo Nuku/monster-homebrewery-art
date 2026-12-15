@@ -11208,6 +11208,54 @@
         }
       }
     },
+    "mbubL2ZNy7o7Lugs": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/music-mascots/henry.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/music-mascots/henry.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/music-mascots/henry.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "PITDSwVBFbA96LPP": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/music-mascots/murray.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/music-mascots/murray.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/music-mascots/murray.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "jBLke6sS9ROmrEl4": {
       "actor": "modules/monster-homebrewery-art/art/portraits/music-mascots/snaggertooth.webp",
       "token": {
@@ -11269,6 +11317,30 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/music-mascots/the-grim-reaper.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ZIwFkkUvr38D3Et9": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/music-mascots/the-killer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/music-mascots/the-killer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/music-mascots/the-killer.webp",
             "scale": 2
           }
         },
