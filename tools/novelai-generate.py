@@ -27,6 +27,7 @@ import urllib.request
 
 ROOT = Path(__file__).resolve().parent.parent
 CORE_AUDIT_PATH = ROOT / "data" / "pf2e-core-missing.json"
+VISUAL_DESC_PATH = ROOT / "data" / "visual-descriptions.json"
 SLICER_PATH = ROOT / "tools" / "slice-token.py"
 SYNC_PATH = ROOT / "tools" / "sync-mapping.mjs"
 NAI_IMAGE_URL = "https://image.novelai.net/ai/generate-image"
@@ -37,8 +38,39 @@ def make_correlation_id() -> str:
     return "".join(random.choices(string.ascii_letters + string.digits, k=6))
 
 
-def build_nai_prompt(actor: dict) -> tuple[str, str]:
-    """Build a Pathfinder 2e painterly digital fantasy prompt + negative prompt for NovelAI V4.5."""
+_VISUAL_CACHE: dict | None = None
+
+
+def load_visual_descriptions() -> dict:
+    global _VISUAL_CACHE
+    if _VISUAL_CACHE is None:
+        if VISUAL_DESC_PATH.exists():
+            _VISUAL_CACHE = json.loads(VISUAL_DESC_PATH.read_text(encoding="utf-8"))
+        else:
+            _VISUAL_CACHE = {}
+    return _VISUAL_CACHE
+
+
+def lookup_visual_entry(actor: dict) -> dict | None:
+    db = load_visual_descriptions()
+    pack_map = db.get(actor.get("pack", "")) or {}
+    entry = pack_map.get(actor.get("fileSlug", ""))
+    if entry:
+        return entry
+    # Fallback scan by actor id within pack
+    aid = actor.get("id")
+    if aid:
+        for v in pack_map.values():
+            if isinstance(v, dict) and v.get("id") == aid:
+                return v
+    return None
+
+
+def build_nai_prompt(actor: dict) -> tuple[str, str, bool]:
+    """Build a Pathfinder 2e painterly digital fantasy prompt + negative prompt for NovelAI V4.5.
+
+    Returns (positive, negative, used_curated_visual).
+    """
     name = actor["name"]
     size = actor.get("size") or "Medium"
     traits = actor.get("traits") or []
@@ -48,26 +80,41 @@ def build_nai_prompt(actor: dict) -> tuple[str, str]:
     actions = actor.get("notableActions") or []
     notes = (actor.get("publicNotes") or "").strip()
 
+    traits_lower = {t.lower() for t in traits}
+    if "troop" in traits_lower or "swarm" in traits_lower:
+        framing = "full body, cohesive compact group formation, centered, complete figures from head to feet, generous white margin around edges"
+    else:
+        framing = "full body, solo, centered, complete figure from head to feet, generous white margin around edges"
+
     parts = [
         "Pathfinder 2e bestiary illustration, Paizo painterly digital fantasy art, crisp inked contours, rich painterly brushwork, dramatic warm rim lighting, high detail",
-        "full body, solo, centered, complete figure from head to feet, generous white margin around edges",
+        framing,
         "simple pure white background, solid white background, isolated subject, no shadow, no ground",
-        f"{name}",
-        f"{size.lower()} {' '.join(traits)} fantasy creature" if traits else f"{size.lower()} fantasy creature",
     ]
-    if armor:
-        parts.append(f"wearing {', '.join(armor)}")
-    if weapons:
-        parts.append(f"wielding {', '.join(weapons)}")
-    elif attacks:
-        parts.append(f"natural attacks: {', '.join(attacks[:4])}")
-    if actions:
-        parts.append(f"visual motifs: {', '.join(actions[:4])}")
-    if notes:
-        # Take first 1-2 descriptive sentences cleanly
-        snippet = notes[:240].rsplit(".", 1)[0].strip()
-        if snippet:
-            parts.append(snippet)
+
+    curated = lookup_visual_entry(actor)
+    used_curated = bool(curated and curated.get("visual"))
+    if used_curated:
+        parts.append(f"{name}")
+        parts.append(curated["visual"].strip())
+        if curated.get("pose"):
+            parts.append(curated["pose"].strip())
+    else:
+        parts.append(f"{name}")
+        parts.append(f"{size.lower()} {' '.join(traits)} fantasy creature" if traits else f"{size.lower()} fantasy creature")
+        if armor:
+            parts.append(f"wearing {', '.join(armor)}")
+        if weapons:
+            parts.append(f"wielding {', '.join(weapons)}")
+        elif attacks:
+            parts.append(f"natural attacks: {', '.join(attacks[:4])}")
+        if actions:
+            parts.append(f"visual motifs: {', '.join(actions[:4])}")
+        if notes:
+            # Take first 1-2 descriptive sentences cleanly
+            snippet = notes[:240].rsplit(".", 1)[0].strip()
+            if snippet:
+                parts.append(snippet)
 
     positive = ", ".join(p for p in parts if p)
     negative = (
@@ -75,7 +122,7 @@ def build_nai_prompt(actor: dict) -> tuple[str, str]:
         "scenery, landscape, floor, ground shadow, cast shadow, background texture, "
         "border, frame, text, watermark, signature, logo, multiple views, chibi, anime flat shading"
     )
-    return positive, negative
+    return positive, negative, used_curated
 
 
 def choose_slicer_args(actor: dict) -> list[str]:
@@ -152,7 +199,9 @@ def call_novelai(url: str, token: str, payload: dict) -> dict:
 
 
 def generate_one(actor: dict, token: str, args) -> bool:
-    positive, negative = build_nai_prompt(actor)
+    positive, negative, used_curated = build_nai_prompt(actor)
+    tag = "CURATED" if used_curated else "FALLBACK"
+    print(f"  Prompt source: [{tag}]")
     payload = build_payload(
         positive=positive,
         negative=negative,
@@ -237,7 +286,7 @@ def main():
     parser.add_argument("--actor", help="Single actor fileSlug or id to generate")
     parser.add_argument("--interactive", action="store_true", help="Interactively prompt before each individual actor")
     parser.add_argument("--type", default="npc", help="Filter by actor type in interactive mode (default: npc, or 'all')")
-    parser.add_argument("--model", default="nai-diffusion-4-5-full", help="NovelAI diffusion model")
+    parser.add_argument("--model", default="nai-diffusion-5-full", help="NovelAI diffusion model (default: nai-diffusion-5-full)")
     parser.add_argument("--width", type=int, default=1024, help="Width (multiple of 64, default: 1024)")
     parser.add_argument("--height", type=int, default=1024, help="Height (multiple of 64, default: 1024)")
     parser.add_argument("--steps", type=int, default=28, help="Diffusion steps (default: 28)")
