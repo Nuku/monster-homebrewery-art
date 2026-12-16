@@ -24061,6 +24061,226 @@
           }
         }
       }
+    },
+    "l7wng1EXY7np8Hcu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/troubles-in-otari-bestiary/scalliwing.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-otari-bestiary/scalliwing.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-otari-bestiary/scalliwing.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "TIX9yDasefwJ4PxI": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/troubles-in-otari-bestiary/stinkweed-shambler.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-otari-bestiary/stinkweed-shambler.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-otari-bestiary/stinkweed-shambler.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
+  },
+  "pf2e.wardens-of-wildwood-bestiary": {
+    "6JBIKvCygSaYISNA": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/wardens-of-wildwood-bestiary/arboreal-sapstriker.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/wardens-of-wildwood-bestiary/arboreal-sapstriker.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/wardens-of-wildwood-bestiary/arboreal-sapstriker.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
+  },
+  "pf2e.extinction-curse-bestiary": {
+    "s7447jKTaAd4r3Oa": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/extinction-curse-bestiary/ciza.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/extinction-curse-bestiary/ciza.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/extinction-curse-bestiary/ciza.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "yqH59ltUd0f3kLLL": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/extinction-curse-bestiary/drow-bodyguard-golem.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/extinction-curse-bestiary/drow-bodyguard-golem.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/extinction-curse-bestiary/drow-bodyguard-golem.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "L25SQceNMS8IstYI": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/extinction-curse-bestiary/horba.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/extinction-curse-bestiary/horba.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/extinction-curse-bestiary/horba.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "b5creqUAlBl0Tmmc": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/extinction-curse-bestiary/leandrus.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/extinction-curse-bestiary/leandrus.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/extinction-curse-bestiary/leandrus.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "xGTl3DVCD0etE6MU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/extinction-curse-bestiary/ledorick-banyan-possessed.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/extinction-curse-bestiary/ledorick-banyan-possessed.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/extinction-curse-bestiary/ledorick-banyan-possessed.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "oJJspO9P2vDdtMYd": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/extinction-curse-bestiary/the-vanish-man.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/extinction-curse-bestiary/the-vanish-man.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/extinction-curse-bestiary/the-vanish-man.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
     }
   }
 }
