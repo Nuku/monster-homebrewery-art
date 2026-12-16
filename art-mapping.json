@@ -11376,5 +11376,633 @@
         }
       }
     }
+  },
+  "pf2e.npc-gallery": {
+    "h62rHXYDTW84VGUo": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/npc-gallery/nyctessa.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/npc-gallery/nyctessa.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/npc-gallery/nyctessa.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
+  },
+  "pf2e.howl-of-the-wild-bestiary": {
+    "SZNhJnoo03foGnhb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/howl-of-the-wild-bestiary/alicorn.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/alicorn.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/alicorn.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ljcMqo6PKDxsmoth": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/howl-of-the-wild-bestiary/almiraj.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/almiraj.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/almiraj.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "oAqmIVN0ddsni8D5": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/howl-of-the-wild-bestiary/ascendant-griffon.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/ascendant-griffon.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/ascendant-griffon.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "BTVLegvy1IhceQFf": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/howl-of-the-wild-bestiary/barded-manticore.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/barded-manticore.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/barded-manticore.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "N3JcyxJZ05tGXZbf": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/howl-of-the-wild-bestiary/blooming-guardian.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/blooming-guardian.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/blooming-guardian.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7ABYJlJgL1iwCiIP": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/howl-of-the-wild-bestiary/carnotaurus.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/carnotaurus.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/carnotaurus.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "DijQ9ujoBeVZBdNB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/howl-of-the-wild-bestiary/chaos-falcon.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/chaos-falcon.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/chaos-falcon.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "bH0T5d1uXWVRCvbo": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/howl-of-the-wild-bestiary/concert-frog.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/concert-frog.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/concert-frog.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "cYXWihCjHGmprCPz": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/howl-of-the-wild-bestiary/crying-cicada.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/crying-cicada.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/crying-cicada.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "f0Xp9Z8UH2cRlvOT": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/howl-of-the-wild-bestiary/decapod-dinghy.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/decapod-dinghy.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/decapod-dinghy.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "g3q76dFQYfSiCY00": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/howl-of-the-wild-bestiary/desert-manticore.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/desert-manticore.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/desert-manticore.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "bFRTPIDVo2tmmj9w": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/howl-of-the-wild-bestiary/drthak.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/drthak.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/drthak.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Am7MocGZO1bAKr7B": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/howl-of-the-wild-bestiary/fangtooth-school.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/fangtooth-school.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/fangtooth-school.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "3SNjewODzhPcxx9y": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/howl-of-the-wild-bestiary/flynkett.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/flynkett.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/flynkett.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "G2uIPaWPL3ZeZOUQ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/howl-of-the-wild-bestiary/ghost-ape.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/ghost-ape.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/ghost-ape.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "kGqR8nFoGHB3iccK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/howl-of-the-wild-bestiary/giant-coppermouth.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/giant-coppermouth.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/giant-coppermouth.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4pazCyBIXu22a7FU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/howl-of-the-wild-bestiary/giant-fangtooth.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/giant-fangtooth.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/giant-fangtooth.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "K7v1B9PG2wag1Diz": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/howl-of-the-wild-bestiary/giant-tardigrade.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/giant-tardigrade.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/giant-tardigrade.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "9Qx9RrwHo68au5eG": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/howl-of-the-wild-bestiary/goblin-shark.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/goblin-shark.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/goblin-shark.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "KmsvxZWttwkkhbNO": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/howl-of-the-wild-bestiary/greater-chimera.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/greater-chimera.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/greater-chimera.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ezjJIrMEQeLCk7jy": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/howl-of-the-wild-bestiary/harbor-seal.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/harbor-seal.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/harbor-seal.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "INzhFMFeyJDlIdFR": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/howl-of-the-wild-bestiary/helicoprion.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/helicoprion.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/helicoprion.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "fursHtUvfJ7gkmky": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/howl-of-the-wild-bestiary/hexmoth.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/hexmoth.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/hexmoth.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "IX2UM77aXajrTJ6x": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/howl-of-the-wild-bestiary/hexworm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/hexworm.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/hexworm.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "VhS8LupBXLEcuztc": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/howl-of-the-wild-bestiary/holdfast.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/holdfast.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/holdfast.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
   }
 }
