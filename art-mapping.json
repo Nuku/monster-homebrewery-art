@@ -24282,5 +24282,151 @@
         }
       }
     }
+  },
+  "pf2e.abomination-vaults-bestiary": {
+    "3ry9WSvMMXHUe3kE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/abomination-vaults-bestiary/beluthus.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/abomination-vaults-bestiary/beluthus.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/abomination-vaults-bestiary/beluthus.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "gUihlg28MEloIqE3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/abomination-vaults-bestiary/dune-candle.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/abomination-vaults-bestiary/dune-candle.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/abomination-vaults-bestiary/dune-candle.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "3F3fPq5hFbej40T2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/abomination-vaults-bestiary/gibtas-spawn-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/abomination-vaults-bestiary/gibtas-spawn-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/abomination-vaults-bestiary/gibtas-spawn-swarm.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "bfuIEdKBj9bhuOft": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/abomination-vaults-bestiary/groetan-candle.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/abomination-vaults-bestiary/groetan-candle.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/abomination-vaults-bestiary/groetan-candle.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "NXdpFypPPmRwYBT1": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/abomination-vaults-bestiary/spellvoid.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/abomination-vaults-bestiary/spellvoid.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/abomination-vaults-bestiary/spellvoid.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "YXF12ssz8tEh2YUe": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/abomination-vaults-bestiary/will-o-the-deep.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/abomination-vaults-bestiary/will-o-the-deep.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/abomination-vaults-bestiary/will-o-the-deep.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
   }
 }

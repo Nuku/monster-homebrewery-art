@@ -3118,5 +3118,451 @@
       "visual": "Three-foot-tall, mouthless humanoid tangle of fibrous dark-green vines and bruised light-green leaves, dotted with clusters of tiny white skull-shaped blossoms. Bulbous green seedpods cling to its twisted torso above trailing, root-like legs.",
       "pose": "Lurching three-quarter shambling stance, vine-like arms whipping forward with seedpods poised."
     }
+  },
+  "pf2e.howl-of-the-wild-bestiary": {
+    "alicorn": {
+      "id": "SZNhJnoo03foGnhb",
+      "name": "Alicorn",
+      "visual": "A massive, heavily muscled equine beast with a pearlescent white coat, two sweeping feathered wings, and a long spiraling ivory horn gleaming with faint golden radiance. Its flowing silver-white mane and tail ripple with ethereal energy above cloven metallic hooves.",
+      "pose": "Dynamic three-quarter mid-air rear, broad wings spread wide and spiraling horn lowered."
+    },
+    "almiraj": {
+      "id": "ljcMqo6PKDxsmoth",
+      "name": "Almiraj",
+      "visual": "A compact, fierce golden-yellow hare with long twitching ears, razor-sharp claws, and bared rodent fangs. A gleaming two-foot-long spiraling black horn juts straight from its forehead above intense, piercing amber eyes.",
+      "pose": "Dynamic three-quarter crouched lunge, hind legs coiled and long black horn aimed forward."
+    },
+    "ascendant-griffon": {
+      "id": "oAqmIVN0ddsni8D5",
+      "name": "Ascendant Griffon",
+      "visual": "A colossal, heavily muscled avian-feline predator with the bronze-feathered head, hooked beak, and razor-edged wings of a giant eagle fused to the tawny, powerful hindquarters and tufted tail of a lion. Its massive talons curve like dark steel scythes.",
+      "pose": "Dynamic three-quarter swooping stance, massive feathered wings flared and talons extended forward."
+    },
+    "barded-manticore": {
+      "id": "BTVLegvy1IhceQFf",
+      "name": "Barded Manticore",
+      "visual": "A large winged leonine monster with a grim human-like face framed by a dark mane, bat-like leathery wings, and a torso plated in overlapping scales of bronze, iron, and glowing runed steel. Its long tail bristles with paired metallic spikes.",
+      "pose": "Dynamic three-quarter prowling crouch, wings half-raised and spiked metallic tail arched overhead."
+    },
+    "blooming-guardian": {
+      "id": "N3JcyxJZ05tGXZbf",
+      "name": "Blooming Guardian",
+      "visual": "A tall, gaunt stag-like beast with mottled bark-brown and moss-streaked hide, slender cloven-hooved legs, and a vast branching rack of antlers draped in vines and luminous pale violet-white blossoms. Faint drifting petals cling to its shoulders and flanks.",
+      "pose": "Dynamic three-quarter regal stride, head lifted high with blooming antlers angled forward."
+    },
+    "carnotaurus": {
+      "id": "7ABYJlJgL1iwCiIP",
+      "name": "Carnotaurus",
+      "visual": "A massive bipedal theropod dinosaur with mottled rust-red and charcoal pebble-textured scales, tiny vestigial forelimbs, and powerful muscular hind legs. Its short, deep snout is crowned by two thick, stubby bull-like horns above forward-set yellow eyes.",
+      "pose": "Dynamic three-quarter charging stride, horned head lowered and heavy tail counterbalanced behind."
+    },
+    "chaos-falcon": {
+      "id": "DijQ9ujoBeVZBdNB",
+      "name": "Chaos Falcon",
+      "visual": "A huge raptor with storm-gray and ember-streaked plumage crackling with jagged blue lightning, glowing orange sparks, and frost-rimmed wingtips. Sharp hooked talons and a curved obsidian beak gleam beneath fierce white-hot eyes.",
+      "pose": "Dynamic three-quarter banking dive, storm-wreathed wings swept back and talons stretched forward."
+    },
+    "concert-frog": {
+      "id": "bH0T5d1uXWVRCvbo",
+      "name": "Concert Frog",
+      "visual": "A massive, rotund amphibian with glossy emerald-and-ochre mottled skin, webbed feet, and an enormously inflated, translucent golden vocal sac beneath its wide jaw. Several tiny glistening froglets peek out from inside its gaping mouth.",
+      "pose": "Dynamic three-quarter squat stance, inflated vocal sac puffed wide and mouth open mid-croak."
+    },
+    "crying-cicada": {
+      "id": "cYXWihCjHGmprCPz",
+      "name": "Crying Cicada",
+      "visual": "A bulky, dark bark-brown insect with large bulging ruby eyes, a sharp piercing proboscis, and four veined, smoky translucent wings dusted in fine toxic powder. Segmented chitinous legs grip tightly beneath its broad, ridged thorax.",
+      "pose": "Dynamic three-quarter hovering flutter, dusty wings blurred wide and piercing proboscis angled down."
+    },
+    "decapod-dinghy": {
+      "id": "f0Xp9Z8UH2cRlvOT",
+      "name": "Decapod Dinghy",
+      "visual": "A gargantuan, broad-shelled sea crab with a mottled terracotta-and-slate carapace, eight heavy jointed walking legs, and two oversized pincers cradling clusters of vibrant pink and teal stinging anemones. Lush colorful sea anemones blanket its wide flat back.",
+      "pose": "Dynamic three-quarter scuttle stance, anemone-draped pincers raised wide and jointed legs braced."
+    },
+    "desert-manticore": {
+      "id": "g3q76dFQYfSiCY00",
+      "name": "Desert Manticore",
+      "visual": "A large tawny-furred leonine beast with sun-bleached leathery bat wings, a snarling human-like face with triple rows of fangs, and heavy clawed paws. A massive, segmented chitinous scorpion tail tipped with a dripping venomous stinger arches from its rump.",
+      "pose": "Dynamic three-quarter crouched pounce, leathery wings spread and scorpion tail curved forward overhead."
+    },
+    "drthak": {
+      "id": "bFRTPIDVo2tmmj9w",
+      "name": "Drthak",
+      "visual": "A sleek, large aquatic predator with silt-gray and muddy olive mottled skin, a long sinuous body, and ribbon-like trailing pectoral and dorsal fins. Two bulbous, forward-facing dish-shaped auditory pseudo-eyes sit above wide, needle-toothed jaws.",
+      "pose": "Dynamic three-quarter sinuous swimming curve, trailing fins flared and resonant jaws snapped open."
+    },
+    "fangtooth-school": {
+      "id": "Am7MocGZO1bAKr7B",
+      "name": "Fangtooth School",
+      "visual": "A tight, cohesive swirling cluster of dozens of deep-sea black and bruised-violet fish with rough ridged scales and oversized heads. Each fish sports grotesquely long, interlocking translucent needle fangs too large for its gaping jaws to close.",
+      "pose": "Dynamic three-quarter surging cluster, dozens of fanged fish darting tightly in unison."
+    },
+    "flynkett": {
+      "id": "3SNjewODzhPcxx9y",
+      "name": "Flynkett",
+      "visual": "A small, stocky arboreal mammal with damp russet-and-olive fur, long grasping claws, and wide, elastic gliding membranes of loose wrinkled skin along its flanks. Acidic greenish drool and wisps of acrid steam seep from its sharp-toothed snout.",
+      "pose": "Dynamic three-quarter gliding leap, loose skin flaps stretched wide and head angled to spit."
+    },
+    "ghost-ape": {
+      "id": "G2uIPaWPL3ZeZOUQ",
+      "name": "Ghost Ape",
+      "visual": "A large, broad-shouldered great ape with pale silvery-white fur fading into wispy, translucent spectral mist along its limbs and back. Hollow, faintly glowing ice-blue eyes burn above bared fangs and heavy, powerful fists.",
+      "pose": "Dynamic three-quarter knuckle-walking lunge, one massive misty fist raised and jaws roaring wide."
+    },
+    "giant-coppermouth": {
+      "id": "kGqR8nFoGHB3iccK",
+      "name": "Giant Coppermouth",
+      "visual": "A thick-bodied, medium-sized viper with a wedge-shaped burnished copper head and overlapping bronze-and-umber banded scales. Faint blue-white sparks of bioelectricity crackle along its sleek coils and drip from its curved venomous fangs.",
+      "pose": "Dynamic three-quarter coiled strike stance, S-curved neck lunging forward with electrified fangs bared."
+    },
+    "giant-fangtooth": {
+      "id": "4pazCyBIXu22a7FU",
+      "name": "Giant Fangtooth",
+      "visual": "A medium-sized, stocky deep-sea predatory fish with matte black, pitted, armor-like scales, pale milky eyes, and jagged torn fins. Its oversized head opens into a cavernous maw lined with terrifyingly long, slender, inward-curving ivory fangs.",
+      "pose": "Dynamic three-quarter aggressive dart, pectoral fins flared and massive fanged jaws gaping wide."
+    },
+    "giant-tardigrade": {
+      "id": "K7v1B9PG2wag1Diz",
+      "name": "Giant Tardigrade",
+      "visual": "A huge, plump, segmented eight-legged invertebrate with translucent pale amber-and-olive pebbled hide and tiny dark eyespots. Each stubby leg ends in curved chitinous claws, while a circular, vacuum-like tubular mouth houses twin sharp piercing stylets.",
+      "pose": "Dynamic three-quarter lumbering crawl, front clawed legs raised and circular stylet mouth extended."
+    },
+    "goblin-shark": {
+      "id": "9Qx9RrwHo68au5eG",
+      "name": "Goblin Shark",
+      "visual": "A large, flabby-bodied deep-sea shark with translucent pinkish-gray skin, small rounded fins, and an elongated, flattened trowel-shaped snout overhanging tiny black eyes. Its protrusible, nail-toothed jaws thrust dramatically forward from beneath the rostrum.",
+      "pose": "Dynamic three-quarter lunging glide, tail sweeping sideways and extensible jaws thrust sharply forward."
+    },
+    "greater-chimera": {
+      "id": "KmsvxZWttwkkhbNO",
+      "name": "Greater Chimera",
+      "visual": "A huge, monstrous tri-headed beast uniting a maned tawny lion head, a curved-horn black goat head, and a horned crimson-scaled dragon head atop a muscular feline body. Massive leathery draconic wings and a heavy scaled tail complete its frame.",
+      "pose": "Dynamic three-quarter rearing stance, broad wings unfurled and all three heads snarling forward."
+    },
+    "harbor-seal": {
+      "id": "ezjJIrMEQeLCk7jy",
+      "name": "Harbor Seal",
+      "visual": "A sleek, torpedo-shaped marine mammal with soft silver-gray fur dappled in dark charcoal spots, large soulful dark eyes, and long sensitive pale whiskers. Short clawed foreflippers and broad hind flippers taper cleanly from its plump, streamlined body.",
+      "pose": "Dynamic three-quarter arching glide, foreflippers angled out and whiskered snout turned forward."
+    },
+    "hardhead-mole": {
+      "id": "4Eu8d39hem9NAoXg",
+      "name": "Hardhead Mole",
+      "visual": "A plump, three-foot-long velvety brown-furred mole with oversized pink-clawed digging forepaws and a twitching star-tipped snout. Its broad, slightly flattened cranium is a faceted, gem-like dome of shimmering rose-and-crimson crystal.",
+      "pose": "Dynamic three-quarter scurrying crouch, broad digging claws braced and crystalline head angled forward."
+    },
+    "helicoprion": {
+      "id": "INzhFMFeyJDlIdFR",
+      "name": "Helicoprion",
+      "visual": "A gargantuan, streamlined cartilaginous sea predator with dark slate-blue dermal skin, a pale underbelly, sweeping pectoral fins, and a crescent tail. Its lower jaw houses a bizarre, tightly coiled circular whorl of serrated buzzsaw-like teeth.",
+      "pose": "Dynamic three-quarter surging swim, powerful tail bent and spiral-toothed lower jaw snapped open."
+    },
+    "hexmoth": {
+      "id": "fursHtUvfJ7gkmky",
+      "name": "Hexmoth",
+      "visual": "A small, fuzzy ash-gray moth with feathery antennae, glowing violet compound eyes, and a coiled needle-like proboscis. Its broad scalloped wings bear iridescent arcane runes and shed shimmering clouds of luminous purple-and-cyan dust.",
+      "pose": "Dynamic three-quarter hovering flutter, rune-patterned wings spread wide with shimmering dust trailing."
+    },
+    "hexworm": {
+      "id": "IX2UM77aXajrTJ6x",
+      "name": "Hexworm",
+      "visual": "A tiny, segmented, soft-bodied ash-gray caterpillar-like larva studded with sparse bristles and faint violet luminescent flecks along its flanks. Twin sharp chitinous mandibles twitch at the front of its rounded head above stubby prolegs.",
+      "pose": "Dynamic three-quarter rearing inchworm arch, front segments lifted high with mandibles snapping open."
+    },
+    "holdfast": {
+      "id": "VhS8LupBXLEcuztc",
+      "name": "Holdfast",
+      "visual": "A small, sleek, long-bodied mustelid-like predator with dense dappled slate-gray fur, low rounded ears, and fiercely focused amber eyes. Disproportionately large, curved digging talons tip its muscular paws beneath a wide, bone-crushing jaw.",
+      "pose": "Dynamic three-quarter lunging pounce, sleek body stretched forward with huge talons and jaws bared."
+    },
+    "hooplamander": {
+      "id": "ngtgQfPlr4zg45w9",
+      "name": "Hooplamander",
+      "visual": "A large, muscular brown-and-olive salamander-like reptile with a flexible arched spine lined in thick, tire-tread dorsal ridges and short retractable hind legs. Long, sickle-hooked foreclaws grip beneath its broad jaws alongside a heavy ridged tail.",
+      "pose": "Dynamic three-quarter unfurling crouch, ridged spine coiled tight and hooked foreclaws slashing forward."
+    },
+    "karkadann": {
+      "id": "Xbvfyzs384giolF2",
+      "name": "Karkadann",
+      "visual": "A large, heavy-shouldered beast with the brawny build of a buffalo, clad in overlapping matte slate-gray scales instead of fur, with thick dark cloven hooves and no mane. A thick, curved ivory horn rises powerfully from its brow.",
+      "pose": "Dynamic three-quarter thundering charge, scaled head lowered and heavy brow horn thrust forward."
+    },
+    "leopard-seal": {
+      "id": "IjI9p8ZpS7LVBKJC",
+      "name": "Leopard Seal",
+      "visual": "A ten-foot-long, sinuous marine predator with dark silver-gray dorsal fur, a pale cream belly spotted in black, and long, powerful foreflippers. Its heavy, reptilian-looking head features wide jaws lined with interlocking, multi-cusped carnivorous teeth.",
+      "pose": "Dynamic three-quarter lunging twist, long flippers swept wide and spotted jaws snapped open."
+    },
+    "lightning-turtle": {
+      "id": "y4Sh40MIaLp0JH7q",
+      "name": "Lightning Turtle",
+      "visual": "A large sea turtle with deep teal-and-indigo flippers, a sturdy hooked beak, and a broad domed carapace etched with glowing cyan-white lightning patterns. Crackling arcs of serene blue bioelectricity dance across its ridged shell plates.",
+      "pose": "Dynamic three-quarter swimming glide, broad flippers swept back and electrified shell tilted forward."
+    },
+    "magnegor": {
+      "id": "2RkNeHGvkSWJmgCz",
+      "name": "Magnegor",
+      "visual": "A huge, hulking woolly bovine draped in dense, stringy copper-wire-like reddish-brown fur parted down the back by towering blades of dark keratin neural spines. Four curved horns—two behind the ears and two beneath the jaw—frame its skull in an X.",
+      "pose": "Dynamic three-quarter braced charge, four X-shaped horns lowered and dorsal keratin spines bristling."
+    },
+    "magnetic-gecko": {
+      "id": "ShUcJ2v8mqCwCeMf",
+      "name": "Magnetic Gecko",
+      "visual": "A small, nimble lizard with iridescent slate-blue and burnished copper scales, huge amber eyes, and wide, ribbed static-charged toe pads. Faint silver sparks crackle around its limbs and long, flicking prehensile tongue.",
+      "pose": "Dynamic three-quarter clinging crouch, body coiled sideways with long tongue darting out."
+    },
+    "majungasaurus": {
+      "id": "McgVEJXOdaKXIejY",
+      "name": "Majungasaurus",
+      "visual": "A huge, low-slung bipedal theropod dinosaur with mottled ochre-and-olive bumpy scales, a broad blunt snout, and a single small stubby horn atop its skull. Its compact muscular torso balances on thick hind legs and a heavy tail.",
+      "pose": "Dynamic three-quarter low ambush crouch, body held close and wide jaws roaring forward."
+    },
+    "mammoth-land-star": {
+      "id": "vimDrfh4L7QJnmne",
+      "name": "Mammoth Land Star",
+      "visual": "A huge, ten-foot-wide five-armed terrestrial sea star with leathery, mottled crimson-and-ochre hide studded with venomous chitinous spines. Hundreds of pale, writhing tubular feet line the underside of its thick, tapering arms around a central circular maw.",
+      "pose": "Dynamic three-quarter undulating advance, two spiny arms lifted forward to reveal writhing tube feet."
+    },
+    "marp": {
+      "id": "FBB17RW7BoqiBOqL",
+      "name": "Marp",
+      "visual": "A small, plump, inquisitive cobalt-blue-furred beast with large rounded ears, bright golden eyes, nimble grasping hands, and a short tufted tail. Glinting flecks of gold dust smudge its whisker-framed muzzle and busy forepaws.",
+      "pose": "Dynamic three-quarter upright stance, blue-furred hands clasped pleadingly forward with head tilted."
+    },
+    "mirror-wolf": {
+      "id": "8DoyRTIl2TM4cDDI",
+      "name": "Mirror Wolf",
+      "visual": "A sleek, medium-sized wolf whose dense silver-chrome fur gleams like polished quicksilver, casting faint prismatic reflections along its lean flanks and bushy tail. Its pupils are seamless, mirror-bright discs above sharp, gleaming fangs.",
+      "pose": "Dynamic three-quarter bounding stride, reflective coat gleaming and jaws snapped slightly open."
+    },
+    "mist-bear": {
+      "id": "TMYd4qao23PYSnOT",
+      "name": "Mist Bear",
+      "visual": "A large, heavy-bodied bear with thick silver-gray fur that dissolves along its shoulders, paws, and hindquarters into swirling trails of translucent white vapor. Pale glowing eyes peer through wispy mist curling around its clawed forearms and jaws.",
+      "pose": "Dynamic three-quarter rearing swipe, mist-trailed claws raised high and vaporous jaws roaring."
+    },
+    "mjolgat": {
+      "id": "Aos5iPQ6FUaqoSV5",
+      "name": "Mjolgat",
+      "visual": "A small, squat boar-bodied beast with thick, cloven hooves, a straggly dark brown mane over a massively muscled neck, and an elongated elephant-yak muzzle flanked by two pairs of horns. A huge, flat-faced hammer-shaped crest of solid bone crowns its skull.",
+      "pose": "Dynamic three-quarter head-down ramming stance, massive bone-hammer crest thrust forward."
+    },
+    "mocking-chorus": {
+      "id": "7peOc9dbnQuIx2AP",
+      "name": "Mocking Chorus",
+      "visual": "A huge, sinister five-headed hydra with sleek, dark marsh-green and charcoal scales, muscular webbed limbs, and five sinuous necks crowned by expressive, sharp-snouted reptilian heads. Forked crimson tongues flick from wickedly grinning, needle-toothed jaws.",
+      "pose": "Dynamic three-quarter coiled stance, five sinuous necks splayed wide with jaws grinning and hissing."
+    },
+    "morthak": {
+      "id": "OEY3bg3YOjRPkyzI",
+      "name": "Morthak",
+      "visual": "A medium-sized, low, flat-bodied armored reptile resembling a squat crocodile built for digging, with earthy brown pebble-scales and broad, shovel-clawed limbs. Two forward-facing, bulbous dish-like auditory pseudo-eyes sit above wide crushing jaws.",
+      "pose": "Dynamic three-quarter low prowling stance, heavy digging claws braced and resonant jaws gaping."
+    },
+    "pale-horse": {
+      "id": "X28Cx35MnV8icCSH",
+      "name": "Pale Horse",
+      "visual": "A large, gaunt, incorporeal spectral unicorn formed of translucent ash-white and sickly pale green ectoplasm, with tattered wisps of mane and tail trailing like funeral shrouds. Hollow dark eye sockets glow faintly beneath a jagged, cracked ghostly horn.",
+      "pose": "Dynamic three-quarter spectral gallop, hooves raised high and jagged horn leveled forward."
+    },
+    "plated-python": {
+      "id": "iTEmT3ld9s0w0luF",
+      "name": "Plated Python",
+      "visual": "A huge, massively thick constrictor serpent armored from snout to tail in heavy, overlapping plates of tarnished iron and gunmetal steel. Thick tendrils of pale gray petrifying vapor curl from its nostrils and wide, hinged metallic jaws.",
+      "pose": "Dynamic three-quarter towering coil, heavy armored body looped high and vaporous jaws striking forward."
+    },
+    "prismhydra": {
+      "id": "FUnnTzkARhfNi5cP",
+      "name": "Prismhydra",
+      "visual": "A huge, five-headed reptilian hydra whose heavy, muscular body and sinuous necks shimmer with cascading, iridescent scales shifting across ruby, amber, emerald, sapphire, and violet hues. Prismatic light glints along its serrated dorsal ridges and venomous fangs.",
+      "pose": "Dynamic three-quarter rearing lunge, five iridescent necks fanned out with jaws snapping forward."
+    },
+    "protoceratops": {
+      "id": "4XcnRHmgBtlnccEe",
+      "name": "Protoceratops",
+      "visual": "A medium-sized, stout quadrupedal dinosaur with sandy tan and terracotta-banded scaly hide, a sharp curved parrot-like beak, and a broad, fenestrated bony neck frill without horns. A deep, laterally flattened tail extends solidly behind its sturdy hindquarters.",
+      "pose": "Dynamic three-quarter defensive stance, broad bony frill angled forward and tail poised."
+    },
+    "rift-chameleon": {
+      "id": "ZyT4d8qw4oYclcb0",
+      "name": "Rift Chameleon",
+      "visual": "A small, crested lizard with curled prehensile tail, grasping zygodactyl feet, and independently swiveling turret eyes. Its mottled teal-and-violet scales shimmer with translucent, flickering ripples of ethereal mist around a subtly distended throat.",
+      "pose": "Dynamic three-quarter stalking crouch, tail coiled tight and long sticky tongue snapping forward."
+    },
+    "royal-basilisk": {
+      "id": "kuweiMAfqrigtGj1",
+      "name": "Royal Basilisk",
+      "visual": "A huge, heavy-bodied multi-legged serpent-lizard with burnished emerald-and-obsidian scales, thick crushing coils, and a forged crown of jagged dark iron and gleaming skymetal encircling its horned skull. Acrid, cloying chartreuse vapor coils around its fangs and body.",
+      "pose": "Dynamic three-quarter towering coil, crowned head reared high with venomous vapor streaming from jaws."
+    },
+    "rumindrol": {
+      "id": "69M6tmEL26zl8vpY",
+      "name": "Rumindrol",
+      "visual": "A gargantuan, blind subterranean behemoth clad in thick, overlapping slate-gray chitinous plates, propelled by massive clawed digging legs. Its enormous, cavernous maw and ribbed, expandable throat sac pulse with concentric acoustic ridges.",
+      "pose": "Dynamic three-quarter lunging advance, heavy armored legs braced and cavernous resonating maw gaping wide."
+    },
+    "scroungefeather": {
+      "id": "WZFZqUX1zDkSnuJP",
+      "name": "Scroungefeather",
+      "visual": "A small, scruffy corvid-like scavenger bird with glossy jet-black plumage marked by two bold crimson stripes across its primary wing feathers, a sharp hooked beak, and keen amber eyes. Its talons clutch scavenged daggers, bent arrowheads, and tarnished buckles.",
+      "pose": "Dynamic three-quarter fluttering hop, crimson-striped wings flared and metal scraps clutched in talons."
+    },
+    "shotalashu": {
+      "id": "O7EJDExSclMdUFWo",
+      "name": "Shotalashu",
+      "visual": "A large, graceful quadrupedal reptilian mount with sleek feline proportions, iridescent emerald-and-turquoise scales, and a long slender balancing tail. Vibrant crimson-and-gold crests and delicate sensory tendrils flare from its narrow, intelligent head above clawed paws.",
+      "pose": "Dynamic three-quarter bounding stride, neck arched gracefully and vibrant cranial crests flared."
+    },
+    "sky-fisher": {
+      "id": "DiU1sOTZHKbSQoKD",
+      "name": "Sky Fisher",
+      "visual": "A huge, floating jellyfish-like aerial predator with a bulbous, glassy transparent bell revealing faint pulsing internal coils of crimson and translucent organs. Dozens of gossamer stinging tendrils dangle beneath, tipped with tiny dark eye-like clusters.",
+      "pose": "Dynamic three-quarter drifting hover, translucent bell tilted forward and stinging tentacles trailing gracefully."
+    },
+    "soniphak": {
+      "id": "bu6iSeOO5ho0IIRS",
+      "name": "Soniphak",
+      "visual": "A huge, lean, drake-like winged predator with mottled stone-gray and ochre leathery hide, wide bat-like gliding wings, and wickedly hooked talons. Two bulbous, dish-shaped forward-facing auditory pseudo-eyes flank its crest above sharp, screeching jaws.",
+      "pose": "Dynamic three-quarter gliding swoop, broad wings swept wide and jaws open mid-screech."
+    },
+    "sporeback-frog": {
+      "id": "sHUhlm4zC6iK3GNn",
+      "name": "Sporeback Frog",
+      "visual": "A large, lumpy amphibian with damp earthy-brown and olive warty skin, sturdy digging hind legs, and a long sticky tongue. Dense patches of velvety toxic moss and clusters of vibrant purple-and-ochre toadstools sprout across its broad back, puffing fine spores.",
+      "pose": "Dynamic three-quarter crouched hop, mushroom-crusted back hunched and sticky tongue lashing forward."
+    },
+    "stargut-hydra": {
+      "id": "4UWIFQn7WLOMoKEY",
+      "name": "Stargut Hydra",
+      "visual": "A large, heavy-scaled five-headed hydra with jagged, metallic-flecked charcoal hide and glowing fissures of molten skymetal visible along its distended belly and throats. Five jagged-snouted heads drip sparks and glowing mineral slag from steel-hard fangs.",
+      "pose": "Dynamic three-quarter braced stance, five slag-dripping necks lunging forward from a glowing-bellied body."
+    },
+    "stonefish": {
+      "id": "3A8vgAWozHIc7gbY",
+      "name": "Stonefish",
+      "visual": "A tiny, lumpy, squat marine fish with rough, encrusted skin mottled in gray, rusty orange, and algae-green like jagged coral rock. Thirteen needle-sharp, venom-glanded dorsal spines bristle along its warty ridge above an upturned, scowling mouth.",
+      "pose": "Dynamic three-quarter low hover, broad pectoral fins fanned out and venomous dorsal spines erected."
+    },
+    "stonefish-swarm": {
+      "id": "rQYVJHpbcbBw6rnt",
+      "name": "Stonefish Swarm",
+      "visual": "A tight, cohesive cluster of dozens of warty, rock-textured reef fish mottled in gray, rust, and murky green. Each fish bristles with raised, venom-tipped dorsal spines and wide, gaping upturned mouths, forming a dense spiny mass.",
+      "pose": "Dynamic three-quarter surging cluster, dozens of spiny stonefish darting tightly forward together."
+    },
+    "stony-bat": {
+      "id": "cHAb5CflYMxet9pO",
+      "name": "Stony Bat",
+      "visual": "A small, chubby bat with broad leathery dark gray wings, oversized pointed ears, and a squat torso armored in small overlapping scales of dull iron. Wisps of chalky gray petrifying mist curl from its snub-nosed, fanged jaws.",
+      "pose": "Dynamic three-quarter fluttering hover, armored body angled forward and mist trailing from jaws."
+    },
+    "storm-snake": {
+      "id": "Im1rZmVvTuMtKjTD",
+      "name": "Storm Snake",
+      "visual": "A medium-sized, slender, wingless draconic serpent with tiny underdeveloped clawed limbs and shimmering, articulated silver-and-cobalt metallic scales. A crackling halo of bright blue-and-white static electricity flickers along its flared scales and tapering tail.",
+      "pose": "Dynamic three-quarter aerial S-curve, metallic scales flared wide amid crackling blue static arcs."
+    },
+    "sunscale-serpent": {
+      "id": "PPk05PmGPKCB9X7v",
+      "name": "Sunscale Serpent",
+      "visual": "A huge, radiant winged serpent clad in mirror-bright gold and molten-amber scales with blazing solar-flare crests crowning its head and spine. Sweeping golden-feathered wings and shimmering waves of solar heat trail from its sinuous, muscular coils.",
+      "pose": "Dynamic three-quarter soaring coil, golden wings spread wide and radiant jaws reared to strike."
+    },
+    "swordfish": {
+      "id": "usNtfeE0DVJKg2nu",
+      "name": "Swordfish",
+      "visual": "A large, sleek, bullet-shaped pelagic fish with glossy midnight-blue dorsal skin, silvery-white flanks, a tall sickle-shaped dorsal fin, and a sweeping crescent tail. Its upper jaw extends into a long, flattened, razor-edged bony bill.",
+      "pose": "Dynamic three-quarter high-speed turn, crescent tail flexed and long sword-like bill sweeping sideways."
+    },
+    "taldan-cave-squirrel": {
+      "id": "hqJN853rWhcwJi6q",
+      "name": "Taldan Cave Squirrel",
+      "visual": "A medium-sized, stout ground squirrel with dusty russet-and-tan fur, a dense bushy tail, and powerful curved burrowing claws. Its comically bulging cheek pouches are visibly studded and distended with gleaming uncut gems and glinting metallic nuggets.",
+      "pose": "Dynamic three-quarter upright stance, gem-stuffed cheeks puffed wide and digging claws raised."
+    },
+    "tardigrade-swarm": {
+      "id": "R8b09QvQAxMnjHTk",
+      "name": "Tardigrade Swarm",
+      "visual": "A tight, cohesive writhing cluster of dozens of plump, segmented eight-legged invertebrates with translucent amber-olive hides, tiny dark eyespots, and curved leg claws. Circular vacuum mouths with sharp stylets bristle outward alongside several curled, marble-like armored spheres.",
+      "pose": "Dynamic three-quarter tumbling mass, dozens of clawed tardigrades surging tightly forward together."
+    },
+    "therizinosaurus": {
+      "id": "oEsLvPz5woEJ4Z3p",
+      "name": "Therizinosaurus",
+      "visual": "A gargantuan, pot-bellied bipedal dinosaur covered in shaggy mottled ochre-and-russet feathers, with a long slender neck and a small, bird-like beaked head. Its muscular forearms terminate in six terrifying, yard-long curved scythe-like keratin claws.",
+      "pose": "Dynamic three-quarter towering stance, massive feathered body angled with giant scythe-claws slashing wide."
+    },
+    "thruneosaurus-rex": {
+      "id": "NlG7uRoG4hPE5ink",
+      "name": "Thruneosaurus Rex",
+      "visual": "A gargantuan, diabolical tyrannosaur with scorched crimson-and-obsidian armored scales, glowing hellfire veins along its neck, and curved devilish horns sweeping back from its brow. Smoldering flames lick between jagged fangs inside its massive, terrifying jaws.",
+      "pose": "Dynamic three-quarter thundering stride, horned head thrust forward with hellfire-lit jaws roaring wide."
+    },
+    "titanosaur": {
+      "id": "6RFHl13b3MZE1vlo",
+      "name": "Titanosaur",
+      "visual": "A gargantuan, towering sauropod dinosaur with thick, wrinkled slate-gray and earthy-olive hide studded with scattered bony osteoderms along its broad back. Pillar-like legs support its colossal torso between a soaring, graceful neck and a sweeping whip-like tail.",
+      "pose": "Dynamic three-quarter majestic stride, long neck arched high and massive tail curving behind."
+    },
+    "troodon": {
+      "id": "Rr6IJvc7GxRCeOhE",
+      "name": "Troodon",
+      "visual": "A medium-sized, slender bipedal dinosaur standing three feet tall with speckled russet-and-cream plumage, a graceful curved neck, and large, inquisitive golden eyes. Sharp serrated teeth line its narrow snout above agile grasping hands and sickle-clawed feet.",
+      "pose": "Dynamic three-quarter agile sprint, feathered tail outstretched and head tilted alertly forward."
+    },
+    "tyrafdir": {
+      "id": "VV19NGsVwqxL3X54",
+      "name": "Tyrafdir",
+      "visual": "A huge, serpentine fey-warped hydra with iridescent forest-green and violet mottled scales, heavy clawed limbs, and five sinuous necks crowned with frilled, fanged reptilian heads. Shimmering translucent illusory afterimage heads flicker around its real necks amid faint noxious mist.",
+      "pose": "Dynamic three-quarter coiled stance, real and shimmering illusory heads fanned menacingly forward."
+    },
+    "vibrant-pup-swarm": {
+      "id": "anyIh7T5RKBjYTc3",
+      "name": "Vibrant Pup Swarm",
+      "visual": "A tight, cohesive surging mass of dozens of small, hairless desert rodents with soft, dazzlingly mirror-reflective silver-and-rose iridescent skin and sharp protruding incisors. Packed shoulder-to-shoulder, their sleek bodies glint with bright specular flashes.",
+      "pose": "Dynamic three-quarter rushing wave, dozens of gleaming reflective rodents swarming tightly forward."
+    },
+    "virtuosic-lyrebird": {
+      "id": "jqlOMCrrDW07KFB0",
+      "name": "Virtuosic Lyrebird",
+      "visual": "A tiny, elegant songbird with rich chestnut-and-slate plumage, delicate clawed feet, and an extravagant, lyre-shaped fan of iridescent silver-and-violet tail feathers. Faint, shimmering motes of arcane light drift from its open beak and plumed crest.",
+      "pose": "Dynamic three-quarter strutting display, ornate lyre tail fanned high and beak open mid-song."
+    },
+    "warden-of-caverns-and-burrows": {
+      "id": "NYRk2xqxid0lfNka",
+      "name": "Warden of Caverns and Burrows",
+      "visual": "A gargantuan, primordial subterranean arthropod titan armored in craggy obsidian and basalt plates veined with glowing molten magma. Six colossal digging limbs, massive serrated mandibles, and a radiant crystalline-stone horned crown define its towering silhouette.",
+      "pose": "Dynamic three-quarter braced stance, magma-veined mandibles wide and horned crown lowered menacingly."
+    },
+    "warden-of-forests-and-meadows": {
+      "id": "Z5c8wJajbyEMNhEB",
+      "name": "Warden of Forests and Meadows",
+      "visual": "A gargantuan, primordial great fox woven from living russet bark, verdant moss, blooming vines, and lush emerald foliage cascading down its sweeping bushy tail. A majestic, branching antlered horned crown rises above its cunning, luminous amber eyes.",
+      "pose": "Dynamic three-quarter prowling pounce, vine-woven tail arched high and antlered head turned forward."
+    },
+    "warden-of-oceans-and-rivers": {
+      "id": "ApQvWxwCc5vtDvFD",
+      "name": "Warden of Oceans and Rivers",
+      "visual": "A gargantuan, primordial abyssal leviathan with translucent deep-indigo and seafoam hide veined with swirling cyan bioluminescence and frosted glacial ridges. Vast, sweeping tentacles writhe beneath a grand, jagged coral-and-ice horned crown.",
+      "pose": "Dynamic three-quarter surging coil, luminous tentacles fanned wide and horned crown angled forward."
+    },
+    "warden-of-peaks-and-skies": {
+      "id": "nQ6g5UbZFirINZoB",
+      "name": "Warden of Peaks and Skies",
+      "visual": "A gargantuan, primordial thunderbird with sweeping storm-white and slate-blue plumage edged in shimmering ice crystals and wind-whipped down. Huge razor talons, a massive hooked beak, and a radiant crystalline horned crown frame its fierce glowing eyes.",
+      "pose": "Dynamic three-quarter soaring dive, colossal crystal-rimmed wings spread wide and talons reaching forward."
+    },
+    "weremoose": {
+      "id": "D8Y8P3XHLTMPLYJf",
+      "name": "Weremoose",
+      "visual": "A large, towering humanoid-moose hybrid with a muscular torso clad in shaggy dark brown fur, rugged pelts, and heavy cloven-hooved legs. Its massive moose head bears sweeping palmate antlers, its hands gripping a heavy greataxe with a belt hatchet.",
+      "pose": "Dynamic three-quarter battle stance, greataxe held ready across chest and broad antlers lowered."
+    },
+    "wereshark": {
+      "id": "IaTdqm2wFMKkogEC",
+      "name": "Wereshark",
+      "visual": "A large, heavily muscled humanoid-shark hybrid with tough slate-gray skin, a pale underbelly, neck gill slits, a prominent dorsal fin, and a thick shark tail. Its toothy shark head snarls above tattered sailor breeches, webbed hands wielding a barbed steel trident.",
+      "pose": "Dynamic three-quarter lunging thrust, barbed trident aimed forward and jagged shark jaws snarling."
+    }
   }
 }

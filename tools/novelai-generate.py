@@ -282,9 +282,10 @@ def load_dotenv_key(env_path: Path, var_name: str = "NOVELAI_API_KEY") -> str:
 def main():
     parser = argparse.ArgumentParser(description="Human-initiated NovelAI V4.5 generator for missing core PF2e actors.")
     parser.add_argument("--key-file", help="Path to file containing NovelAI Persistent API Token (or use NOVELAI_API_KEY)")
-    parser.add_argument("--pack", required=True, help="Core PF2e pack name or key (e.g. npc-gallery or pf2e.npc-gallery)")
+    parser.add_argument("--pack", required=True, help="Core PF2e pack name or key (e.g. npc-gallery, pf2e.npc-gallery, or 'all' with --upgrade-v45)")
     parser.add_argument("--actor", help="Single actor fileSlug or id to generate")
     parser.add_argument("--interactive", action="store_true", help="Interactively prompt before each individual actor")
+    parser.add_argument("--upgrade-v45", action="store_true", help="Target existing art generated with NovelAI V4.5 (detected from raw PNG metadata) for V5 upgrade")
     parser.add_argument("--type", default="npc", help="Filter by actor type in interactive mode (default: npc, or 'all')")
     parser.add_argument("--model", default="nai-diffusion-5-full", help="NovelAI diffusion model (default: nai-diffusion-5-full)")
     parser.add_argument("--width", type=int, default=1024, help="Width (multiple of 64, default: 1024)")
@@ -313,8 +314,15 @@ def main():
             print("ERROR: Provide --key-file, set NOVELAI_API_KEY, or add NOVELAI_API_KEY to .env.", file=sys.stderr)
             sys.exit(2)
 
-    pack_key = args.pack if args.pack.startswith("pf2e.") else f"pf2e.{args.pack}"
-    actors = [a for a in json.loads(CORE_AUDIT_PATH.read_text(encoding="utf-8")) if a["pack"] == pack_key]
+    all_audit = json.loads(CORE_AUDIT_PATH.read_text(encoding="utf-8"))
+    if args.pack.lower() == "all":
+        if not args.upgrade_v45:
+            parser.error("--pack all is only supported with --upgrade-v45.")
+        pack_key = "all"
+        actors = all_audit
+    else:
+        pack_key = args.pack if args.pack.startswith("pf2e.") else f"pf2e.{args.pack}"
+        actors = [a for a in all_audit if a["pack"] == pack_key]
 
     if args.actor:
         a_low = args.actor.lower()
@@ -329,13 +337,31 @@ def main():
     if args.type != "all":
         actors = [a for a in actors if a.get("type") == args.type]
 
-    pending = [
-        a for a in actors
-        if not (ROOT / "art" / "portraits" / "pf2e" / a["packSlug"] / f"{a['fileSlug']}.webp").exists()
-    ]
-    print(f"Pack {pack_key}: {len(pending)} pending actor(s) (type={args.type}).")
+    if args.upgrade_v45:
+        from PIL import Image
+        raw_root = Path(args.raw_dir)
+        pending = []
+        for a in actors:
+            raw_png = raw_root / a["packSlug"] / f"{a['fileSlug']}_nai.png"
+            if not raw_png.exists():
+                continue
+            try:
+                with Image.open(raw_png) as im:
+                    src = im.info.get("Source") or ""
+            except Exception:
+                continue
+            if "V4.5" in src:
+                pending.append(a)
+        print(f"Pack {pack_key}: {len(pending)} V4.5 actor(s) queued for V5 upgrade (type={args.type}).")
+    else:
+        pending = [
+            a for a in actors
+            if not (ROOT / "art" / "portraits" / "pf2e" / a["packSlug"] / f"{a['fileSlug']}.webp").exists()
+        ]
+        print(f"Pack {pack_key}: {len(pending)} pending actor(s) (type={args.type}).")
     for idx, actor in enumerate(pending, 1):
-        print(f"\n[{idx}/{len(pending)}] {actor['name']} ({actor['size']} {', '.join(actor['traits'])})")
+        label = f"{actor['packSlug']} :: {actor['name']}" if pack_key == "all" else actor["name"]
+        print(f"\n[{idx}/{len(pending)}] {label} ({actor['size']} {', '.join(actor['traits'])})")
         choice = input("Generate with NovelAI? [y=generate / s=skip / q=quit]: ").strip().lower()
         if choice == "q":
             break
