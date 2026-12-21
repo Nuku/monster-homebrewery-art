@@ -25,18 +25,7 @@ https://github.com/SolMayer/Birreria-dei-Mostri/releases/latest/download/module.
 
 ### 2. Install `Birreria dei Mostri — Art Mapping`
 
-> **Note for Private Repositories:** Foundry VTT's built-in *Install Module* dialog fetches release URLs unauthenticated and cannot download directly from a **private** GitHub repository. Use the manual ZIP install below while this repository is private.
-
-#### Manual ZIP Installation (Recommended for Private Repo)
-1. Download **`monster-homebrewery-art.zip`** from the [latest GitHub Release](https://github.com/Nuku/monster-homebrewery-art/releases/latest).
-2. Open your Foundry VTT User Data folder → `Data/modules/`.
-3. Create a folder named `monster-homebrewery-art` and extract the contents of `monster-homebrewery-art.zip` into it so `module.json` sits at:
-   ```text
-   <FoundryUserData>/Data/modules/monster-homebrewery-art/module.json
-   ```
-4. Restart Foundry VTT (or return to Setup).
-
-#### Manifest URL Installation (If Repository Is Made Public)
+#### Manifest URL Installation
 ```text
 https://github.com/Nuku/monster-homebrewery-art/releases/latest/download/module.json
 ```
