@@ -30221,6 +30221,2772 @@
           }
         }
       }
+    },
+    "BQIJAzrLVCvv2yQE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/troubles-in-grayce-bestiary/carexilia.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/carexilia.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/carexilia.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "O5l94Emum5hWTiZ8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/troubles-in-grayce-bestiary/cruel-automatic-butler.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/cruel-automatic-butler.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/cruel-automatic-butler.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "u7kT6j1uCZGVDeyr": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/troubles-in-grayce-bestiary/crumbrunk.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/crumbrunk.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/crumbrunk.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ipKDFMBbBuJHYlEa": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/troubles-in-grayce-bestiary/damarys.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/damarys.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/damarys.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "5UN8SqEfnzVY6P2P": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/troubles-in-grayce-bestiary/durtik.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/durtik.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/durtik.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4YTRcoHtrzw7iP60": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/troubles-in-grayce-bestiary/ecaterina-tache.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/ecaterina-tache.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/ecaterina-tache.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "rQqEjKlfSBfvDcGj": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/troubles-in-grayce-bestiary/gauntling.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/gauntling.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/gauntling.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "OqbsNdSR6G08odm0": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/troubles-in-grayce-bestiary/genevye.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/genevye.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/genevye.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "gHEJR7R7CYBmG315": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/troubles-in-grayce-bestiary/krethark.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/krethark.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/krethark.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "65OzVr2FfL0mX3Qy": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/troubles-in-grayce-bestiary/path-river-peeler.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/path-river-peeler.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/path-river-peeler.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "qvHORqASyD9Poqym": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/troubles-in-grayce-bestiary/sangrist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/sangrist.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/sangrist.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "TpIuWrGVSvhqQ1e3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/troubles-in-grayce-bestiary/shiverscale-kobold.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/shiverscale-kobold.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/shiverscale-kobold.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MsELMjof55g0TOoB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/troubles-in-grayce-bestiary/sticky-toffee-hound.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/sticky-toffee-hound.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/sticky-toffee-hound.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "dnP7hXNE1CuhT6Zt": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/troubles-in-grayce-bestiary/studious-butler.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/studious-butler.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/studious-butler.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "3XAnernU8xBNNj0Q": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/troubles-in-grayce-bestiary/the-count-of-petals.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/the-count-of-petals.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/the-count-of-petals.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "KTCbS1jKAl0alIoK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/troubles-in-grayce-bestiary/the-dig-beast.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/the-dig-beast.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/the-dig-beast.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "LU5gXvTWKZKB4OXL": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/troubles-in-grayce-bestiary/whimsical-butler.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/whimsical-butler.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/whimsical-butler.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "tpt5Rm2kKybPleZX": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/troubles-in-grayce-bestiary/zini.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/zini.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/zini.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "8EwWPFAi4K8Qdymk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/troubles-in-grayce-bestiary/zoti.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/zoti.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/zoti.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "wN11zf2bN04vFx6Q": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/troubles-in-grayce-bestiary/zurkurk.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/zurkurk.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/troubles-in-grayce-bestiary/zurkurk.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
+  },
+  "pf2e.the-dead-gods-hand-bestiary": {
+    "Y0MSOv0l5ePhP3Co": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/azlanti-mystic.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/azlanti-mystic.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/azlanti-mystic.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "GEMV5dcsfSfExOkY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/blostin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/blostin.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/blostin.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "2OnNb1mf2eqYFVtS": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/cherub.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/cherub.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/cherub.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "csFQUqdby85fNSg6": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/deravon.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/deravon.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/deravon.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "vP8x4oN80AWooZ0Y": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/deravon-s-ghost.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/deravon-s-ghost.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/deravon-s-ghost.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "kzgh30gZ3A49O5Kq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/elharris.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/elharris.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/elharris.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "pMmijsNzZ4gYkmvJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/garenne.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/garenne.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/garenne.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "aw6GADkW6irVEoN7": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/greely.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/greely.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/greely.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "kTC9PGsWpNZE6MwY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/heart-of-sarnax.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/heart-of-sarnax.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/heart-of-sarnax.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "CMApn4xfIXGKtMZK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/irabel-of-eiseth.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/irabel-of-eiseth.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/irabel-of-eiseth.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "tU2tTah1qV3sOt28": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/jona-clay.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/jona-clay.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/jona-clay.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "8JbgbskxcU0EloJX": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/kalatryx.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/kalatryx.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/kalatryx.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "eI6rRuxIPSZcm9OC": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/kaltos-orthux.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/kaltos-orthux.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/kaltos-orthux.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JNShh0iI1ZUzQEXp": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/krell.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/krell.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/krell.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "M1IK1vGW83VnHYBK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/labella.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/labella.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/labella.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "O7dYMUmjENgExuFr": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/lord-pandelay.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/lord-pandelay.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/lord-pandelay.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "X7PaA6XgvrY5ByfM": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/mullun.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/mullun.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/mullun.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Ytp0kRaG8iexmPfN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/orthux-guard.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/orthux-guard.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/orthux-guard.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "DK6ioM2lVLvIeo0Z": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/reglok.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/reglok.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/reglok.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "AJ5LuNMVPLCydryP": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/reglok-s-mount.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/reglok-s-mount.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/reglok-s-mount.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "viafxrsGsWJEBRTM": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/sanctum-knight.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/sanctum-knight.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/sanctum-knight.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "qE7748DOHm0MxppT": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/shevala-iorae.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/shevala-iorae.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/shevala-iorae.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "bLd1LoITrkz9OkO9": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/shevala-iorae-recovered.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/shevala-iorae-recovered.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/shevala-iorae-recovered.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "oFK6kZAsaCe2Th41": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/shulgurk.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/shulgurk.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/shulgurk.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ImpMkG15WRIk4Quk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/thorgrim.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/thorgrim.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/thorgrim.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "fRjJkktWp7s8NBN7": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/ugothol-wretch.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/ugothol-wretch.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/ugothol-wretch.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "VDm2XhfNwhgiJOxD": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/vidileth.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/vidileth.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/vidileth.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "h2shgfJ8gfnJKSWI": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/weary.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/weary.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/weary.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "zFTfx1Q0oJxk8Bno": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/the-dead-gods-hand-bestiary/zulgara.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/zulgara.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/the-dead-gods-hand-bestiary/zulgara.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
+  },
+  "pf2e.blog-bestiary": {
+    "F8UHnGYafHS3Pnyt": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/ailuran.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/ailuran.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/ailuran.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "8Cbj8BtyRDerg4Lf": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/blarghest.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/blarghest.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/blarghest.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "z3u0OykjFKz9KJjk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/cacaodaemon.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/cacaodaemon.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/cacaodaemon.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "DqDwGNZzUrtlKJQ6": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/chea.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/chea.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/chea.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "PVLDkCH0syWw8ArW": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/demom.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/demom.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/demom.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "gSX7hcUFdtOt5a4I": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/divine-warden-of-brigh.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/divine-warden-of-brigh.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/divine-warden-of-brigh.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "tKrAtcACOtDnHLG0": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/duhgik.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/duhgik.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/duhgik.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "bupIhMxa1zvWI91a": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/dust-bunny-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/dust-bunny-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/dust-bunny-swarm.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "TejC7NPsqRPHwOe3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/edolpho-phinelli.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/edolpho-phinelli.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/edolpho-phinelli.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ssaJVgjmjvk9ezoe": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/eleukas.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/eleukas.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/eleukas.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "befgp7CwzDJ6LRa5": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/firebrand-brass-dragon-ancient.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/firebrand-brass-dragon-ancient.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/firebrand-brass-dragon-ancient.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "erbFDwCcn1qsJnxS": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/floolf.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/floolf.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/floolf.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "uPeDOylL6zsZKSIs": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/goblin-zombie.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/goblin-zombie.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/goblin-zombie.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "M6MAHeD7U52inXED": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/gristleburst.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/gristleburst.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/gristleburst.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "bCyzCto3GIqvWBoM": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/hellknight-centaur.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/hellknight-centaur.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/hellknight-centaur.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "oF1SkWMwJpWtKIoq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/kobold-tunnelrunner.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/kobold-tunnelrunner.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/kobold-tunnelrunner.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "L9Gg91HVIzYANuXK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/lisavet.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/lisavet.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/lisavet.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4BzHtRTPQ5mZj9Mr": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/nonsequitaur.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/nonsequitaur.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/nonsequitaur.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MO2QmDcf117b8FQk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/nosferotter.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/nosferotter.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/nosferotter.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "xkMQlY10mUIIkrfa": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/ogre-hurler.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/ogre-hurler.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/ogre-hurler.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JhC9sqhFy88lX4Xu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/pr-rall.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/pr-rall.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/pr-rall.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "h3qZZZ5PCbY87HZ4": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/psstpsstmitl.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/psstpsstmitl.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/psstpsstmitl.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "FdsQgecBdj4h5qca": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/rt5rrmn.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/rt5rrmn.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/rt5rrmn.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "9mD3SQoKORr1dP1v": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/squirrelwind.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/squirrelwind.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/squirrelwind.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "mngmrx4PtFoFMp5I": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/urok.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/urok.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/urok.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "8xPlavExNidQSFyb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/wendlyn.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/wendlyn.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/wendlyn.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "d0nNIzVZe1f81aAg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/weredigo.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/weredigo.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/weredigo.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Nd54wB2wWnpPbHCc": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/whispering-way-medusa.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/whispering-way-medusa.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/whispering-way-medusa.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "zvxYdvU6TAxoFMRu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/wordsmith.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/wordsmith.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/wordsmith.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "YuSniRhf05jBHwPy": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blog-bestiary/zhang-yong.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/zhang-yong.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blog-bestiary/zhang-yong.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
+  },
+  "pf2e.prey-for-death-bestiary": {
+    "40uSe7QRh13lfQUj": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/agent-of-taraksun.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/agent-of-taraksun.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/agent-of-taraksun.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "HY9CxgBtWQv7nYob": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/alktherisa-and-omprisgor.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/alktherisa-and-omprisgor.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/alktherisa-and-omprisgor.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "tKqmm3jB9aZBJYHN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/berserker-ordulf.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/berserker-ordulf.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/berserker-ordulf.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "WauAMtDTNY9fxlER": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/bloodfog.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/bloodfog.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/bloodfog.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JuL2zaUaQLWhCzdY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/bloody-hands.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/bloody-hands.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/bloody-hands.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "R4joDeUkjhfQQzL5": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/celasik.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/celasik.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/celasik.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "3j34FTWLjUIE5lCV": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/divine-living-rune.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/divine-living-rune.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/divine-living-rune.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "HGjUK9tbspkWVkYs": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/dronuk.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/dronuk.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/dronuk.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "3M9iQI58v6znvwuh": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/einherji-host.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/einherji-host.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/einherji-host.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "hmBLWazkYpUVtykK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/frost-roc.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/frost-roc.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/frost-roc.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "EId3hG8apXxXXKd4": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/frostripper.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/frostripper.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/frostripper.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "VUnzeDyz7gkJbS15": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/gorumite-infantry.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/gorumite-infantry.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/gorumite-infantry.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "rlnxG2z11YJY6bbt": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/gorumite-veteran.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/gorumite-veteran.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/gorumite-veteran.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "cdLWZaBUpy8N1xcV": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/gorumite-warpriest.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/gorumite-warpriest.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/gorumite-warpriest.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "p6ybCIixFTDnjS57": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/mantis-keeper.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/mantis-keeper.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/mantis-keeper.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "KQxkuDXkMv4JueTd": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/niesha.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/niesha.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/niesha.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "aCMI3wIUpJ3DxhSY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/ordulf-bladecaller.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/ordulf-bladecaller.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/ordulf-bladecaller.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ou2jlElpMdz63bM7": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/rage-rider.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/rage-rider.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/rage-rider.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "9MkqNYpvYvuBEDOA": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/red-mantis-assassin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/red-mantis-assassin.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/red-mantis-assassin.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4Fn8PNUU5ClaenZ9": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/red-mantis-conspirator.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/red-mantis-conspirator.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/red-mantis-conspirator.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "CYCW0cTo1Ycgy44F": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/rhysaphine.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/rhysaphine.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/rhysaphine.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ll6U1Rcxz6LBLfId": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/roc-rider.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/roc-rider.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/roc-rider.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "sCXNeaJBoVUqvjG0": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/saint-fang.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/saint-fang.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/saint-fang.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "O0RkhEkF2Ba7lBBo": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/saviya.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/saviya.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/saviya.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "iuXHPFyiSVV9F1fG": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/shirota.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/shirota.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/shirota.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "x96ZPVfaaamn0gjg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/silver-saber.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/silver-saber.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/silver-saber.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MWO2vF8WchOdQl7s": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/sister-maeri.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/sister-maeri.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/sister-maeri.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7IMAsoCGLJo9r8kK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/talaro.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/talaro.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/talaro.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "hsfuajOsakdZrZFZ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/temperbrand.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/temperbrand.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/temperbrand.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "TUIJIAnhjA3Hz2jn": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/the-first-blade.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/the-first-blade.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/the-first-blade.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "zKEvKKRpQUc5xtVa": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/the-promised-one.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/the-promised-one.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/the-promised-one.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JONtxbGJqM0Vpake": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/valkyrie-of-gorum.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/valkyrie-of-gorum.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/valkyrie-of-gorum.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "l85t2fmSY9WF5lby": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/valkyrie-tempest.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/valkyrie-tempest.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/valkyrie-tempest.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "kPZZQwWPQo9QBPjM": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/vatumledor.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/vatumledor.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/vatumledor.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "hu3uoNg2dgUsl81R": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/vofnir.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/vofnir.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/vofnir.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "HYb2Rjl1PaYqFKn0": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/prey-for-death-bestiary/zaiho.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/zaiho.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/prey-for-death-bestiary/zaiho.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
     }
   }
 }
