@@ -3564,5 +3564,641 @@
       "visual": "A large, heavily muscled humanoid-shark hybrid with tough slate-gray skin, a pale underbelly, neck gill slits, a prominent dorsal fin, and a thick shark tail. Its toothy shark head snarls above tattered sailor breeches, webbed hands wielding a barbed steel trident.",
       "pose": "Dynamic three-quarter lunging thrust, barbed trident aimed forward and jagged shark jaws snarling."
     }
+  },
+  "pf2e.shadows-at-sundown-bestiary": {
+    "abridan-ashau": {
+      "id": "litxGHyUUR64CWQJ",
+      "name": "Abridan Ashau",
+      "visual": "Gaunt, pallid human man with sunken dark-ringed eyes, thinning gray hair, and sickly mottled skin. He wears tattered dark slate clerical vestments bearing a tarnished silver spiral-of-bones emblem and grips a heavy iron-shod wooden staff.",
+      "pose": "Full-body three-quarter stance leaning forward, gripping his staff defensively with outstretched clawing fingers."
+    },
+    "acolyte-of-pharasma": {
+      "id": "Ry6Sih9K9iyhAN5C",
+      "name": "Acolyte of Pharasma",
+      "visual": "Young human cleric wearing layered slate-blue and black hooded robes trimmed with silver spiral embroidery and a matching silver spiral amulet at the chest. A leather belt holds a curved ceremonial silver dagger.",
+      "pose": "Full-body three-quarter stance stepping forward, one hand raising the curved dagger at the ready."
+    },
+    "aliriel": {
+      "id": "0jAkZcP5559iO0wo",
+      "name": "Aliriel",
+      "visual": "Pale, aristocratic undead woman with razor-sharp fangs, elongated black talons, and long flowing dark hair. She wears ornate ancient crimson-and-black runic robes wreathed in billowing tendrils of pitch-black shadow.",
+      "pose": "Full-body three-quarter hovering stance with clawed hands raised and dark robes flaring wide."
+    },
+    "bishop-keppira-d-bear": {
+      "id": "6RVzMyC9c61J616H",
+      "name": "Bishop Keppira D'Bear",
+      "visual": "Tall, austere corpse-pale woman with pronounced fangs, piercing pale eyes, and long dark-nailed claws. She wears elaborate dark blue-and-black silver-trimmed bishop vestments and a tall embroidered miter trailed by curling black shadow wisps.",
+      "pose": "Full-body three-quarter commanding stance, striding forward with clawed hands spread and vestments sweeping."
+    },
+    "ibrique": {
+      "id": "PRw22TOw6Z7ke5yp",
+      "name": "Ibrique",
+      "visual": "Small, hunched blue-gray undead humanoid with wild tangled white hair, bulging milky eyes, and a wide fanged maw. Draped in ragged dark cloth scraps and bone trinkets, her wiry arms end in jagged, filthy claws.",
+      "pose": "Full-body three-quarter crouched pouncing stance, clawed hands low and fanged jaws snapping forward."
+    },
+    "ileosa-s-shell": {
+      "id": "sawfqpGNObMA41at",
+      "name": "Ileosa's Shell",
+      "visual": "Desiccated, corpse-pale undead woman with hollow sunken eyes, long tangled dark hair, sharp fangs, and blackened claws. She wears a tattered blood-crimson courtly gown, corroded gold jewelry, and a warped metallic circlet.",
+      "pose": "Full-body three-quarter predatory lunge, torso twisted forward with bared fangs and reaching claws."
+    },
+    "loreavor": {
+      "id": "sEss0ea0kYrkkti8",
+      "name": "Loreavor",
+      "visual": "Three-foot-long, pale translucent wormlike creature with a softly segmented cylindrical body. Dozens of eerie, half-formed humanoid faces with open mouths and hollow eyes bulge continuously along its undulating flanks.",
+      "pose": "Full-body three-quarter sinuous hovering S-curve, front segments coiled and angled inquisitively forward."
+    },
+    "lorthact": {
+      "id": "JzoZZ0SurEHMeAPR",
+      "name": "Lorthact",
+      "visual": "Tall, lean crimson-skinned devil with swept-back black horns, folded leathery bat-like wings, sharp claws, and a trimmed dark beard. He wears immaculate gold-trimmed dark scholarly robes and wields an ornate rune-carved arcane staff.",
+      "pose": "Full-body three-quarter regal stride, wings flared slightly while leveling his rune-carved staff ahead."
+    },
+    "profane-ghoul": {
+      "id": "8optIXEiVUjfY0ph",
+      "name": "Profane Ghoul",
+      "visual": "Emaciated, ash-gray undead humanoid with taut sinewy limbs, patchy hair, glowing sunken eyes, jagged fangs, and elongated stained claws. Torn linen rags and tarnished iron unholy charms hang loosely from its bony frame.",
+      "pose": "Full-body three-quarter feral crouch, leaning low on bent legs with claws poised to slash."
+    },
+    "scarlet-walker": {
+      "id": "8oeuD5h4OzXsxZS5",
+      "name": "Scarlet Walker",
+      "visual": "Huge spider-like aberration with a bloated crimson-and-black segmented carapace, clusters of glaring red eyes, and a fanged maw ringed by writhing scarlet tentacles. Eight long, spindly jointed limbs end in curved obsidian claws.",
+      "pose": "Full-body three-quarter rearing stance, front legs and crimson tentacles lashing forward aggressively."
+    },
+    "strigoi-progenitor": {
+      "id": "wCztuDEePLs9ZsEl",
+      "name": "Strigoi Progenitor",
+      "visual": "Regal, deathly pale ancient humanoid with subtle sharp fangs, elongated clawed fingers, and dark slicked hair. Clad in richly embroidered crimson-and-gold runic oracle vestments, dense tendrils of ink-black shadow coil continuously around its silhouette.",
+      "pose": "Full-body three-quarter levitating stance, head tilted with one clawed hand extended in invocation."
+    },
+    "strigoi-servant": {
+      "id": "OsRWaQVTonZBmZo1",
+      "name": "Strigoi Servant",
+      "visual": "Lithesome, pale-skinned undead humanoid with sharp fangs, clawed hands, and cold dark eyes. Wearing fitted dark leather armor and a hooded cloak, it carries a notched steel longsword and a slung recurve shortbow with faint black shadow wisps trailing its limbs.",
+      "pose": "Full-body three-quarter guarded fighting stance, longsword angled forward and cloak swirling behind."
+    },
+    "yniesse-zenderholm": {
+      "id": "km4jIE3xBRZoY9o7",
+      "name": "Yniesse Zenderholm",
+      "visual": "Stern human warrior woman with tightly bound dark hair, wearing polished charcoal-steel breastplate over chainmail and a crimson surcoat. She wields a steel longsword and strapped metal kite shield, with a shortbow and quiver slung across her back.",
+      "pose": "Full-body three-quarter combat stance, shield braced forward and longsword drawn back to strike."
+    }
+  },
+  "pf2e.night-of-the-gray-death-bestiary": {
+    "chakanaj": {
+      "id": "OVpZhrhP87gQiLGO",
+      "name": "Chakanaj",
+      "visual": "Tiny, grotesque winged fiend with exposed pale muscle and bone, ragged leathery wings, and oversized twitching ears. Six barbed, spindly insectoid legs dangle beneath its scrawny hunchbacked torso.",
+      "pose": "Full-body three-quarter darting mid-flight posture, ragged wings swept wide and barbed legs curled."
+    },
+    "conqueror-worm": {
+      "id": "vgWT4zQJkohRkuSI",
+      "name": "Conqueror Worm",
+      "visual": "Colossal, thick-bodied segmented worm with mottled pale-gray and bruised-violet slimy hide and pulsing fleshy ridges. Its blunt head splits into a cavernous circular maw lined with concentric rows of curved teeth and tiny pale eyes.",
+      "pose": "Full-body three-quarter towering coiled rear, massive toothed maw gaping wide and angled forward."
+    },
+    "gray-death": {
+      "id": "H2yR0dc1ztkwvOQl",
+      "name": "Gray Death",
+      "visual": "Huge, translucent ash-gray spectral entity composed of billowing tattered shrouds and wispy vapor. A hollow, screaming face looms at its crest while dozens of elongated, clawed ghostly hands erupt from its swirling torso.",
+      "pose": "Full-body three-quarter surging floating stance, spectral shrouds flaring and ghostly hands lunging outward."
+    },
+    "gray-gardener-assassin": {
+      "id": "7jALXqInrmh428DW",
+      "name": "Gray Gardener Assassin",
+      "visual": "Lithe human figure dressed head-to-toe in a hooded ash-gray cloak, fitted charcoal leather armor, and a smooth, expressionless gray metal mask. One gloved hand holds a curved steel kukri while the other grips a compact hand crossbow.",
+      "pose": "Full-body three-quarter low stalking stride, hand crossbow aimed ahead and kukri held back."
+    },
+    "gray-gardener-director-general": {
+      "id": "aufhOvDz7EBjbxaQ",
+      "name": "Gray Gardener Director General",
+      "visual": "Commanding human figure in a tailored charcoal-gray greatcoat with silver embroidery, high upturned collar, dark leather gloves, and a blank burnished gray full-face mask. A slender silver-pommeled sword cane and ornate belt dagger complete the ensemble.",
+      "pose": "Full-body three-quarter poised dueling stance, sword cane drawn and angled cleanly toward the viewer."
+    },
+    "gray-gardener-enforcer": {
+      "id": "s7lkV69f0RRHwFEU",
+      "name": "Gray Gardener Enforcer",
+      "visual": "Hulking, broad-shouldered figure with gray-tinged rotting skin visible beneath heavy ash-gray hooded robes and iron-studded leather armor. A cracked blank gray metal mask covers its face, and heavy spiked iron chains wrap its gauntleted forearms.",
+      "pose": "Full-body three-quarter menacing advance, swinging a length of spiked iron chain across its front."
+    },
+    "guillotine-golem": {
+      "id": "dwOxqAJibYABcbW0",
+      "name": "Guillotine Golem",
+      "visual": "Hulking humanoid construct assembled from weathered dark oak timbers, rusted iron plates, and heavy bolted chains. Its open wooden torso frames a vertical guillotine housing a massive, notched steel blade stained with dark green venom.",
+      "pose": "Full-body three-quarter heavy marching stride, massive timber arms swinging with blade raised high."
+    },
+    "keznin-nevarmo": {
+      "id": "BWkN2cJBi6LtQJs3",
+      "name": "Keznin Nevarmo",
+      "visual": "Black-feathered crow-headed tengu with sharp dark eyes and a hooked black beak. Wearing a patched charcoal apothecary coat and leather bandolier packed with glass herb vials and dried botanical pouches, he grips a gnarled wooden staff.",
+      "pose": "Full-body three-quarter cautious stance, head cocked sharply while planting his gnarled staff forward."
+    },
+    "mateena-lumlin": {
+      "id": "M2X9UUVefBA8x9gk",
+      "name": "Mateena Lumlin",
+      "visual": "Poised human woman wearing a fitted slate-gray tailored coat with silver-trimmed lapels, dark hooded cape, leather gloves, and a smooth blank gray half-mask. She wields an unsheathed slender sword cane with a dagger tucked at her waist.",
+      "pose": "Full-body three-quarter balanced fencer's stance, sword cane extended forward and cape sweeping aside."
+    },
+    "miss-whisper": {
+      "id": "w7Y6zn3wRabuOdNv",
+      "name": "Miss Whisper",
+      "visual": "Gaunt, corpse-pale fiendish woman with hollow black eyes, tangled pale hair, and long barbed claws. She wears a tattered, thorn-woven ivory bridal gown whose trailing hem unravels into writhing thorny vines and pale tendrils.",
+      "pose": "Full-body three-quarter gliding stride, clawed hands beckoning while thorny gown vines lash outward."
+    },
+    "pageant-troupe": {
+      "id": "HK51NfMiYq9H1Pbm",
+      "name": "Pageant Troupe",
+      "visual": "Compact, disciplined formation of life-sized sculpted reddish-brown terra-cotta clay warriors marked with fine kiln cracks. Each figure wears painted theatrical ceramic masks and ornate ribbed clay lamellar armor, carrying round clay shields and bronze-tipped polearms.",
+      "pose": "Full-body three-quarter tight marching phalanx, shields locked in front and polearms leveled together."
+    },
+    "riekanoy": {
+      "id": "rxfr3POtEtwqg5F4",
+      "name": "Riekanoy",
+      "visual": "Lithe, pale blue-green aquatic fey woman with webbed fingers, sharp translucent teeth, and iridescent fish-scale patches along her slender limbs. An impossibly long, billowing mane of dripping dark hair coils around her like living serpents.",
+      "pose": "Full-body three-quarter sinuous swaying stance, arms graceful while long dark hair whips forward."
+    },
+    "tumblak": {
+      "id": "9TmGRq1HjPwy1CLq",
+      "name": "Tumblak",
+      "visual": "Floating, translucent smoky-gray fiendish torso wrapped in spectral rusted chains and rotting linen bindings. Its hollow-eyed head gapes in a silent scream, and two oversized, shadowy clawed fists dangle from wispy, elongated arms.",
+      "pose": "Full-body three-quarter hunched hovering lunge, massive shadowy fists raised and spectral chains trailing."
+    },
+    "worm-prophet": {
+      "id": "vLhDuiBojzeLuWdo",
+      "name": "Worm Prophet",
+      "visual": "Pale, gaunt robed human cultist wearing a tattered ash-gray hooded mantle and a smooth blank gray mask, with dark bulging veins pulsing along the neck. One hand clutches a wavy-bladed steel dagger while the other holds a leather-bound tome.",
+      "pose": "Full-body three-quarter zealous stride, wavy dagger raised high and leather tome braced against torso."
+    },
+    "zintaya-calbieste": {
+      "id": "sBA27jit7zaH14tK",
+      "name": "Zintaya Calbieste",
+      "visual": "Slender, pale-skinned elf with pointed ears, unnaturally elongated fingers, and dark-veined eyes visible through the slits of a smooth gray mask. Clad in a hooded charcoal cloak and dark leather, she carries a curved kukri and sleek hand crossbow.",
+      "pose": "Full-body three-quarter agile crouched stance, hand crossbow leveled ahead and kukri angled low."
+    }
+  },
+  "pf2e.dawn-of-the-frogs": {
+    "angry-raven": {
+      "id": "xeFY40lXIjOm7PXO",
+      "name": "Angry Raven",
+      "visual": "Tiny glossy jet-black raven with ruffled, bristling neck feathers, fierce dark eyes, and a sharp hooked black beak. Its scaled black feet end in gripping curved talons, with sleek layered wing feathers.",
+      "pose": "Full-body three-quarter aggressive flutter, wings spread wide and hooked beak snapping forward."
+    },
+    "boggard-guard": {
+      "id": "l3MYhdQfA9yvfQw4",
+      "name": "Boggard Guard",
+      "visual": "Squat, muscular frog-headed humanoid with warty olive-green skin, bulging yellow eyes, and a wide mouth housing a long sticky tongue. Wearing crude stitched hide armor, it carries a heavy knotted wooden club and leather sling.",
+      "pose": "Full-body three-quarter wide-legged guard stance, wooden club raised over one shoulder and sling ready."
+    },
+    "boggard-guard-the-dragon-s-crown": {
+      "id": "i1eNojElEVMMliTv",
+      "name": "Boggard Guard (The Dragon's Crown)",
+      "visual": "Burly, warty dark-green frog humanoid with wide amber eyes, webbed hands and feet, and a bloated ridged throat sac. Clad in scavenged studded leather scraps, it grips a heavy spiked iron morningstar.",
+      "pose": "Full-body three-quarter lunging combat stance, spiked morningstar swung forward with throat sac puffed."
+    },
+    "clabberfang": {
+      "id": "xqUqSDb2bNcqUhT0",
+      "name": "Clabberfang",
+      "visual": "Gaunt, hairless pale-fleshed humanoid aberration with a vertically split fanged lower jaw, sunken black eyes, ribbed torso, and taloned fingers. Mismatched stolen trinkets dangle from its belt as it grips a tarnished steel glaive.",
+      "pose": "Full-body three-quarter hunched predatory stance, glaive leveled forward and split jaw gaping wide."
+    },
+    "giant-swamp-fly": {
+      "id": "vhui7HupOyezwoSZ",
+      "name": "Giant Swamp Fly",
+      "visual": "Medium bloated insect with an iridescent dark green-and-black chitinous carapace, huge faceted crimson compound eyes, and six bristling black legs. Translucent veined wings arch from its thorax above serrated, dripping mandibles.",
+      "pose": "Full-body three-quarter hovering swoop, veined wings blurred outward and spiny legs reaching forward."
+    },
+    "goblin-poppet": {
+      "id": "VaDu4qYxkUy7wkgJ",
+      "name": "Goblin Poppet",
+      "visual": "Small stitched burlap-and-rag doll shaped like a wide-headed goblin with mismatched button eyes, a jagged black-yarn grin, and sewing pins protruding from its stuffed torso. It clutches a rusty miniature dogslicer and scrap-cloth sling.",
+      "pose": "Full-body three-quarter jaunty lunging stance, miniature dogslicer brandished high and arms flung wide."
+    },
+    "gorst-mundalew": {
+      "id": "Ri1FhJT8Jj6W6Rm3",
+      "name": "Gorst Mundalew",
+      "visual": "Burly, disheveled middle-aged human man with a bulbous red nose, scruffy beard, rumpled stained linen shirt, and unbuttoned leather vest. Heavy boots ground his stocky frame, and one thick fist grips a dented pewter tankard.",
+      "pose": "Full-body three-quarter unsteady brawling stance, pewter mug swung back and free fist raised."
+    },
+    "jigsaw-shark": {
+      "id": "sV2Rqj0xuzklg1UT",
+      "name": "Jigsaw Shark",
+      "visual": "Sleek, muscular slate-gray shark with a pale underbelly, sharp dorsal and pectoral fins, five gill slits, and dark jagged puzzle-like markings along its flanks. Its wide underslung jaws bristle with rows of serrated triangular teeth.",
+      "pose": "Full-body three-quarter curving swimming lunge, tail swept sharply and toothed jaws snapping open."
+    },
+    "king-stankus": {
+      "id": "YPyw9jQlFnb5iHwq",
+      "name": "King Stankus",
+      "visual": "Small, thick-bodied dark-green scaly serpent topped with a bulbous, wide-eared goblin head featuring wicked yellow eyes and sharp fangs. A crooked, dented miniature tin crown sits perched between its pointed ears.",
+      "pose": "Full-body three-quarter tightly coiled striking stance, goblin head reared high with fangs bared."
+    },
+    "leather-cap": {
+      "id": "X5uEvNj26g4RBPqw",
+      "name": "Leather Cap",
+      "visual": "Small humanoid fungus creature with a broad, leathery dark-brown toadstool cap for a head, pale fibrous stalk torso, and knobby root limbs. Glowing amber eyes peer beneath the ridged gills while plump spore pods cling to its belt.",
+      "pose": "Full-body three-quarter nimble throwing stance, one knobby arm cocked back holding a spore pod."
+    },
+    "poppy": {
+      "id": "rB5PGOKN1b8SukWs",
+      "name": "Poppy",
+      "visual": "Large, heavy-bodied matte-black alligator with thick ridged armored scales, powerful clawed legs, and a muscular tail. Clusters of swollen, oily black pustules stud its back and flanks behind a broad, tooth-lined snout.",
+      "pose": "Full-body three-quarter low lunging charge, armored body coiled and toothy jaws snapping wide."
+    },
+    "ratfolk-ambusher": {
+      "id": "Ita05Uj0S1Z5OUsz",
+      "name": "Ratfolk Ambusher",
+      "visual": "Small, wiry brown-furred rat-headed humanoid with pointed ears, twitching whiskers, sharp incisors, and a long bare tail. Wearing a patched dark hood and fitted leather vest, it wields a steel dagger and compact hand crossbow.",
+      "pose": "Full-body three-quarter crouched ambush stance, hand crossbow aimed forward and dagger held low."
+    },
+    "swamp-beetle": {
+      "id": "CqxFNfE0z7B08zSV",
+      "name": "Swamp Beetle",
+      "visual": "Small, low-slung beetle with a thick olive-brown domed carapace, six spiky jointed legs, and long twitching antennae. Oversized curved pinching mandibles jut from its head, glistening with thick greenish bile.",
+      "pose": "Full-body three-quarter braced skittering stance, carapace tilted forward with dripping mandibles parted wide."
+    },
+    "two-tusk": {
+      "id": "bavfAXo1SyFkSNOg",
+      "name": "Two Tusk",
+      "visual": "Large, squat pale-white amphibious frog-beast with thick bloated limbs, wide webbed feet, and glistening resin-oozing pustules across its back. Two massive, curving ivory tusks jut upward from its broad lower jaw.",
+      "pose": "Full-body three-quarter heavy charging crouch, head lowered to gore with massive ivory tusks."
+    },
+    "velour": {
+      "id": "yPYQC2bfOYmqcfIB",
+      "name": "Velour",
+      "visual": "Tiny, wiry crimson-skinned fiend with small curved black horns, oversized pointed ears, leathery bat wings, and a sharp mischievous grin. A long, whip-like tail arches over its back, tipped with a barbed venomous stinger.",
+      "pose": "Full-body three-quarter hovering impish crouch, wings fluttering and barbed tail curved ready to strike."
+    },
+    "young-monitor-lizard": {
+      "id": "uA7Ptt5Q7TjoqzNo",
+      "name": "Young Monitor Lizard",
+      "visual": "Medium, lean mottled brown-and-tan reptile with pebbled scales, a narrow tapered snout, and a flickering forked tongue. Muscular sprawled legs end in curved claws, balanced by a long, tapering whip-like tail.",
+      "pose": "Full-body three-quarter lurching stride, torso swung low with jaws parted and tail curving behind."
+    },
+    "zungur": {
+      "id": "PwZjhZ7Y5LORHLhf",
+      "name": "Zungur",
+      "visual": "Hulking, warty mottled-green frog humanoid with fierce amber eyes, a swollen ridged throat sac, and broad webbed limbs. Adorned with bone-and-feather necklaces and a tattered hide loincloth, it grips a weathered three-pronged iron trident.",
+      "pose": "Full-body three-quarter dominant stance, iron trident thrust forward and throat sac inflated wide."
+    }
+  },
+  "pf2e.rusthenge-bestiary": {
+    "clockwork-belimarius": {
+      "id": "romVSuOVkSVFwsN4",
+      "name": "Clockwork Belimarius",
+      "visual": "Ornate humanoid brass-and-steel automaton sculpted into a regal female figure, packed with interlocking precision gears, springs, and a rear winding key. A glowing emerald arcane stone and protruding metal wand sit embedded in its chest, while articulated hands grip a polished steel halberd.",
+      "pose": "Standing tall in a three-quarter stance, halberd angled forward and chest wand aimed"
+    },
+    "clockwork-serpent-spy": {
+      "id": "DetuCfGXs1UGdVdz",
+      "name": "Clockwork Serpent Spy",
+      "visual": "Tiny mechanical serpent assembled from overlapping brass plates, delicate copper coils, and exposed clockwork gears with a miniature winding key along its spine. Twin glass lens eyes flank a hinged jaw housing a spinning, razor-sharpened steel gear.",
+      "pose": "Coiled in a three-quarter rear-up, metallic head cocked forward with gear jaws open"
+    },
+    "dretch": {
+      "id": "yscVNbJvyotk9NLG",
+      "name": "Dretch",
+      "visual": "Squat, bloated small fiend with sagging folds of mottled gray-green skin, patchy coarse bristles, and awkwardly proportioned spindly limbs. A wide, snarling mouth brims with crooked fangs, while stubby clawed hands grip a red-hot iron light mace.",
+      "pose": "Hunched forward in a three-quarter crouch, heated mace raised and clawed hand outstretched"
+    },
+    "fallen-acolyte": {
+      "id": "LeN4l03TAmPiAjdK",
+      "name": "Fallen Acolyte",
+      "visual": "Gaunt, wild-eyed human dressed in frayed, rust-stained dark priestly robes layered over worn leather straps. A scratched, defaced iron medallion hangs from the neck, and calloused fingers clutch a curved, pitted iron sickle.",
+      "pose": "Lunging forward in a three-quarter combat stance, iron sickle brandished at chest height"
+    },
+    "glutu": {
+      "id": "GtI25Mqe9uQxandy",
+      "name": "Glutu",
+      "visual": "Hulking, warty green-and-brown male frog-humanoid with bulging yellow eyes, a swollen ribbed throat sac, and a thick uncurled pink tongue. Draped in tattered hide vestments strung with bone fetishes, his webbed hands wield a barbed leather whip.",
+      "pose": "Braced in a wide three-quarter stance, vocal sac puffed and coiled whip snapped back"
+    },
+    "knurr-ragnulf": {
+      "id": "5WblkuUbhqpFk7iu",
+      "name": "Knurr Ragnulf",
+      "visual": "Broad-shouldered, scowling male dwarf with a thick braided iron-gray beard, weathered scarred cheeks, and heavy brows. Armored in riveted chainmail and dark studded leather plates, he grips a hefty, notched steel warhammer.",
+      "pose": "Planted in a sturdy three-quarter stance, warhammer hefted across one broad shoulder"
+    },
+    "meitremar": {
+      "id": "FPIjWBVNisjWRXHp",
+      "name": "Meitremar",
+      "visual": "Lean, intense male human clad in layered crimson-and-rust cultist robes fastened with corroded iron chains and jagged metal clasps. His gaunt hands wield a heavy, rust-crusted iron pick with a wickedly curved point.",
+      "pose": "Striding forward in a three-quarter stance, iron pick raised high and free hand gesturing"
+    },
+    "ordwi": {
+      "id": "ye8Niis34NfY30TS",
+      "name": "Ordwi",
+      "visual": "Athletic female human with tousled hair and a confident expression, wearing practical travel-worn leather armor beneath a dark half-cloak. A silver tankard medallion hangs at her hip beside pouches, and she holds a sleek steel rapier.",
+      "pose": "Poised in an agile three-quarter fencing stance, rapier extended and off-hand raised"
+    },
+    "primordial-envy": {
+      "id": "FUxaVKVEV8eOuTVB",
+      "name": "Primordial Envy",
+      "visual": "Large, heaving mound of viscous, translucent emerald-green sludge threaded with swirling pale arcane runes and suspended crystalline flecks. Thick, dripping gelatinous pseudopods swell and lash outward from its undulating, glossy surface.",
+      "pose": "Surging forward in a three-quarter silhouette, twin heavy pseudopods arching outward to strike"
+    },
+    "rust-zombie": {
+      "id": "UMDbYqoMhnLZQ2gf",
+      "name": "Rust Zombie",
+      "visual": "Decaying human corpse with slack, mottled gray-brown flesh heavily encrusted in flaking orange-red iron rust and crusty sores. Tattered clothing clings to its gaunt frame, with cracked yellowed teeth and corroded, jagged fingernails.",
+      "pose": "Shambling forward in a crooked three-quarter lurch, arms outstretched and jaws gaping wide"
+    },
+    "rustsworn-initiate": {
+      "id": "ARjMJb6LCtwdNDM6",
+      "name": "Rustsworn Initiate",
+      "visual": "Wiry human zealot clothed in ragged rust-brown hooded robes bound with patched leather belts and oxidized iron buckles. Streaks of reddish iron-oxide pigment mark the face, and one hand grips a pitted iron dagger.",
+      "pose": "Crouched low in a tense three-quarter stance, iron dagger held low and ready"
+    },
+    "severed-head": {
+      "id": "BXS36BprDgzSnXuZ",
+      "name": "Severed Head",
+      "visual": "Tiny decapitated rotting human head with pallid, shriveled skin speckled with flaking orange-red rust patches and sunken dark eye sockets. Ragged tatters of dried neck sinew dangle beneath its snapping, yellowed jaws.",
+      "pose": "Hovering tilted in a three-quarter profile, jaws stretched wide in a vicious bite"
+    },
+    "starving-werebat": {
+      "id": "otBXbd41vVLZW1xv",
+      "name": "Starving Werebat",
+      "visual": "Emaciated small humanoid-bat hybrid with gaunt slate-gray skin, oversized pointed ears, and a fang-lined snout. Furless leathery wings stretch from spindly, clawed arms draped in tattered gray rags, one bony hand clutching a jagged dagger.",
+      "pose": "Hunched in a feral three-quarter crouch, wings flared wide and dagger thrust forward"
+    },
+    "theiltemar": {
+      "id": "RnqXo9fN1ST0kOZ5",
+      "name": "Theiltemar",
+      "visual": "Tall humanoid skeleton of tarnished, dark bones heavily crusted with flaking orange-red rust and draped in decaying ceremonial rags. Corroded iron ornaments dangle from its ribs, and elongated bony fingers end in sharp, rust-dusted claws.",
+      "pose": "Advancing in a rigid three-quarter stride, rusted skeletal claws splayed outward to slash"
+    },
+    "trygve": {
+      "id": "1oVJFDY5BJQxO3k9",
+      "name": "Trygve",
+      "visual": "Burly, broad-chested human smith with soot-smudged skin and corded forearms, wearing a thick scorched leather apron over a coarse linen tunic and heavy leather gloves. One sturdy hand grips a short-handled iron light hammer.",
+      "pose": "Braced in a solid three-quarter stance, iron hammer cocked back for a heavy swing"
+    },
+    "vanda": {
+      "id": "H3Ma71C2ZEku2RdG",
+      "name": "Vanda",
+      "visual": "Sturdy, battle-worn female human warrior clad in scuffed metal scale armor, heavy leather boots, and a weathered dark cloak over broad shoulders. Both gauntleted hands clasp the wrapped hilt of a long steel greatsword.",
+      "pose": "Planted in a resolute three-quarter guard, greatsword angled diagonally across her body"
+    },
+    "vlorian-cythnigot": {
+      "id": "heYhZGnVa9XSFuUN",
+      "name": "Vlorian Cythnigot",
+      "visual": "Twisted, bloated four-legged corpse-shell warped into an alien quadruped bristling with flaking rust-colored fungal plates. A long, sinewy pale-violet fungal stalk erupts from its back, curving forward into a snapping set of multi-fanged jaws.",
+      "pose": "Stalking in a low three-quarter prowl, dorsal fungal stalk coiled forward to strike"
+    },
+    "zaiox": {
+      "id": "vQeUoEfY80yBs0Bb",
+      "name": "Zaiox",
+      "visual": "Wiry three-foot-tall male dero with smooth gray-blue skin, milky pupil-less white eyes, and a wild shock of off-white hair. Clad in dark hooded vestments lined with glinting metal tools, he holds a hooked iron aklys on a leather tether.",
+      "pose": "Leaning forward in a sinister three-quarter stance, tethered aklys poised to hurl"
+    }
+  },
+  "pf2e.menace-under-otari-bestiary": {
+    "bugbear-tormentor-bb": {
+      "id": "B1c59la6OoRiWMmX",
+      "name": "Bugbear Tormentor (BB)",
+      "visual": "Hulking, broad-shouldered goblinoid covered in coarse rusty-brown fur with a flat snarling snout, wide pointed ears, and jagged fangs. Dressed in patched dark leather armor, its heavy hands brandish a curved steel sickle and a keen dagger.",
+      "pose": "Prowling forward in a predatory three-quarter crouch, sickle and dagger crossed low"
+    },
+    "crawling-hand-bb": {
+      "id": "TciT0K3eNqiTyxsr",
+      "name": "Crawling Hand (BB)",
+      "visual": "Tiny severed human hand with mottled, pallid gray rotting flesh and exposed bone protruding from the ragged wrist stump. Five gnarled, sinewy fingers end in long, jagged blackened fingernails arched downward.",
+      "pose": "Scuttling in a three-quarter crab-like crouch, clawed fingers splayed and poised to leap"
+    },
+    "ferrous-butterfly-bb": {
+      "id": "g9RxHRpIK4GFFjQv",
+      "name": "Ferrous Butterfly (BB)",
+      "visual": "Turkey-sized insectile metal elemental with a sleek, segmented dark-iron thorax, curled metallic antennae, and slender wire-like legs. Broad, angular wings consist of dozens of overlapping, gleaming razor-edged steel blades and jagged metallic scales.",
+      "pose": "Banking sharply in a three-quarter swoop, bladed metal wings swept wide and angled"
+    },
+    "giant-fly-bb": {
+      "id": "t8mDlH0ELLKtm7WG",
+      "name": "Giant Fly (BB)",
+      "visual": "Medium bloated insect with a glossy black-and-iridescent-green bristled carapace, huge faceted crimson eyes, and veined translucent wings. Six twitching, spine-haired legs support a bulky abdomen, with dripping serrated mandibles jutting from its head.",
+      "pose": "Darting forward in a three-quarter hover, bristled legs tucked and mandibles snapped open"
+    },
+    "hobgoblin-archer-bb": {
+      "id": "rFgGjc3vR1klkxUs",
+      "name": "Hobgoblin Archer (BB)",
+      "visual": "Lean, disciplined gray-skinned goblinoid with sharp pointed ears, a hairless brow, and a scarred jaw, wearing fitted dark studded leather armor and a hip quiver of bolts. A steel shortsword hangs belted as he aims a heavy crossbow.",
+      "pose": "Braced in a steady three-quarter firing stance, loaded crossbow leveled at eye height"
+    },
+    "lukahn": {
+      "id": "YYhD00fbaYCHjrDn",
+      "name": "Lukahn",
+      "visual": "Incorporeal, smoky humanoid figure formed of swirling pitch-black mist draped in tattered spectral priestly robes and a deep cowl. Hollow, faintly glowing eyes peer from the hood while elongated shadowy hands trail dark wisps.",
+      "pose": "Floating forward in a three-quarter glide, tattered robes billowing and clawed hands raised"
+    },
+    "magnetic-skink": {
+      "id": "yb3ZUPctOGz3yQTS",
+      "name": "Magnetic Skink",
+      "visual": "Small, sleek lizard with glossy dark iron-gray scales bristling with clinging bent nails, tiny screws, and jagged metal scraps. Sharp conical teeth line its narrow jaws, and four splayed limbs end in nimble climbing toes.",
+      "pose": "Darting in a low three-quarter skitter, tail arched and head turned with jaws parted"
+    },
+    "sea-hag-bb": {
+      "id": "UhaXdA3NOoGKM109",
+      "name": "Sea Hag (BB)",
+      "visual": "Grotesque amphibious hag with the gaunt upper body of a crone, tangled kelp-like hair, hooked talons, and translucent blue-green skin revealing faint glowing inner lights. Below the waist, her body merges into thick, writhing octopus tentacles.",
+      "pose": "Rearing forward on coiled tentacles in a three-quarter stance, clawed hands reaching out"
+    },
+    "severed-head-bb": {
+      "id": "7c0XJLfVKw8EMmKy",
+      "name": "Severed Head (BB)",
+      "visual": "Tiny floating, decapitated human head with waxy pallid skin, tangled matted hair, and milky, wide-staring eyes. Ragged strings of torn neck flesh dangle beneath a slack jaw filled with bloodstained, snapping teeth.",
+      "pose": "Hurtling forward in a three-quarter angle, teeth bared wide in a mindless snap"
+    },
+    "shadow-bat": {
+      "id": "TUkD3aBPIQVux8aP",
+      "name": "Shadow Bat",
+      "visual": "Large, monstrous giant bat sculpted from dense, swirling inky darkness with trailing smoky tendrils. Broad, ragged leathery wings frame a snarling, oversized-eared head with pale glowing eyes and curved shadowy fangs.",
+      "pose": "Swooping in a dynamic three-quarter bank, tattered dark wings spread wide and fangs bared"
+    },
+    "shadow-gargoyle": {
+      "id": "oecsQwqLHKkDJz4G",
+      "name": "Shadow Gargoyle",
+      "visual": "Muscular, horned humanoid beast formed of chiseled obsidian-gray stone threaded with curling black shadowy wisps. Broad, jagged stone bat wings sprout from its shoulders, complementing a fanged snout and razor-clawed hands and feet.",
+      "pose": "Crouched in a predatory three-quarter perch, stone wings flared and clawed limbs braced"
+    },
+    "shadow-priest": {
+      "id": "7LqIIpSmN3kqghLj",
+      "name": "Shadow Priest",
+      "visual": "Floating, incorporeal humanoid silhouette of coiling pitch-black smoke clad in ragged, billowing shadowy vestments and a pointed hood. Faint pale eyes gleam beneath the cowl as spindly, mist-trailing hands gather dark energy.",
+      "pose": "Drifting upright in a three-quarter hover, one shadowy hand extended forward to strike"
+    },
+    "shadow-twigjack": {
+      "id": "iqQspEn4uxv0wVwb",
+      "name": "Shadow Twigjack",
+      "visual": "Tiny, gangly humanoid woven from blackened, thorny brambles and dark twisted vines, topped with shaggy charcoal moss. Sprouting dark leaves dot its wiry limbs, clawed twig hands, and a wide, jagged mouth of splintered sticks.",
+      "pose": "Crouched in a mischievous three-quarter spring, thorny claws splayed and splintered maw grinning"
+    },
+    "shulzara": {
+      "id": "1IfAjRfF1ro6DMLo",
+      "name": "Shulzara",
+      "visual": "Sinister amphibious crone with gaunt shoulders, tangled wet hair, wickedly hooked claws, and translucent pallid-teal flesh showing faint bioluminescent patterns beneath. Her lower body consists of a thick, muscular cluster of slick dark octopus tentacles.",
+      "pose": "Gliding forward on undulating tentacles in a three-quarter stance, taloned hands poised low"
+    },
+    "string-slime-bb": {
+      "id": "r2uJWK5Vz7lJpfux",
+      "name": "String Slime (BB)",
+      "visual": "Medium amorphous mass of glistening, pale translucent gelatinous cords and sticky ropy mucus strands knitted into a shifting globule. Long, whip-like viscous tendrils coil and lash outward from its tangled core.",
+      "pose": "Surging in a three-quarter swell, tangled ropy pseudopods whipping outward to ensnare"
+    },
+    "twigjack-bb": {
+      "id": "6T8gVU03wdpYdPgg",
+      "name": "Twigjack (BB)",
+      "visual": "Tiny, impish humanoid constructed from interwoven prickly brown brambles and green vines, crowned with shaggy green moss. Fresh leafy sprigs sprout from its wiry frame, thorny twig claws, and a wide canyon-like mouth of broken sticks.",
+      "pose": "Leaping forward in a wiry three-quarter pounce, twig claws raised and wooden jaws wide"
+    },
+    "umbral-gnome-rockwarden-bb": {
+      "id": "GJDXVSXJrhT3jpXY",
+      "name": "Umbral Gnome Rockwarden (BB)",
+      "visual": "Stocky small gnome with rough, stone-textured gray-brown skin and thin pale hair, clad in layered hide-and-moss druidic vestments. A leather sling hangs at the belt while sturdy hands grip a long, curved iron scythe.",
+      "pose": "Planted in a grounded three-quarter stance, curved scythe held diagonally across the body"
+    },
+    "umbral-gnome-scout-bb": {
+      "id": "pp4ENWQbnafQDaRa",
+      "name": "Umbral Gnome Scout (BB)",
+      "visual": "Wiry small gnome with stony slate-gray skin and a bald pate, dressed in dark hooded leather scouting gear, belted pouches, and a fitted cloak. One hand grips a curved steel sickle while the other readies a leather sling.",
+      "pose": "Crouched low in a nimble three-quarter stance, sickle drawn and sling poised to whirl"
+    },
+    "umbral-gnome-warrior-bb": {
+      "id": "EAe2ISTvkgpOxAS1",
+      "name": "Umbral Gnome Warrior (BB)",
+      "visual": "Sturdy small gnome with stony brownish-gray skin and sparse pale hair, armored in riveted scale mail with a heavy crossbow strapped across the back. One arm bears an iron-rimmed wooden shield while the other grips a steel-tipped spear.",
+      "pose": "Braced in a defensive three-quarter guard, shield raised high and spear thrust forward"
+    },
+    "water-scamp-bb": {
+      "id": "QN9Zv9l71Q1E9bCR",
+      "name": "Water Scamp (BB)",
+      "visual": "Small, mischievous bat-like elemental with sleek blue-gray fur glistening under a clinging sheen of water, pointed ears, and a wide fanged grin. Webbed leathery wings spread from its back, and dripping clawed hands curl forward.",
+      "pose": "Hovering in an agile three-quarter bank, webbed wings flared and dripping claws raised"
+    }
+  },
+  "pf2e.fall-of-plaguestone-bestiary": {
+    "alchemical-drudge": {
+      "id": "yFfT9yPbUzldlhxN",
+      "name": "Alchemical Drudge",
+      "visual": "Squat, hunched small humanoid construct pieced from stitched greenish-gray alchemical flesh, brass clamps, and clear glass tubing. A bulbous glass reservoir of bubbling green fluid rests on its back, and its thick arms end in heavy fists.",
+      "pose": "Lumbering forward in a hunched three-quarter stride, oversized fists clenched and raised"
+    },
+    "bee-swarm": {
+      "id": "JtBjUnYz859krAVv",
+      "name": "Bee Swarm",
+      "visual": "Dense, compact swirling cluster of hundreds of fuzzy golden-and-black striped honeybees with blurring translucent wings and glistening barbed stingers, tightly massed into an undulating cloud.",
+      "pose": "Surging forward in a compact three-quarter vortex, clustered bees angled sharply inward"
+    },
+    "blood-ooze": {
+      "id": "b2PXIdbqdzlkGkeX",
+      "name": "Blood Ooze",
+      "visual": "Large, swollen glistening mound of viscous deep-crimson blood stretched like a taut bubble, marred by dark congealed clots across its slick surface. Thick, dripping arterial pseudopods surge outward from its rippling mass.",
+      "pose": "Heaving forward in a three-quarter surge, thick crimson pseudopods lashing outward"
+    },
+    "bloodlash-bush": {
+      "id": "C7Wb70xpG2PvTslg",
+      "name": "Bloodlash Bush",
+      "visual": "Small, gnarled shrub of dark red-veined woody stems and tangled, whip-like crimson-tipped thorny vines. Serrated dark-green leaves bristle along its branches, which glisten with droplets of sticky scarlet sap.",
+      "pose": "Coiled in a compact three-quarter stance, barbed crimson vines whipping outward in arcs"
+    },
+    "caustic-wolf": {
+      "id": "PFBclNHc78MqYjBB",
+      "name": "Caustic Wolf",
+      "visual": "Lean, muscular gray wolf with patchy, singed fur, glaring yellow-green eyes, and a bristling ruff. Bright green, frothing acidic drool drips thickly from its bared fangs and scorched dark muzzle.",
+      "pose": "Crouched in a taut three-quarter prowl, hackles raised and acid-dripping jaws snarling wide"
+    },
+    "drunken-farmer": {
+      "id": "BgBTntoz1qQ3h1X5",
+      "name": "Drunken Farmer",
+      "visual": "Red-faced, disheveled human male with tousled hair and an unsteady scowl, wearing a rumpled linen shirt, worn suspenders, coarse trousers, and scuffed boots. One hand clutches a sloshing wooden mug while the other hoists a wooden chair.",
+      "pose": "Swaying forward in an off-balance three-quarter brawl stance, wooden chair hoisted overhead"
+    },
+    "fiery-leopard": {
+      "id": "9dUSCjehW90dZalE",
+      "name": "Fiery Leopard",
+      "visual": "Sleek, muscular spotted leopard with a golden-amber pelt that smolders with flickering tongues of bright orange flame and drifting embers along its spine, shoulders, and whiskered muzzle, ending in heat-darkened curved claws.",
+      "pose": "Coiled mid-pounce in a three-quarter leap, flaming coat flaring and claws extended"
+    },
+    "giant-lightning-serpent": {
+      "id": "1Nr9cgWHMn8KtiXe",
+      "name": "Giant Lightning Serpent",
+      "visual": "Medium thick-bodied viper covered in iridescent blue-and-silver scales with crackling arcs of bright electric-blue lightning dancing along its spine. Long white fangs jut from its gaping mouth, and its tail ends in a metallic-scaled rattle.",
+      "pose": "Coiled upright in a three-quarter strike pose, rattling tail raised and jaws flared"
+    },
+    "graytusk": {
+      "id": "mTVzzdrinwHbsvqu",
+      "name": "Graytusk",
+      "visual": "Muscular, battle-scarred orc with weathered olive-gray skin, prominent pale-gray lower tusks, and dark braided hair, clad in rugged stitched leather armor. A steel shortsword hangs at the hip while powerful arms draw a composite longbow.",
+      "pose": "Braced in a taut three-quarter archery stance, composite longbow drawn back to cheek"
+    },
+    "hallod": {
+      "id": "H4yGpC6VuQpszlUl",
+      "name": "Hallod",
+      "visual": "Broad-shouldered, grim-faced human male with short dark hair, scarred cheeks, and fitted dark studded leather armor strapped with pouches. A heavy crossbow rests slung across his back, and his calloused hand grips a curved steel kukri.",
+      "pose": "Crouched in a ready three-quarter combat stance, curved kukri angled low and forward"
+    },
+    "icy-rat": {
+      "id": "EhtODTbFdElXSyXX",
+      "name": "Icy Rat",
+      "visual": "Small, oversized bristling rodent with pale frost-white fur crusted in tiny jagged ice crystals along its arched back. Pale ice-blue eyes gleam above rime-coated incisors, with a long, hairless frostbitten tail trailing behind.",
+      "pose": "Hunched in a darting three-quarter crouch, tail curled and frosted teeth bared"
+    },
+    "lord-nar": {
+      "id": "3h9BvfzrIU6fNxch",
+      "name": "Lord Nar",
+      "visual": "Towering, heavily muscled orc chieftain with scarred green-gray skin, thick jutting ivory tusks, and spiked hide-and-iron armor draped with trophies. A notched hatchet hangs belted as massive hands wield an iron-banded wooden greatclub.",
+      "pose": "Charging forward in a fierce three-quarter stance, iron-banded greatclub hefted overhead"
+    },
+    "mangy-wolf": {
+      "id": "kZI5UjgXcJjrOIR8",
+      "name": "Mangy Wolf",
+      "visual": "Emaciated, scraggly wolf with patchy, balding gray-brown fur exposing raw reddened skin and protruding ribs. Sunken eyes glare above a scarred muzzle with bared yellowing fangs and a drooping, nearly hairless tail.",
+      "pose": "Hunched low in a desperate three-quarter snarl, bony shoulders tense and jaws parted"
+    },
+    "mutant-wolf": {
+      "id": "WV8sdgARGVUb39WM",
+      "name": "Mutant Wolf",
+      "visual": "Grotesquely warped, hulking wolf with hairless mottled purple-gray flesh, swollen alchemical blisters, and asymmetric jagged bone spurs jutting from its spine. Milky blind eyes sit above an oversized, split jaw bristling with crooked fangs.",
+      "pose": "Lunging forward in a hulking three-quarter prowl, monstrous split jaws snapped wide"
+    },
+    "orc-alchemist": {
+      "id": "X0AJV2Zfj2d6rab5",
+      "name": "Orc Alchemist",
+      "visual": "Broad-chested orc with rough green skin, jutting tusks, and a soot-stained leather apron over hide armor. A heavy chest bandolier holds glowing glass flasks of acid, fire, and lightning, while one hand grips a spiked orc knuckle dagger.",
+      "pose": "Braced in a three-quarter throwing stance, glowing flask cocked back and dagger forward"
+    },
+    "stone-horse": {
+      "id": "23kCcF391RtapbfJ",
+      "name": "Stone Horse",
+      "visual": "Large, heavy-built draft horse with a hide of cracked, chiseled slate-gray granite, a rigid sculpted stone mane and tail, and glowing mineral-flecked eyes. Thick, pillar-like legs terminate in jagged, massive stone hooves.",
+      "pose": "Rearing slightly in a powerful three-quarter stride, heavy stone forehooves raised to strike"
+    },
+    "the-amalgam": {
+      "id": "lPHwAyFAeAhHLNnU",
+      "name": "The Amalgam",
+      "visual": "Large, horrific asymmetrical monstrosity of fused animal and humanoid anatomy, combining a snarling wolf head, a long scaled reptile tail, and mismatched clawed beast limbs with extra grasping human arms erupting from stitched, scarred flesh.",
+      "pose": "Lurching forward in a chaotic three-quarter stance, multiple clawed limbs and tail flailing"
+    },
+    "the-behemoth": {
+      "id": "IU4Gx9vHKMT2KYDq",
+      "name": "The Behemoth",
+      "visual": "Large, hulking humanoid construct stitched from thick mottled flesh, bolted iron armor plates, and heavy brass pipes. Pressurized glass canisters of glowing green mutagen jut from its broad shoulders, above massive boulder-like fists.",
+      "pose": "Stomping forward in a towering three-quarter stance, massive iron-braced fists raised to smash"
+    },
+    "the-sculptor": {
+      "id": "h9b23NJBKSACAkWa",
+      "name": "The Sculptor",
+      "visual": "Wiry, scarred orc clad in a stained dark leather coat, thick gloves, and brass-rimmed protective goggles over fierce eyes and jutting tusks. A bandolier bristles with flasks of fire, frost, acid, and lightning, paired with a spiked knuckle dagger.",
+      "pose": "Poised in a tense three-quarter stance, glowing alchemical vial held ready and dagger drawn"
+    },
+    "vilree": {
+      "id": "Er9kW7JtUX4zf15Q",
+      "name": "Vilree",
+      "visual": "Sharp-featured female half-elf with pointed ears, dark hair, and intense eyes, dressed in a tailored dark leather coat over studded armor and a bandolier of glowing alchemical flasks. She wields an ornate alchemical crossbow fitted with a glowing vial.",
+      "pose": "Standing in a poised three-quarter aiming stance, alchemical crossbow leveled forward"
+    },
+    "vine-lasher": {
+      "id": "wBCpq9pX4NZFXE0T",
+      "name": "Vine Lasher",
+      "visual": "Small, compact shrub of tough dark-green woody stems, dense serrated leaves, and long supple whip-like grasping vines bristling with tiny thorns along their length.",
+      "pose": "Braced in a coiled three-quarter stance, thorny green vines lashing outward to grab"
+    }
   }
 }

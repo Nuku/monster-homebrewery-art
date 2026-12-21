@@ -25570,5 +25570,2513 @@
         }
       }
     }
+  },
+  "pf2e.shadows-at-sundown-bestiary": {
+    "litxGHyUUR64CWQJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shadows-at-sundown-bestiary/abridan-ashau.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/abridan-ashau.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/abridan-ashau.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Ry6Sih9K9iyhAN5C": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shadows-at-sundown-bestiary/acolyte-of-pharasma.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/acolyte-of-pharasma.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/acolyte-of-pharasma.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "0jAkZcP5559iO0wo": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shadows-at-sundown-bestiary/aliriel.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/aliriel.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/aliriel.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6RVzMyC9c61J616H": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shadows-at-sundown-bestiary/bishop-keppira-d-bear.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/bishop-keppira-d-bear.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/bishop-keppira-d-bear.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "PRw22TOw6Z7ke5yp": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shadows-at-sundown-bestiary/ibrique.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/ibrique.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/ibrique.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "sawfqpGNObMA41at": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shadows-at-sundown-bestiary/ileosa-s-shell.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/ileosa-s-shell.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/ileosa-s-shell.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "sEss0ea0kYrkkti8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shadows-at-sundown-bestiary/loreavor.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/loreavor.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/loreavor.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JzoZZ0SurEHMeAPR": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shadows-at-sundown-bestiary/lorthact.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/lorthact.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/lorthact.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "8optIXEiVUjfY0ph": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shadows-at-sundown-bestiary/profane-ghoul.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/profane-ghoul.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/profane-ghoul.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "8oeuD5h4OzXsxZS5": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shadows-at-sundown-bestiary/scarlet-walker.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/scarlet-walker.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/scarlet-walker.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "wCztuDEePLs9ZsEl": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shadows-at-sundown-bestiary/strigoi-progenitor.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/strigoi-progenitor.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/strigoi-progenitor.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "OsRWaQVTonZBmZo1": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shadows-at-sundown-bestiary/strigoi-servant.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/strigoi-servant.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/strigoi-servant.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "km4jIE3xBRZoY9o7": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shadows-at-sundown-bestiary/yniesse-zenderholm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/yniesse-zenderholm.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shadows-at-sundown-bestiary/yniesse-zenderholm.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
+  },
+  "pf2e.night-of-the-gray-death-bestiary": {
+    "OVpZhrhP87gQiLGO": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/night-of-the-gray-death-bestiary/chakanaj.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/chakanaj.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/chakanaj.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "vgWT4zQJkohRkuSI": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/night-of-the-gray-death-bestiary/conqueror-worm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/conqueror-worm.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/conqueror-worm.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "H2yR0dc1ztkwvOQl": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/night-of-the-gray-death-bestiary/gray-death.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/gray-death.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/gray-death.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7jALXqInrmh428DW": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/night-of-the-gray-death-bestiary/gray-gardener-assassin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/gray-gardener-assassin.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/gray-gardener-assassin.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "aufhOvDz7EBjbxaQ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/night-of-the-gray-death-bestiary/gray-gardener-director-general.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/gray-gardener-director-general.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/gray-gardener-director-general.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "s7lkV69f0RRHwFEU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/night-of-the-gray-death-bestiary/gray-gardener-enforcer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/gray-gardener-enforcer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/gray-gardener-enforcer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "dwOxqAJibYABcbW0": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/night-of-the-gray-death-bestiary/guillotine-golem.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/guillotine-golem.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/guillotine-golem.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "BWkN2cJBi6LtQJs3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/night-of-the-gray-death-bestiary/keznin-nevarmo.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/keznin-nevarmo.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/keznin-nevarmo.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "M2X9UUVefBA8x9gk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/night-of-the-gray-death-bestiary/mateena-lumlin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/mateena-lumlin.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/mateena-lumlin.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "w7Y6zn3wRabuOdNv": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/night-of-the-gray-death-bestiary/miss-whisper.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/miss-whisper.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/miss-whisper.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "HK51NfMiYq9H1Pbm": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/night-of-the-gray-death-bestiary/pageant-troupe.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/pageant-troupe.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/pageant-troupe.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "rxfr3POtEtwqg5F4": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/night-of-the-gray-death-bestiary/riekanoy.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/riekanoy.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/riekanoy.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "9TmGRq1HjPwy1CLq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/night-of-the-gray-death-bestiary/tumblak.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/tumblak.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/tumblak.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "vLhDuiBojzeLuWdo": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/night-of-the-gray-death-bestiary/worm-prophet.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/worm-prophet.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/worm-prophet.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "sBA27jit7zaH14tK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/night-of-the-gray-death-bestiary/zintaya-calbieste.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/zintaya-calbieste.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/night-of-the-gray-death-bestiary/zintaya-calbieste.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
+  },
+  "pf2e.dawn-of-the-frogs": {
+    "xeFY40lXIjOm7PXO": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/dawn-of-the-frogs/angry-raven.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/angry-raven.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/angry-raven.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "l3MYhdQfA9yvfQw4": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/dawn-of-the-frogs/boggard-guard.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/boggard-guard.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/boggard-guard.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "i1eNojElEVMMliTv": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/dawn-of-the-frogs/boggard-guard-the-dragon-s-crown.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/boggard-guard-the-dragon-s-crown.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/boggard-guard-the-dragon-s-crown.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "xqUqSDb2bNcqUhT0": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/dawn-of-the-frogs/clabberfang.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/clabberfang.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/clabberfang.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "vhui7HupOyezwoSZ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/dawn-of-the-frogs/giant-swamp-fly.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/giant-swamp-fly.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/giant-swamp-fly.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "VaDu4qYxkUy7wkgJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/dawn-of-the-frogs/goblin-poppet.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/goblin-poppet.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/goblin-poppet.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Ri1FhJT8Jj6W6Rm3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/dawn-of-the-frogs/gorst-mundalew.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/gorst-mundalew.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/gorst-mundalew.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "sV2Rqj0xuzklg1UT": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/dawn-of-the-frogs/jigsaw-shark.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/jigsaw-shark.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/jigsaw-shark.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "YPyw9jQlFnb5iHwq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/dawn-of-the-frogs/king-stankus.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/king-stankus.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/king-stankus.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "X5uEvNj26g4RBPqw": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/dawn-of-the-frogs/leather-cap.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/leather-cap.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/leather-cap.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "rB5PGOKN1b8SukWs": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/dawn-of-the-frogs/poppy.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/poppy.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/poppy.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Ita05Uj0S1Z5OUsz": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/dawn-of-the-frogs/ratfolk-ambusher.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/ratfolk-ambusher.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/ratfolk-ambusher.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "CqxFNfE0z7B08zSV": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/dawn-of-the-frogs/swamp-beetle.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/swamp-beetle.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/swamp-beetle.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "bavfAXo1SyFkSNOg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/dawn-of-the-frogs/two-tusk.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/two-tusk.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/two-tusk.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "yPYQC2bfOYmqcfIB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/dawn-of-the-frogs/velour.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/velour.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/velour.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "uA7Ptt5Q7TjoqzNo": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/dawn-of-the-frogs/young-monitor-lizard.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/young-monitor-lizard.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/young-monitor-lizard.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "PwZjhZ7Y5LORHLhf": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/dawn-of-the-frogs/zungur.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/zungur.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/dawn-of-the-frogs/zungur.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
+  },
+  "pf2e.rusthenge-bestiary": {
+    "romVSuOVkSVFwsN4": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/rusthenge-bestiary/clockwork-belimarius.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/clockwork-belimarius.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/clockwork-belimarius.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "DetuCfGXs1UGdVdz": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/rusthenge-bestiary/clockwork-serpent-spy.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/clockwork-serpent-spy.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/clockwork-serpent-spy.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "yscVNbJvyotk9NLG": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/rusthenge-bestiary/dretch.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/dretch.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/dretch.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "LeN4l03TAmPiAjdK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/rusthenge-bestiary/fallen-acolyte.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/fallen-acolyte.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/fallen-acolyte.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "GtI25Mqe9uQxandy": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/rusthenge-bestiary/glutu.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/glutu.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/glutu.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "5WblkuUbhqpFk7iu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/rusthenge-bestiary/knurr-ragnulf.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/knurr-ragnulf.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/knurr-ragnulf.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "FPIjWBVNisjWRXHp": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/rusthenge-bestiary/meitremar.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/meitremar.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/meitremar.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ye8Niis34NfY30TS": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/rusthenge-bestiary/ordwi.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/ordwi.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/ordwi.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "FUxaVKVEV8eOuTVB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/rusthenge-bestiary/primordial-envy.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/primordial-envy.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/primordial-envy.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "UMDbYqoMhnLZQ2gf": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/rusthenge-bestiary/rust-zombie.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/rust-zombie.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/rust-zombie.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ARjMJb6LCtwdNDM6": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/rusthenge-bestiary/rustsworn-initiate.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/rustsworn-initiate.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/rustsworn-initiate.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "BXS36BprDgzSnXuZ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/rusthenge-bestiary/severed-head.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/severed-head.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/severed-head.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "otBXbd41vVLZW1xv": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/rusthenge-bestiary/starving-werebat.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/starving-werebat.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/starving-werebat.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RnqXo9fN1ST0kOZ5": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/rusthenge-bestiary/theiltemar.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/theiltemar.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/theiltemar.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "1oVJFDY5BJQxO3k9": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/rusthenge-bestiary/trygve.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/trygve.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/trygve.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "H3Ma71C2ZEku2RdG": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/rusthenge-bestiary/vanda.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/vanda.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/vanda.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "heYhZGnVa9XSFuUN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/rusthenge-bestiary/vlorian-cythnigot.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/vlorian-cythnigot.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/vlorian-cythnigot.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "vQeUoEfY80yBs0Bb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/rusthenge-bestiary/zaiox.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/zaiox.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/rusthenge-bestiary/zaiox.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
+  },
+  "pf2e.menace-under-otari-bestiary": {
+    "B1c59la6OoRiWMmX": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/menace-under-otari-bestiary/bugbear-tormentor-bb.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/bugbear-tormentor-bb.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/bugbear-tormentor-bb.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "TciT0K3eNqiTyxsr": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/menace-under-otari-bestiary/crawling-hand-bb.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/crawling-hand-bb.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/crawling-hand-bb.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "g9RxHRpIK4GFFjQv": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/menace-under-otari-bestiary/ferrous-butterfly-bb.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/ferrous-butterfly-bb.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/ferrous-butterfly-bb.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "t8mDlH0ELLKtm7WG": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/menace-under-otari-bestiary/giant-fly-bb.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/giant-fly-bb.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/giant-fly-bb.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "rFgGjc3vR1klkxUs": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/menace-under-otari-bestiary/hobgoblin-archer-bb.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/hobgoblin-archer-bb.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/hobgoblin-archer-bb.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "YYhD00fbaYCHjrDn": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/menace-under-otari-bestiary/lukahn.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/lukahn.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/lukahn.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "yb3ZUPctOGz3yQTS": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/menace-under-otari-bestiary/magnetic-skink.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/magnetic-skink.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/magnetic-skink.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "UhaXdA3NOoGKM109": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/menace-under-otari-bestiary/sea-hag-bb.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/sea-hag-bb.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/sea-hag-bb.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7c0XJLfVKw8EMmKy": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/menace-under-otari-bestiary/severed-head-bb.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/severed-head-bb.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/severed-head-bb.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "TUkD3aBPIQVux8aP": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/menace-under-otari-bestiary/shadow-bat.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/shadow-bat.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/shadow-bat.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "oecsQwqLHKkDJz4G": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/menace-under-otari-bestiary/shadow-gargoyle.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/shadow-gargoyle.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/shadow-gargoyle.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7LqIIpSmN3kqghLj": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/menace-under-otari-bestiary/shadow-priest.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/shadow-priest.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/shadow-priest.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "iqQspEn4uxv0wVwb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/menace-under-otari-bestiary/shadow-twigjack.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/shadow-twigjack.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/shadow-twigjack.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "1IfAjRfF1ro6DMLo": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/menace-under-otari-bestiary/shulzara.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/shulzara.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/shulzara.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "r2uJWK5Vz7lJpfux": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/menace-under-otari-bestiary/string-slime-bb.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/string-slime-bb.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/string-slime-bb.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6T8gVU03wdpYdPgg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/menace-under-otari-bestiary/twigjack-bb.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/twigjack-bb.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/twigjack-bb.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "GJDXVSXJrhT3jpXY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/menace-under-otari-bestiary/umbral-gnome-rockwarden-bb.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/umbral-gnome-rockwarden-bb.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/umbral-gnome-rockwarden-bb.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "pp4ENWQbnafQDaRa": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/menace-under-otari-bestiary/umbral-gnome-scout-bb.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/umbral-gnome-scout-bb.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/umbral-gnome-scout-bb.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "EAe2ISTvkgpOxAS1": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/menace-under-otari-bestiary/umbral-gnome-warrior-bb.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/umbral-gnome-warrior-bb.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/umbral-gnome-warrior-bb.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "QN9Zv9l71Q1E9bCR": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/menace-under-otari-bestiary/water-scamp-bb.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/water-scamp-bb.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/menace-under-otari-bestiary/water-scamp-bb.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
+  },
+  "pf2e.fall-of-plaguestone-bestiary": {
+    "yFfT9yPbUzldlhxN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fall-of-plaguestone-bestiary/alchemical-drudge.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/alchemical-drudge.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/alchemical-drudge.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JtBjUnYz859krAVv": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fall-of-plaguestone-bestiary/bee-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/bee-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/bee-swarm.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "b2PXIdbqdzlkGkeX": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fall-of-plaguestone-bestiary/blood-ooze.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/blood-ooze.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/blood-ooze.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "C7Wb70xpG2PvTslg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fall-of-plaguestone-bestiary/bloodlash-bush.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/bloodlash-bush.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/bloodlash-bush.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "PFBclNHc78MqYjBB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fall-of-plaguestone-bestiary/caustic-wolf.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/caustic-wolf.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/caustic-wolf.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "BgBTntoz1qQ3h1X5": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fall-of-plaguestone-bestiary/drunken-farmer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/drunken-farmer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/drunken-farmer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "9dUSCjehW90dZalE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fall-of-plaguestone-bestiary/fiery-leopard.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/fiery-leopard.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/fiery-leopard.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "1Nr9cgWHMn8KtiXe": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fall-of-plaguestone-bestiary/giant-lightning-serpent.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/giant-lightning-serpent.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/giant-lightning-serpent.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "mTVzzdrinwHbsvqu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fall-of-plaguestone-bestiary/graytusk.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/graytusk.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/graytusk.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "H4yGpC6VuQpszlUl": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fall-of-plaguestone-bestiary/hallod.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/hallod.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/hallod.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "EhtODTbFdElXSyXX": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fall-of-plaguestone-bestiary/icy-rat.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/icy-rat.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/icy-rat.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "3h9BvfzrIU6fNxch": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fall-of-plaguestone-bestiary/lord-nar.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/lord-nar.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/lord-nar.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "kZI5UjgXcJjrOIR8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fall-of-plaguestone-bestiary/mangy-wolf.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/mangy-wolf.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/mangy-wolf.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "WV8sdgARGVUb39WM": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fall-of-plaguestone-bestiary/mutant-wolf.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/mutant-wolf.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/mutant-wolf.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "X0AJV2Zfj2d6rab5": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fall-of-plaguestone-bestiary/orc-alchemist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/orc-alchemist.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/orc-alchemist.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "23kCcF391RtapbfJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fall-of-plaguestone-bestiary/stone-horse.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/stone-horse.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/stone-horse.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "lPHwAyFAeAhHLNnU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fall-of-plaguestone-bestiary/the-amalgam.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/the-amalgam.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/the-amalgam.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "IU4Gx9vHKMT2KYDq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fall-of-plaguestone-bestiary/the-behemoth.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/the-behemoth.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/the-behemoth.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "h9b23NJBKSACAkWa": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fall-of-plaguestone-bestiary/the-sculptor.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/the-sculptor.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/the-sculptor.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Er9kW7JtUX4zf15Q": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fall-of-plaguestone-bestiary/vilree.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/vilree.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/vilree.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "wBCpq9pX4NZFXE0T": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fall-of-plaguestone-bestiary/vine-lasher.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/vine-lasher.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fall-of-plaguestone-bestiary/vine-lasher.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
   }
 }
