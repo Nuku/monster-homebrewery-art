@@ -32988,5 +32988,2337 @@
         }
       }
     }
+  },
+  "pf2e.curtain-call-bestiary": {
+    "mNrZV72eUg7lfmqc": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/agadaz.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/agadaz.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/agadaz.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "SGWcXt1bqMh09qab": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/animated-boiler.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/animated-boiler.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/animated-boiler.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "oWXuMRAy2BP0z0uO": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/arshean-warden.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/arshean-warden.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/arshean-warden.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "VOtMQkKzvL7nMGcX": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/blackfingers.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/blackfingers.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/blackfingers.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ar9K6cpiG6G3v2wZ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/delaraius-solzakarr.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/delaraius-solzakarr.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/delaraius-solzakarr.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RB1DZPTjSC0mnw95": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/echopsyvne.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/echopsyvne.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/echopsyvne.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "NmzB37eKJpmflJIl": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/egarhowl.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/egarhowl.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/egarhowl.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "0ynDv96qQZpZc0J8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/facade.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/facade.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/facade.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "m3VQLbUy5rKWJOyA": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/father-skinsaw.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/father-skinsaw.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/father-skinsaw.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "N5sypiEac4BKyeQb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/fenton-vilorgo.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/fenton-vilorgo.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/fenton-vilorgo.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ZaT4rd3bTIfECkCd": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/fenton-s-faithful.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/fenton-s-faithful.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/fenton-s-faithful.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "aMPcSiJMjxnqqvgT": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/grandmama.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/grandmama.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/grandmama.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "1eX4Csnv3psAsfLf": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/gray-master.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/gray-master.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/gray-master.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "HGCOaH2EJ2AyVYJO": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/izhkarial.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/izhkarial.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/izhkarial.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "qsXi69M1nGMOLZC5": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/jorogumo-disciple.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/jorogumo-disciple.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/jorogumo-disciple.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "BgPshRvqaBvy4ulr": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/karumzek-priest-dispel-magic.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/karumzek-priest-dispel-magic.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/karumzek-priest-dispel-magic.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "9qFTRSaEYnrYDVHH": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/karumzek-priest-divine-immolation.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/karumzek-priest-divine-immolation.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/karumzek-priest-divine-immolation.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "REOHdavtL7k20KQc": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/karumzek-priest-eclipse-burst.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/karumzek-priest-eclipse-burst.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/karumzek-priest-eclipse-burst.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "jyKGV1HeXcLF1E5f": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/kimingio.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/kimingio.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/kimingio.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "WS3KRvmJMbftLbdV": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/mask-of-blackfingers.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/mask-of-blackfingers.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/mask-of-blackfingers.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "NWgVQNeDHnjSxOiK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/mask-of-father-skinsaw.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/mask-of-father-skinsaw.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/mask-of-father-skinsaw.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6s7h25mjQAsVEkcY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/mask-of-gray-master.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/mask-of-gray-master.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/mask-of-gray-master.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "AIcxTXQjR0Y70oNE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/mask-of-the-reaper.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/mask-of-the-reaper.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/mask-of-the-reaper.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "AOCjBM0drUBjGUIE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/masque-mannequin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/masque-mannequin.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/masque-mannequin.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Co5OLOIXjbsWxsiy": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/miavri.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/miavri.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/miavri.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "XlEHPOxIIvne6oxe": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/niallana.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/niallana.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/niallana.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "nR3CaOtmBVFTekO3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/operatic-emissary.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/operatic-emissary.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/operatic-emissary.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "iaQrKM85V4hWWmxw": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/operatic-stone-bulwark.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/operatic-stone-bulwark.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/operatic-stone-bulwark.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "NpIoefm1VZTTnR8h": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/oriole.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/oriole.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/oriole.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "8VjUGaYgDutmaYjk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/prince-of-propaganda.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/prince-of-propaganda.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/prince-of-propaganda.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "P0UJuYR6jKrV60k6": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/princess-sweetie.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/princess-sweetie.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/princess-sweetie.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RPE2rcJvkcGwM5r6": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/razorbones.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/razorbones.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/razorbones.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "HiJBqmjbRp7MmPUW": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/reaper-of-reputation.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/reaper-of-reputation.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/reaper-of-reputation.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RUuUJtm8jAJ66z0Q": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/risen-nemesis.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/risen-nemesis.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/risen-nemesis.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "q7jRJq8kl9JXDPWY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/rooftop-guardian.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/rooftop-guardian.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/rooftop-guardian.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JYE1gsB9D12crx5C": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/rusalka.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/rusalka.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/rusalka.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "xUGrCX72cv1BO49f": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/shanty-chanter.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/shanty-chanter.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/shanty-chanter.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ftKv0WsRlX7uasez": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/silverhand-salvo.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/silverhand-salvo.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/silverhand-salvo.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6guVWljIlk02aam7": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/simandu.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/simandu.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/simandu.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Mmg3SDdcpcgX311I": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/skinsaw-trophy.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/skinsaw-trophy.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/skinsaw-trophy.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "gkRngSHpJl1I2MFf": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/venomfist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/venomfist.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/venomfist.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "OG0soHK46kY5I5QH": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/vorens.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/vorens.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/vorens.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "DBr25IAKQHwz69YD": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/waxen-effigy.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/waxen-effigy.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/waxen-effigy.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7vC2VnYOgqpkYeNi": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/curtain-call-bestiary/zimiezek.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/zimiezek.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/curtain-call-bestiary/zimiezek.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
+  },
+  "pf2e.seven-dooms-for-sandpoint-bestiary": {
+    "pnLPdcv5ROaICESe": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/abstalar-zantus.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/abstalar-zantus.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/abstalar-zantus.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "FHxjkYIzoQ53mYp7": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/adimar-scarnetti.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/adimar-scarnetti.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/adimar-scarnetti.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "HTZ1zAQlKfjV2b12": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/aliver-pillbug-podiker.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/aliver-pillbug-podiker.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/aliver-pillbug-podiker.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "zrS9TBd2Tp3YIykQ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/angry-townsfolk.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/angry-townsfolk.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/angry-townsfolk.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "LKg7AOq8OsUp0Ulm": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/arika-avertin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/arika-avertin.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/arika-avertin.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7IvOx8nHMt8am77E": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/ascended-disciple.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/ascended-disciple.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/ascended-disciple.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "XALtVzQ35vGHYTnk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/asmerelli.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/asmerelli.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/asmerelli.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "tlduVEwwd5zQaGGJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/charn-scarnetti.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/charn-scarnetti.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/charn-scarnetti.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ir0rdqJJw6dn4RHb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/chertus-jheed.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/chertus-jheed.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/chertus-jheed.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Yvz9ZflXUS0SU3fR": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/clockwork-serpent.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/clockwork-serpent.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/clockwork-serpent.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "0AZQuyXUAnVkNArl": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/coloxus.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/coloxus.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/coloxus.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "vLaHGDJu2xsqAxuq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/cruncher.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/cruncher.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/cruncher.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "xwM0EVgxGtbvPd0i": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/devil-s-disciple.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/devil-s-disciple.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/devil-s-disciple.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "DcVyPHFvzrUhC7EV": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/divine-warden-of-haagenti.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/divine-warden-of-haagenti.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/divine-warden-of-haagenti.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RRXHzISbHxLnvQ3q": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/false-devil.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/false-devil.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/false-devil.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RDgoqD06xZDjwPpS": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/fiendish-flock.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/fiendish-flock.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/fiendish-flock.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "nUnZtlm7PneSF8ww": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/fungus-tyrant.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/fungus-tyrant.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/fungus-tyrant.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6zMzd6ICd3p1Ye4q": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/geist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/geist.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/geist.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "NpUHRQUpRJWYAtdc": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/ghast-cultist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/ghast-cultist.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/ghast-cultist.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "vzEP8QvlJm0OZVWv": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/giant-longlegs.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/giant-longlegs.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/giant-longlegs.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ru2uTJxf6RTUzJ1p": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/glorkus.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/glorkus.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/glorkus.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "U77Y6dfaQb4pPNpU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/goblin-ghoul.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/goblin-ghoul.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/goblin-ghoul.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "TUJQ4TlTlwCX8YMY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/gorlak.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/gorlak.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/gorlak.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "xoh5JAue3PtjH6dS": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/greedspawn.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/greedspawn.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/greedspawn.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "39EWaqeCNzeAmsGd": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/gurlunk.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/gurlunk.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/gurlunk.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "1G19uNYMSU79P2f9": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/iazmilor.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/iazmilor.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/iazmilor.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ht4d7kCdhjnsF2CQ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/isphinn.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/isphinn.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/isphinn.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "UqQwDPkaVhh3Ehht": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/jervis-stoot.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/jervis-stoot.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/jervis-stoot.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "icF60MINRdmMu5Li": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/jordus-munt.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/jordus-munt.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/jordus-munt.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "r0iaWrjaSiCrxrMg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/kaleb-valdemar-s-body.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/kaleb-valdemar-s-body.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/kaleb-valdemar-s-body.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "PNW9oNEgOacBTAVm": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/kanker.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/kanker.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/kanker.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "fCPf4Vl39OxXHvCA": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/minargul.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/minargul.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/minargul.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "EB8SG2RSeEwfrOKb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/mnoghoth.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/mnoghoth.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/mnoghoth.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "QY6YXMOIbcwNNAsf": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/narlo-nyrell.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/narlo-nyrell.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/narlo-nyrell.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "5eXjcdgKFvAsl89G": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/nualia.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/nualia.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/nualia.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "m221Ars4KPC1j7VT": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/pthuminin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/pthuminin.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/pthuminin.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "M0hm5JzkOkUCVSFL": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/red-bishop.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/red-bishop.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/red-bishop.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "SeLGzSRvXzRiaUGJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/ripnugget.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/ripnugget.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/ripnugget.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "54wzV6OQLqhO7Tgl": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/scarhorn.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/scarhorn.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/scarhorn.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "acGApO7HwzXQVlTU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/serpentfolk-cultist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/serpentfolk-cultist.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/serpentfolk-cultist.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "hp3uUqKvGfKOxFGu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/sicklefang-longlegs.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/sicklefang-longlegs.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/sicklefang-longlegs.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RM9NdjSOuLqKwWPn": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/statue-of-alaznist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/statue-of-alaznist.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/statue-of-alaznist.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "iOJqWQMDoqBqmmCg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/stickfoot.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/stickfoot.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/stickfoot.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "PmE8OOm1BnYGW8VR": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/tiluatchek.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/tiluatchek.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/tiluatchek.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "sLFSXmv8NereWm15": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/tunch.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/tunch.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/tunch.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "KcS0KzOTJHcHfFQA": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/vekensvok-s-lampad.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/vekensvok-s-lampad.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/vekensvok-s-lampad.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "NhY79A94IYUUKDgj": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/vizmivool.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/vizmivool.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/vizmivool.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6KhRRlIrLHvNDIlN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/wolgur-wrabs.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/wolgur-wrabs.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/wolgur-wrabs.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Lrl53bKw5Im3umUN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/zalavexus.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/zalavexus.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/zalavexus.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4p34LdwvJY2m3k7t": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/ziondriel.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/ziondriel.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/ziondriel.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "PmQtJ1LBy45ulUpG": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/ziradini.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/ziradini.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/ziradini.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "w4dc94Yzxw9LtxMM": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/zoog.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/zoog.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/zoog.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "sMY7hu636iKfN4Hj": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/seven-dooms-for-sandpoint-bestiary/zoog-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/zoog-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/seven-dooms-for-sandpoint-bestiary/zoog-swarm.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
   }
 }
