@@ -36836,6 +36836,102 @@
         }
       }
     },
+    "IdbrdikgvRguKYNE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/familiar-shadow.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/familiar-shadow.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/familiar-shadow.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "aWoT0eOTpr7Ugexm": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/ghost.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/ghost.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/ghost.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "E1jJ13PVNqcXNWzW": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/gray-butcher.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/gray-butcher.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/gray-butcher.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Z97fXdQ6kTe7PUIr": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/guhdggi.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/guhdggi.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/guhdggi.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "F7Bqz4kI1rhm4AzW": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/gurglegut.webp",
       "token": {
@@ -36849,6 +36945,2432 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/gurglegut.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "QZcSgUKKxaBe8OM1": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/gurglegut-level-12.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/gurglegut-level-12.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/gurglegut-level-12.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "WenuepXKIpftu95Z": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/heart-eating-vulture.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/heart-eating-vulture.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/heart-eating-vulture.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "bIoWSQbvs2yeL7PG": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/heh-shan-bao.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/heh-shan-bao.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/heh-shan-bao.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "PLV1wW0Aa5SNUQM4": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/heh-shan-bao-level-13.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/heh-shan-bao-level-13.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/heh-shan-bao-level-13.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "P6BnwxID1zxZlt9D": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/hong-meigui.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/hong-meigui.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/hong-meigui.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "QCTOHTwnEo6eq82T": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/ijda.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/ijda.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/ijda.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "K68BqK1Ero3x8NsK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/imprecasia.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/imprecasia.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/imprecasia.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "2a0uJf5XIt6z2R0Y": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/iogaka.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/iogaka.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/iogaka.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "183L006AcuLnHJbY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/kagekuma.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/kagekuma.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/kagekuma.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "m9A7aYawYu0zkSFY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/kalen-bray.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/kalen-bray.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/kalen-bray.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "vY66lXcqlGgwaWah": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/kugaptee-s-centipede.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/kugaptee-s-centipede.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/kugaptee-s-centipede.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "L0IUMSl4uON0zV65": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/kugaptee-s-drakauthix.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/kugaptee-s-drakauthix.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/kugaptee-s-drakauthix.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "skJTZHJZgIAZ9oGN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/mago-kai.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/mago-kai.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/mago-kai.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "k77t59tuHjiDEXRm": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/meokdan.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/meokdan.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/meokdan.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "wFcdatjBVDsVzbDO": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/mercenary-enforcer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/mercenary-enforcer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/mercenary-enforcer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "dP5gbdIHXsYFJCvi": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/mo-douqiu-the-hedonist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/mo-douqiu-the-hedonist.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/mo-douqiu-the-hedonist.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Cc1BuVVrQ5nGG2Hs": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/monk-of-kugaptee.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/monk-of-kugaptee.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/monk-of-kugaptee.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "QSa1PbcvbgDv8Zpr": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/noppera-bo-impersonator-arcane.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/noppera-bo-impersonator-arcane.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/noppera-bo-impersonator-arcane.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "dqsQutshiegWaFPQ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/noppera-bo-impersonator-divine.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/noppera-bo-impersonator-divine.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/noppera-bo-impersonator-divine.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "AsfjgDmWkUxPI6m8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/noppera-bo-impersonator-martial.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/noppera-bo-impersonator-martial.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/noppera-bo-impersonator-martial.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Mt053Q3jCVLXp6us": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/noppera-bo-impersonator-occult.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/noppera-bo-impersonator-occult.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/noppera-bo-impersonator-occult.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6UkZJRICusE2EOhS": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/noppera-bo-impersonator-primal.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/noppera-bo-impersonator-primal.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/noppera-bo-impersonator-primal.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "3KNblm2fWM6XLiS7": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/noppera-bo-impersonator-skilled.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/noppera-bo-impersonator-skilled.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/noppera-bo-impersonator-skilled.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "USMiwD8crKdeFybh": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/path-maiden.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/path-maiden.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/path-maiden.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "3Hwt7nNXIBlDovJi": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/path-maiden-spring-s-path.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/path-maiden-spring-s-path.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/path-maiden-spring-s-path.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ONN4yz1NzvvCGBUv": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/ren-mei-li.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/ren-mei-li.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/ren-mei-li.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "xxx8mtBmNnwrGUGO": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/rin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/rin.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/rin.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "OoTnmIkunSTCPet3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/shimmerthief.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/shimmerthief.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/shimmerthief.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MNqc1mJwPOOfjoVr": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/shisagishin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/shisagishin.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/shisagishin.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "oe7BIYlQXZas3TNE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/shrine-caretaker.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/shrine-caretaker.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/shrine-caretaker.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "oai45noF4GX3LZvX": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/shrine-maiden.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/shrine-maiden.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/shrine-maiden.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "UIdOFWDyWh9ER1RZ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/silkwasp-bandit.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/silkwasp-bandit.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/silkwasp-bandit.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Qmg2GRJivmrKxJ4C": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/silsyche.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/silsyche.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/silsyche.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "TVi4RDeqw7GDsxp0": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/sojiruh.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/sojiruh.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/sojiruh.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "43fI9XHecCCvirYr": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/stingy.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/stingy.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/stingy.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "2FOiW8VcaDyd8EIz": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/taunting-monk-s-skull.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/taunting-monk-s-skull.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/taunting-monk-s-skull.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "5UCe00Rh9yGBElYT": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/the-chewer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/the-chewer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/the-chewer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "BQvtFFZIfICblybJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/variant-dread-wraith.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/variant-dread-wraith.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/variant-dread-wraith.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "GMJrIpVi1ZskXVu1": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/warty.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/warty.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/warty.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "HSozUsLp1ufDkJIr": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/willowshore-waldgeist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/willowshore-waldgeist.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/willowshore-waldgeist.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ExTKQvgLI72XGk98": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/xin-yue.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/xin-yue.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/xin-yue.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "uQG6HB7OIXaPCwtD": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/yuni.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/yuni.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/yuni.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "uFg1TnTBpXNYGF9o": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/zhi-hui.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/zhi-hui.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/zhi-hui.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
+  },
+  "pf2e.hellbreakers-bestiary": {
+    "vAL0lOiR0keXNG7T": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/adiutor.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/adiutor.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/adiutor.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4VqBGT1lcnLJLx8p": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/adjutant-hellknight-armiger.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/adjutant-hellknight-armiger.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/adjutant-hellknight-armiger.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Nkmr1Sic5LpIsats": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/alceo-demetrias.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/alceo-demetrias.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/alceo-demetrias.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "mTV00QmO0FhuVRy0": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/aurocan.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/aurocan.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/aurocan.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Y7Ntiz8PZYyqC75J": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/besunas.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/besunas.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/besunas.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "2M4b3A4z8pFhv3Yo": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/brakknap.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/brakknap.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/brakknap.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "3uUi2rjOEzJGCBkW": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/caeto-vulaunex.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/caeto-vulaunex.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/caeto-vulaunex.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "9a0GH3YuaACzsyof": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/captain-lamperia-bane.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/captain-lamperia-bane.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/captain-lamperia-bane.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "SWUOiOIO3w8BOebM": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/chelaxian-loyalist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/chelaxian-loyalist.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/chelaxian-loyalist.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "SwY28t0BD69pQfTL": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/chelaxian-loyalist-leader.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/chelaxian-loyalist-leader.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/chelaxian-loyalist-leader.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "AcoAyXQwJiEv8Y9g": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/chelaxian-recruit.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/chelaxian-recruit.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/chelaxian-recruit.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "bZINUegee7ALoT7H": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/coarti-spy.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/coarti-spy.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/coarti-spy.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "erBM6OE5b4SBHWGb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/deathless-acolyte-of-urgathoa.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/deathless-acolyte-of-urgathoa.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/deathless-acolyte-of-urgathoa.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Euq1c2U0FLOouYhM": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/draconic-fumecrux.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/draconic-fumecrux.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/draconic-fumecrux.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ZbG4M5osQ9sY607a": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/drude.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/drude.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/drude.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "DWBXx7VxRwG4puOu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/drunken-isgeri-slayer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/drunken-isgeri-slayer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/drunken-isgeri-slayer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "fqBgGIySy1qFjzgK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/elite-ort.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/elite-ort.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/elite-ort.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MB8uBxMtA9WJNrXq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/erinys-sister-wight.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/erinys-sister-wight.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/erinys-sister-wight.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "N55VqxzVwpGysvYy": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/ezio-gaeta.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/ezio-gaeta.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/ezio-gaeta.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "pjEz149NBKw1h96g": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/false-hellbreaker.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/false-hellbreaker.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/false-hellbreaker.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "9yEUbecGHPTC6g34": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/fiendish-viro-ahala.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/fiendish-viro-ahala.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/fiendish-viro-ahala.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7Bi8RASEG7d3tJ3I": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/gliding-river-snake.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/gliding-river-snake.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/gliding-river-snake.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ojpc5dqFyNexGMiY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/godclaw-hellcrown.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/godclaw-hellcrown.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/godclaw-hellcrown.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "lxCHRvzbqZEzwCI4": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/gredress-tilnanos.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/gredress-tilnanos.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/gredress-tilnanos.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "PYqZIgsj26WyJOlN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/hecatinia.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/hecatinia.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/hecatinia.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "U3wRKxiFcCW7tcwR": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/hedvend-vi.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/hedvend-vi.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/hedvend-vi.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ZZAxu68icExP415I": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/hellknight-field-maralictor.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/hellknight-field-maralictor.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/hellknight-field-maralictor.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "IZQYYIlFKU1e1sBu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/hestlebeth.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/hestlebeth.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/hestlebeth.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "IrlZUmKuUF8OqmYd": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/illcayna-alonnor.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/illcayna-alonnor.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/illcayna-alonnor.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "2udvG4UPEhyHGNFC": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/insidiator.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/insidiator.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/insidiator.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Vb4cwJ494cUN6aIa": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/instillo.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/instillo.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/instillo.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "WxKgmIXczBj7yDbb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/isgeri-slayer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/isgeri-slayer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/isgeri-slayer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "9kzG7LNaANR5KgPJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/jordis-serelli.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/jordis-serelli.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/jordis-serelli.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "0HqkraclIhcufOKV": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/kylix.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/kylix.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/kylix.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "8AhnhoXS2sLBTuhQ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/lefranek-meyal.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/lefranek-meyal.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/lefranek-meyal.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "3hqzhMm73q6DW9O8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/nayren-allurajix.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/nayren-allurajix.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/nayren-allurajix.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "19qM1w33WRgEkWfs": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/novice-hellknight-armiger.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/novice-hellknight-armiger.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/novice-hellknight-armiger.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "AD3fOtI0mYYbXjSJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/novitiate-of-the-golden-erinys.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/novitiate-of-the-golden-erinys.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/novitiate-of-the-golden-erinys.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "CBHCri79DDf3I6jf": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/odvolos.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/odvolos.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/odvolos.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "bVbBeO60civ7Ac7N": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/phoebe-demetrias.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/phoebe-demetrias.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/phoebe-demetrias.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "zxaZTLafp2kge1ww": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/redcap.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/redcap.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/redcap.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "nhBdtlaAg5QAoAlU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/sarcovalt.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/sarcovalt.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/sarcovalt.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "LKRWhSZqkrNfMnqq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/sarcovalt-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/sarcovalt-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/sarcovalt-swarm.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "brSuPkzSWIR97HcL": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/sephone-haugini.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/sephone-haugini.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/sephone-haugini.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "IAWxtdNmkufzBU0b": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/sister-endreah.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/sister-endreah.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/sister-endreah.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "XshECARmwXjp0ncn": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/sister-of-the-golden-erinys.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/sister-of-the-golden-erinys.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/sister-of-the-golden-erinys.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "KCEdUHvPf4anTpnK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/skeletal-hellknight-bonesinger.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/skeletal-hellknight-bonesinger.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/skeletal-hellknight-bonesinger.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ZSdPRhQGLI1LQKpM": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/skirmancer-mage.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/skirmancer-mage.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/skirmancer-mage.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4PqTl6r2Rhhy3VPG": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/spring-s-crown.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/spring-s-crown.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/spring-s-crown.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "L3iKGwRinPeljMM2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/stumpfield-war-chanter-choir.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/stumpfield-war-chanter-choir.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/stumpfield-war-chanter-choir.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7QeSpkimXeViIoUh": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/stumpfield-war-saboteurs.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/stumpfield-war-saboteurs.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/stumpfield-war-saboteurs.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "KxFEwqWX9FFGobeC": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/swiftrun-clergy.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/swiftrun-clergy.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/swiftrun-clergy.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "KNCMQmJ8ddo9fAiI": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/umok-beastspeaker-circle.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/umok-beastspeaker-circle.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/umok-beastspeaker-circle.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "XJXYmxLbn5gqtJLV": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/varlario-demicci.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/varlario-demicci.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/varlario-demicci.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "0x0fDMdBkHKMy5lc": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/velavi.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/velavi.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/velavi.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "t4FFJKVeYLagjBYs": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/viro-ahala.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/viro-ahala.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/viro-ahala.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "c7Q4geXnB0FD8D8E": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/warshard-wight.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/warshard-wight.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/warshard-wight.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ULjbbnq7HdZhp2IF": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hellbreakers-bestiary/zombie-giant-bat.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/zombie-giant-bat.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hellbreakers-bestiary/zombie-giant-bat.webp",
             "scale": 2
           }
         },
