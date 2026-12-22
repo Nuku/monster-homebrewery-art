@@ -11,7 +11,7 @@ Companion Foundry VTT (**v14 / Pathfinder 2e**) module providing full-body sheet
 This module **requires**:
 - **Foundry VTT** v14 (verified on `14.370`)
 - **Pathfinder 2e (`pf2e`)** system
-- **[Birreria dei Mostri (`monster-homebrewery`)](https://github.com/SolMayer/Birreria-dei-Mostri)** v9.0.0+ — declared as a required dependency in `module.json` (`relationships.requires`)
+- **[Birreria dei Mostri (`monster-homebrewery`)](https://github.com/SolMayer/Birreria-dei-Mostri)** v9.0.0+ — Optional dependency in `module.json` (`relationships.requires`)
 
 ---
 
