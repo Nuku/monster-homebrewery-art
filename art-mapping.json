@@ -46977,6 +46977,1662 @@
           }
         }
       }
+    },
+    "D8Apne4jJQ0oa7NV": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/ankhrav-hive-mother.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/ankhrav-hive-mother.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/ankhrav-hive-mother.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "y7LCTsOl0bTKl33q": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/aurochs.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/aurochs.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/aurochs.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "qsPMcZFGCsb6PhhB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/aurochs-herd.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/aurochs-herd.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/aurochs-herd.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "5LLyMwwkGjf8QnYW": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/azorena.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/azorena.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/azorena.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "2lWCzCOPItvA8PmY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/blisterwell-gaoler.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/blisterwell-gaoler.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/blisterwell-gaoler.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "YQscYvcO7gRiZ6px": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/blisterwell-oathrisen.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/blisterwell-oathrisen.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/blisterwell-oathrisen.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "5mcpG3ay4SgNIX93": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/blisterwell-warrior.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/blisterwell-warrior.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/blisterwell-warrior.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "rpYUkuc0J2go6YnL": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/bloodwing.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/bloodwing.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/bloodwing.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "phCMinhQbRR4uB31": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/bristle-boar.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/bristle-boar.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/bristle-boar.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "rMY7Ga6VM1sWXgDv": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/bugark.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/bugark.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/bugark.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "z6pDCpT7WDIWTaKn": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/bull-of-zagresh.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/bull-of-zagresh.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/bull-of-zagresh.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "AIyuKgeR13MkSFkJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/champion-of-zagresh.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/champion-of-zagresh.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/champion-of-zagresh.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "wqtgtNDhc3by8WBD": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/death-tower-necromancer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/death-tower-necromancer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/death-tower-necromancer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ZAUOoAMR8IfO57jp": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/deathless-zealot-of-zagresh.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/deathless-zealot-of-zagresh.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/deathless-zealot-of-zagresh.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "rCXzdhq2CTuhuZty": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/diskah-night-watcher.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/diskah-night-watcher.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/diskah-night-watcher.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "M4eyOb9OzF5zO79O": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/fattened-war-pig.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/fattened-war-pig.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/fattened-war-pig.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "PHF1RyQPb7mrXrr8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/flood-ghoul.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/flood-ghoul.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/flood-ghoul.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "igzD3pYQ0MEHP3zs": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/floodslain-mage.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/floodslain-mage.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/floodslain-mage.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "AjJojjUbSMjcjUDr": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/floodslain-orc.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/floodslain-orc.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/floodslain-orc.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "vyWDZoZ6TVIVBB0e": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/floodslain-wolf.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/floodslain-wolf.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/floodslain-wolf.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "2IFaNuCUbLvWB2QU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/graveknight-umbra.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/graveknight-umbra.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/graveknight-umbra.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "79GS1x0EcQ8CKfoE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/great-ironbill.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/great-ironbill.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/great-ironbill.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "OsTGE1vwaCTo23Gl": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/hold-sergeant.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/hold-sergeant.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/hold-sergeant.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "u2xrjniEMLW7pWCw": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/hold-warrior.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/hold-warrior.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/hold-warrior.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "1FpfTDRKrAIwTiPs": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/hold-warrior-forge.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/hold-warrior-forge.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/hold-warrior-forge.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "XYItaez8M433qfWt": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/k-zaard-the-drover.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/k-zaard-the-drover.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/k-zaard-the-drover.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "j86Opjp9z2cDKSNA": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/kar.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/kar.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/kar.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "EBpwhiVtWKqi8M3n": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/magical-forge.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/magical-forge.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/magical-forge.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "24ct8EZHwtv3O8bY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/marguk-cleftneck.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/marguk-cleftneck.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/marguk-cleftneck.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7UR30qeUnnBwY9XE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/molog.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/molog.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/molog.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "qWluB0kAHf4hYfew": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/moonstalker.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/moonstalker.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/moonstalker.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "P9ZEvhySGN9IlsSK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/murshek.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/murshek.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/murshek.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JCI80JSSHICBMi22": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/nakasha.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/nakasha.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/nakasha.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "cZ3wMHWjWpUwZTQb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/old-herok.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/old-herok.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/old-herok.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "YhHRxLsSYEwz9mvq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/old-marrow.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/old-marrow.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/old-marrow.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "x727noUHxyzpCDfb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/one-eye-phantom.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/one-eye-phantom.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/one-eye-phantom.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "wTgZk9k7tt4fISoO": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/oracle-of-zagresh.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/oracle-of-zagresh.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/oracle-of-zagresh.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "8E0hQDhuyub3w1OR": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/orc-child.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/orc-child.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/orc-child.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "IHtnqHDC2rlfnv0n": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/orc-doomsayer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/orc-doomsayer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/orc-doomsayer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "xd35No1x2n1MDVCm": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/orc-hunter.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/orc-hunter.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/orc-hunter.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "K4NtIq73z5X8geQp": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/orc-raider.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/orc-raider.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/orc-raider.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "cFDq44ryClce5JYE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/orc-rampager.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/orc-rampager.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/orc-rampager.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "pDKT31HwKQLU6tJl": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/orc-spinecracker.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/orc-spinecracker.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/orc-spinecracker.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "nqWKcbMnyIpvtf4T": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/orc-vagabond.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/orc-vagabond.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/orc-vagabond.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "LNFxdtZ3kNteHM1q": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/otehika-cinder-eater.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/otehika-cinder-eater.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/otehika-cinder-eater.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7TdImfQS3LkCvKyK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/palpares.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/palpares.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/palpares.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "mysIREGVTa57nQHF": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/paskis-nine-knives.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/paskis-nine-knives.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/paskis-nine-knives.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ID0WGY0jfBLI1QvB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/porphyry-guard.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/porphyry-guard.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/porphyry-guard.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MR4vpL5yRpNIRc16": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/porphyry-shield-bearer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/porphyry-shield-bearer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/porphyry-shield-bearer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "QgBvV33i9waJx11D": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/shadefield-spirit.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/shadefield-spirit.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/shadefield-spirit.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "B2ulbcq6lrWXFe0G": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/skeletal-drummer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/skeletal-drummer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/skeletal-drummer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "hNvjRDhIuef4po3N": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/skinslough.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/skinslough.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/skinslough.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "VTUgE1F9PblxUebx": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/sklar-quah-warrior.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/sklar-quah-warrior.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/sklar-quah-warrior.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6kkf6KKqdepx7PSD": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/spite-screamer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/spite-screamer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/spite-screamer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "jFd0TSmaZLYLNjRE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/stormblood-tiger.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/stormblood-tiger.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/stormblood-tiger.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "m7jh421DG0ArTQMh": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/the-carcass-man.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/the-carcass-man.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/the-carcass-man.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ZvzaKiKCmwZ52UJP": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/tooth-fairy-leader.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/tooth-fairy-leader.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/tooth-fairy-leader.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JT4zmVuqpKgchInM": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/trighoul.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/trighoul.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/trighoul.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "iFCh60rD3GIZ6Dva": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/troll.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/troll.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/troll.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "hHNljlTtIhwNgY5q": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/ungukk-fleshdredge.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/ungukk-fleshdredge.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/ungukk-fleshdredge.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "8XXU1rRGS7U5ki0Q": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/verthok-the-reaper.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/verthok-the-reaper.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/verthok-the-reaper.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Yqv9J9FXRolHhGZ4": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/war-auroch.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/war-auroch.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/war-auroch.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "eFVEVzJI9BtyEQ9r": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/war-pig.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/war-pig.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/war-pig.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "fWYJqg0v8CXMTuit": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/warcat-of-rull.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/warcat-of-rull.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/warcat-of-rull.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "8J79PxxX2ZmWwkcS": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/wight-spell-sniper.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/wight-spell-sniper.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/wight-spell-sniper.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "K4RHacsVSD3J8i2f": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/wingripper-wyvern-rider.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/wingripper-wyvern-rider.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/wingripper-wyvern-rider.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "FW5k5xBi3YkAsZd9": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/yagrekash.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/yagrekash.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/yagrekash.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Qr5yy7M7VJaT0CUi": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/zdagren-half-ear.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/zdagren-half-ear.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/zdagren-half-ear.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MzRUR9y9Iw0blcgl": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/zombie-brown-bear.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/zombie-brown-bear.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/zombie-brown-bear.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
     }
   }
 }
