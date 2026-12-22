@@ -6694,5 +6694,473 @@
       "pose": "Three-quarter full-body dignified hovering stance, sleeves draped gracefully and one glowing hand extended.",
       "swarm": false
     }
+  },
+  "pf2e.hellbreakers-bestiary": {
+    "adiutor": {
+      "visual": "A medium-sized, sharp-featured human spy infused with subtle infernal power, exhibiting faint soot-dark veins along the temples and calculating ember-colored eyes. They wear a tailored, high-collared charcoal-and-crimson Chelaxian coat over a blackened steel breastplate, accented with brass pentagram clasps and leather bandoliers. They carry a long, ornate flintlock musket fitted with a gleaming steel bayonet.",
+      "pose": "Dynamic three-quarter full-body stance, bracing the bayoneted flintlock musket forward with one knee bent and eyes narrowed in cold focus."
+    },
+    "adjutant-hellknight-armiger": {
+      "visual": "A medium-sized male human soldier clad in austere, blackened-steel half-plate armor over a padded charcoal gambeson and crimson tabard. He wears an angular open-faced iron helm, thick leather gauntlets, and a weathered leather belt carrying a compact crossbow and quiver of bolts. In his hands is a tall, steel-headed halberd with a hooked rear spike.",
+      "pose": "Dynamic three-quarter full-body combat stance, planting his boots wide while angling the halberd forward in a disciplined guard."
+    },
+    "alceo-demetrias": {
+      "visual": "A medium-sized male half-elf cleric of Milani with pointed ears, warm bronze skin, and determined dark eyes framed by windswept chestnut hair. He wears polished steel scale armor beneath a white-and-crimson tabard embroidered with a golden blooming rose and thorns, along with a heavy bronze holy symbol around his neck. He grips a finely forged steel morningstar whose head gleams with faint golden light.",
+      "pose": "Dynamic three-quarter full-body heroic stance, raising his morningstar aloft with his free hand outstretched in defiant resolve."
+    },
+    "aurocan": {
+      "visual": "A huge, massive clockwork construct shaped like a six-legged mechanical bull, forged from riveted dark iron, tarnished brass plates, and exposed interlocking bronze gears. Heavy iron hooves and sweeping, sharpened steel horns frame a segmented neck lined with copper steam pipes and hissing brass pressure valves. Plumes of white scalding steam vent from seams around its detachable, furnace-lit mechanical head.",
+      "pose": "Dynamic three-quarter full-body charging posture, six iron legs thundering forward with its horned mechanical head lowered and vents billowing steam."
+    },
+    "besunas": {
+      "visual": "A medium-sized docent devil with smooth, dusky crimson skin, refined angular features, and small swept-back obsidian horns. Dressed in immaculate dark slate-and-burgundy academic vestments trimmed with gold braid and iron clasps, they carry an air of calm, calculating authority. One slender hand rests on a polished iron-and-brass light mace tucked at the hip.",
+      "pose": "Dynamic three-quarter full-body stride, gesturing persuasively with one open hand while holding the light mace poised at their side."
+    },
+    "brakknap": {
+      "visual": "A small male goblin oracle with mottled olive-green skin, oversized pointed ears, a wide toothy grin, and eyes glowing with eerie pale prophetic light. He wears tattered, layered ochre-and-charcoal mystic robes draped with strings of carved bone charms, cracked copper trinkets, and coiled twine. He carries a notched iron light mace in one hand and a compact wooden hand crossbow at his belt.",
+      "pose": "Dynamic three-quarter full-body crouched stance, leaning forward eagerly with his light mace raised and hand crossbow aimed outward."
+    },
+    "caeto-vulaunex": {
+      "visual": "A medium-sized male human Hellknight commander encased in heavy, fluted blackened-steel full plate etched with the five-pointed star of the Order of the Godclaw. Spiked pauldrons, a horned iron greathelm, and a heavy crimson cloak with silver trim emphasize his austere, imposing silhouette. He carries a massive, steel-rimmed tower shield embossed with austere iconography and wears spiked armored gauntlets.",
+      "pose": "Dynamic three-quarter full-body commanding stance, bracing his heavy steel shield forward with his gauntleted fist clenched in iron authority."
+    },
+    "captain-lamperia-bane": {
+      "visual": "A medium-sized female human naval captain with a stern, weathered expression, dark hair tied tightly beneath a black leather tricorn hat, and piercing eyes shadowed with unholy intensity. She wears a high-collared crimson-and-black Chelaxian naval greatcoat adorned with tarnished brass epaulettes, leather cross-belts, and knee-high buckled boots. She wields a swept-hilt steel rapier and carries a heavy crossbow slung across her back.",
+      "pose": "Dynamic three-quarter full-body dueling stance, extending her rapier forward in a sharp lunge while her greatcoat flares behind her."
+    },
+    "chelaxian-loyalist": {
+      "visual": "A medium-sized human partisan with a resolute, scowling face and sturdy build. They wear a practical dark wool coat over a worn leather vest, knotted around the waist with a bold red-and-black Chelaxian loyalist sash and sturdy laced boots. They hold a heavy iron light mace in one hand and carry a wooden crossbow and bolt pouch slung at the hip.",
+      "pose": "Dynamic three-quarter full-body advancing stance, hefting the light mace over one shoulder while stepping forward defiantly."
+    },
+    "chelaxian-loyalist-leader": {
+      "visual": "A medium-sized male human patriot with a bristling mustache, scarred jaw, and fiercely determined gaze. He wears riveted leather brigandine beneath a crimson-trimmed dark wool cloak, an iron skullcap, and thick leather gloves. He wields a heavy spiked steel morningstar in one hand and has a loaded heavy crossbow strapped across his chest.",
+      "pose": "Dynamic three-quarter full-body rallying stance, hoisting his spiked morningstar high while leaning forward to shout an order."
+    },
+    "chelaxian-recruit": {
+      "visual": "A medium-sized male human military inductee of lean build, wearing a freshly issued steel-riveted leather cuirass over a crimson surcoat and an iron kettle helm. Simple woolen trousers, leather shin guards, and a shortbow with a quiver of arrows complete his field kit. He grips a tall, wooden-shafted guisarme topped with a curved steel hook-blade.",
+      "pose": "Dynamic three-quarter full-body guard stance, holding the long guisarme diagonally across his torso with feet planted steadily."
+    },
+    "coarti-spy": {
+      "visual": "A medium-sized winged devil with pale, angular features, dark soot-rimmed eyes, and large feathered wings edged in smoldering orange embers and ash. Draped in sleek, dark charcoal spy's vestments bound with fine parchment-inscribed infernal ribbons and slender iron chains, they exude silent malice. They grip a slim, wickedly curved steel dagger in one clawed hand.",
+      "pose": "Dynamic three-quarter full-body hovering crouch, ember-edged wings flared wide as they poise the curved dagger for a swift strike."
+    },
+    "deathless-acolyte-of-urgathoa": {
+      "visual": "A medium-sized male undead cultist with gaunt, ash-pale skin pulled tight over hollow cheekbones and eyes gleaming with cold greenish light. He wears ragged charcoal-and-ivory liturgical robes stitched with Urgathoa's pale death's-head moth emblem and a tarnished iron pendant. Both bony hands grip a tall, dark-wood scythe fitted with a long, curved steel blade.",
+      "pose": "Dynamic three-quarter full-body sweeping stance, holding the tall scythe angled low across his body as his tattered robes billow."
+    },
+    "draconic-fumecrux": {
+      "visual": "A large undead apparition composed of billowing, dense dark brimstone smoke and swirling orange embers shaped into a spectral dragon's torso, ragged smoky wings, clawed forelimbs, and curling tail. Crowning this sulfurous form is an ancient, horned adamantine dragon skull with dark metallic sheen and glowing coals burning within its eye sockets. Drifting ash and pale sparks trail from its jaws and spectral ribs.",
+      "pose": "Dynamic three-quarter full-body airborne swoop, smoky wings arched high and metallic dragon skull lunging forward with jaws agape."
+    },
+    "drude": {
+      "visual": "A small, eerie fey whose true form resembles an emaciated, tailless fox sculpted from curling midnight shadows and wisps of ghostly gray smoke. Its elongated, spindly limbs end in sharp dark paws, while its pointed ears and narrow snout frame wide, faintly luminous pale eyes. Wisps of inky darkness continuously peel off its gaunt silhouette like drifting soot.",
+      "pose": "Dynamic three-quarter full-body stalking prowl, body low and arched with its shadowy jaws slightly parted in a silent snarl."
+    },
+    "drunken-isgeri-slayer": {
+      "visual": "A medium-sized male human mercenary with a flushed, stubble-jawed face, messy dark hair, and a crooked grin. He wears mismatched studded leather armor, a stained dark woolen cloak, and a heavy leather belt carrying a dented tin flask and a slung shortbow. He brandishes a notched steel longsword in his right hand and a matching shortsword in his left.",
+      "pose": "Dynamic three-quarter full-body weaving stance, leaning off-balance with both blades raised wide in a reckless swinging posture."
+    },
+    "elite-ort": {
+      "visual": "A medium-sized, hunched lesser devil with a bloated, asymmetrical frame and waxy ash-gray hide stretched over knotted, uneven musculature. Its blunt, featureless brow overhangs small, glittering yellow eyes and a grimacing mouth, while rusted iron shackles dangle from its thick wrists. Both heavy arms terminate in jagged, blackened claws.",
+      "pose": "Dynamic three-quarter full-body lumbering lunge, shoulders hunched forward and clawed hands sweeping outward."
+    },
+    "erinys-sister-wight": {
+      "visual": "A medium-sized undead wight with gaunt, desiccated slate-gray features, hollow glowing pale eyes, and tangled dark hair. She wears tattered crimson-and-gold monastic robes wrapped tightly at the forearms and shins with frayed linen bindings and tarnished brass bracers. Her elongated fingers end in dark, hardened claws, and several iron throwing darts are tucked into her braided sash.",
+      "pose": "Dynamic three-quarter full-body martial arts strike, twisting mid-step with one clawed hand thrust forward and the other drawn back."
+    },
+    "ezio-gaeta": {
+      "visual": "A medium-sized male vampire nobleman with aristocratic, marble-pale features, swept-back raven hair, sharp fangs, and piercing crimson eyes. He wears an opulent high-collared black-and-burgundy velvet coat detailed with intricate silver filigree, a crisp cravat, and a long shadow-hemmed cape. His slender pale hands end in sharp, dark-tipped claws, with faint wisps of silver mist curling at his boots.",
+      "pose": "Dynamic three-quarter full-body imperious stance, sweeping one edge of his cape aside while raising a clawed hand in a commanding gesture."
+    },
+    "false-hellbreaker": {
+      "visual": "A medium-sized human impostor with a guarded, watchful expression and sturdy build. Dressed in scuffed iron-and-leather town watch armor partially covered by a makeshift crimson-and-black cloak, they wear a dented steel cap and heavy boots. They carry a weighted leather sap in one hand and a cocked wooden crossbow ready at their side.",
+      "pose": "Dynamic three-quarter full-body defensive stance, leaning forward with the leather sap raised and the crossbow angled low."
+    },
+    "fiendish-viro-ahala": {
+      "visual": "A medium-sized male fiendish warrior transformed by infernal power, boasting sweeping, leathery charcoal wings, curved obsidian horns, and eyes blazing with bright orange hellfire. He is encased in scorched blackened-steel plate armor etched with glowing ember-like cracks and wears a tattered crimson mantle. He wields a serrated dark-steel longsword and spiked iron gauntlets.",
+      "pose": "Dynamic three-quarter full-body aerial-ready stance, charcoal wings spread wide as he levels his serrated longsword forward."
+    },
+    "gliding-river-snake": {
+      "visual": "A small, sleek river serpent with glossy olive-and-slate-green scales banded in dark bronze along its muscular, flexible body. Its ribs flatten and flare outward along its flanks into broad, aerodynamic gliding margins, while its wide head houses strong jaws lined with sharp, serrated ivory teeth. Bright amber eyes gleam beneath heavy brow scales.",
+      "pose": "Dynamic three-quarter full-body mid-air glide, body flattened and curving sinuously with its serrated jaws open wide."
+    },
+    "godclaw-hellcrown": {
+      "visual": "A tiny, floating undead apparition centered on a blackened-steel Hellknight greathelm bearing the five-pointed Godclaw crest, with cold pale-blue void light glowing fiercely behind its visor slit. Below the levitating helm trails a compact, smoky spectral form shaped like tattered ghostly armor plates and drifting dark mist. From its ethereal form extends a crackling, translucent spectral lash.",
+      "pose": "Dynamic three-quarter full-body hovering pose, the horned helm tilted menacingly forward as its spectral lash coils through the air."
+    },
+    "gredress-tilnanos": {
+      "visual": "A medium-sized human occultist with sharp, intense features, dark rimmed eyes, and sleek dark hair pulled back from an angular brow. They wear layered obsidian-and-crimson ceremonial robes stitched with geometric summoning sigils, draped with brass talismans and a heavy iron sash. Both hands grip a tall, iron-shod longspear engraved with glowing faint runes.",
+      "pose": "Dynamic three-quarter full-body casting stance, planting the butt of the longspear firmly while raising one hand wreathed in subtle crimson sparks."
+    },
+    "hecatinia": {
+      "visual": "A medium-sized female human watch officer with a stern, seasoned expression and hair braided tightly beneath a polished steel helmet. She wears gleaming chainmail under a dark slate-and-navy officer's tabard marked with brass rank insignia, sturdy gauntlets, and a strapped crossbow at her hip. She carries a heavy steel warhammer and a reinforced wooden-and-iron kite shield.",
+      "pose": "Dynamic three-quarter full-body advancing stance, raising her kite shield in front while drawing her warhammer back for a decisive blow."
+    },
+    "hedvend-vi": {
+      "visual": "A medium-sized male vampire spawn with lean, predatory features, ash-pale skin, sharp fangs, and feverish dark eyes. He wears weathered, dust-streaked dark courtly attire with tarnished silver buttons, a torn high-collared cloak, and scuffed riding boots. His elongated, clawed fingers flicker with faint, crackling violet arcane sigils.",
+      "pose": "Dynamic three-quarter full-body lunging crouch, claws flexed forward and arcane sparks trailing from his fingertips."
+    },
+    "hellknight-field-maralictor": {
+      "visual": "A medium-sized human Hellknight officer clad in imposing, fluted blackened-steel full plate with spiked shoulder guards, a crimson officer's mantle, and a horned visored greathelm. A heavy steel shield rests on one forearm, while a steel-tipped spear is strapped securely across the back. In the dominant gauntleted hand is a gleaming, broad-bladed bastard sword.",
+      "pose": "Dynamic three-quarter full-body battle-ready stance, planting one armored boot forward with the bastard sword angled upward and shield raised."
+    },
+    "hestlebeth": {
+      "visual": "A medium-sized human jailer with a broad-shouldered build, grim weathered face, and stern narrowed eyes. They wear a heavy boiled-leather apron over studded armor, thick wrist bracers, and an iron belt hung with a large ring of prison keys and heavy steel manacles. They grip an iron-bound oak club in one hand and carry a crossbow slung across the hip.",
+      "pose": "Dynamic three-quarter full-body intimidating stance, tapping the heavy iron-bound club against one palm while stepping forward."
+    },
+    "illcayna-alonnor": {
+      "visual": "A large, towering female undead priestess of Urgathoa hovering silently, her gaunt, pale upper torso and hollow-cheeked face framed by a dark tattered hood and a jagged crown of iron thorns and bone-moth motifs. Beneath her ragged black-and-ivory vestments, her lower form dissolves into an eerie skeletal waist trailed by swirling, ghostly emerald-green spectral tendrils tipped with sharp, jagged iron warshards. Cold pale-green necromantic light radiates from her eyes and outstretched palms.",
+      "pose": "Dynamic three-quarter full-body floating pose, arms spread wide in dark majesty as her warshard-tipped spectral tendrils lash outward."
+    },
+    "insidiator": {
+      "visual": "A medium-sized, lithe entrapment devil with angular features, pointed ears, and mottled slate-and-crimson chameleon-like skin. Extending from its back are wide, delicate gossamer bat-like wings intricately patterned like translucent spiderwebs. Its long, slender clawed fingers trail fine, sticky strands of silver-gray webbing.",
+      "pose": "Dynamic three-quarter full-body crouched hover, gossamer web-wings flared as it reaches forward with clawed, web-strung hands."
+    },
+    "instillo": {
+      "visual": "A medium-sized docent devil with poised, scholarly bearing, smooth crimson-tinted skin, small swept-back horns, and wire-rimmed brass spectacles. They wear immaculate dark charcoal-and-burgundy academic robes with crisp white cuffs, leather folio satchels, and brass clasps. One hand holds a slender, ornate silver-and-iron light mace.",
+      "pose": "Dynamic three-quarter full-body composed stance, angling the light mace thoughtfully while tilting their head in calm scrutiny."
+    },
+    "isgeri-slayer": {
+      "visual": "A medium-sized male human brigand with a scarred, weather-beaten face and sharp watchful eyes beneath a dark woolen hood. He wears patched boiled-leather armor, fingerless gloves, and sturdy mud-caked boots, with a wooden shortbow and feathered quiver strapped across his back. He dual-wields a well-worn steel longsword and a matching shortsword.",
+      "pose": "Dynamic three-quarter full-body ambush crouch, knees bent low with both blades held ready in a crossed defensive guard."
+    },
+    "jordis-serelli": {
+      "visual": "A medium-sized nonbinary human captain with cropped dark hair, a determined jawline, and a steady, commanding gaze. They wear a polished steel breastplate over a dark navy-and-gold padded gambeson, a pinned crimson shoulder cape, and steel greaves, with a compact crossbow holstered at the hip. They carry a notched steel longsword and a heavy, steel-bossed heater shield.",
+      "pose": "Dynamic three-quarter full-body protective stance, stepping forward behind the raised heater shield with the longsword poised to strike."
+    },
+    "kylix": {
+      "visual": "A medium-sized cupbearer devil of striking, symmetrical beauty with smooth alabaster-and-rose-tinted skin, small graceful curved horns, and a disarming, clever smile. They dress in immaculate silk-and-velvet courtly attire of deep burgundy, ivory, and gleaming gold embroidery, complete with a tailored sash and jeweled rings. In one slender hand they delicately lift a gleaming gilded chalice.",
+      "pose": "Dynamic three-quarter full-body graceful stance, tilting the gilded chalice outward in an inviting toast with effortless poise."
+    },
+    "lefranek-meyal": {
+      "visual": "A medium-sized female human agent of Urgathoa with calculating eyes, dark hair tucked beneath a travel-stained charcoal hood, and a composed expression. She wears practical brown-and-slate courier's leathers that partially conceal a pale carved bone-moth amulet against her collar. She carries a curved steel sickle tucked into her belt and grips a long, iron-tipped wooden lance.",
+      "pose": "Dynamic three-quarter full-body poised stance, resting the long lance diagonally across her shoulder while her free hand hovers near her belt sickle."
+    },
+    "nayren-allurajix": {
+      "visual": "A medium-sized female nephilim Hellknight with swept-back obsidian horns, sharp aristocratic features, and faintly glowing ember-amber eyes. She is clad in austere blackened-steel Hellknight full plate layered over a crimson surcoat, with spiked vambraces and a heavy steel shield strapped to one arm. She wields a coiled, barbed dark-leather whip in one hand and wears a steel longsword at her hip.",
+      "pose": "Dynamic three-quarter full-body commanding stance, snapping the barbed whip outward while bracing her steel shield defensively."
+    },
+    "novice-hellknight-armiger": {
+      "visual": "A medium-sized female human soldier with a focused, determined expression framed by an open-faced steel helm. She wears dull iron half-plate over a simple black-and-crimson tabard, sturdy leather boots, and a belt-slung wooden crossbow. She holds a spiked iron morningstar in her right hand and a sturdy steel-rimmed shield on her left arm.",
+      "pose": "Dynamic three-quarter full-body ready stance, holding her shield high and angling her morningstar forward in disciplined form."
+    },
+    "novitiate-of-the-golden-erinys": {
+      "visual": "A medium-sized female human monk with an athletic build, intense focused eyes, and hair tied back in a tight knot. She wears sleeveless crimson-and-ochre monastic robes cinched with a braided gold sash, with linen wraps bound tightly around her forearms, fists, and shins. Several slender brass throwing darts are tucked neatly into her waist belt.",
+      "pose": "Dynamic three-quarter full-body martial stance, weight shifted onto her front foot with wrapped fists raised in a fluid striking guard."
+    },
+    "odvolos": {
+      "visual": "A medium-sized censorship devil with gaunt, ash-streaked charcoal skin, jagged dark horns, and fiercely glowing amber eyes. Draped in singed black-and-ochre censor's vestments, they are swathed in a swirling halo of charred, burning parchment pages and drifting orange cinders. They wield a blackened iron longspear in one hand and hoist a blazing, pitch-soaked iron torch in the other.",
+      "pose": "Dynamic three-quarter full-body zealous stride, thrusting the blazing torch aloft while angling the blackened longspear forward."
+    },
+    "phoebe-demetrias": {
+      "visual": "A medium-sized female human commander with resolute features, windswept dark hair, and a scarred brow. She wears polished steel scale armor beneath a flowing crimson-and-white cloak, with a tall embroidered rose-and-sword war banner strapped firmly to her back. Both hands control a twin-weighted iron meteor hammer linked by a gleaming steel chain.",
+      "pose": "Dynamic three-quarter full-body sweeping stance, whirling the chained meteor hammer in a wide arc as her war banner streams overhead."
+    },
+    "redcap": {
+      "visual": "A small, hunched three-foot-tall fey with a wizened, scowling face, long pointed ears, crooked teeth, and wild, tangled white hair and beard. It wears a heavy, dark crimson-dyed wool cap pulled low over its brow, a ragged brown leather tunic, and oversized, clanking iron-shod boots. In its gnarled hands it grips a cruelly notched steel halberd taller than itself.",
+      "pose": "Dynamic three-quarter full-body bounding stride, stomping forward in its heavy iron boots while swinging the oversized halberd low."
+    },
+    "sarcovalt": {
+      "visual": "A tiny, two-foot-long fiend combining the bristled, iridescent black chitinous abdomen, six spindly legs, and translucent veined wings of a giant fly with the bleached, hooked-beak skull of a vulture. Faint wisps of sickly greenish blight haze curl around its chattering ivory beak and buzzing wings. Its hollow skull sockets glint with tiny pinpricks of pale amber light.",
+      "pose": "Dynamic three-quarter full-body hovering dart, wings blurred in motion as its hooked vulture skull lunges forward."
+    },
+    "sarcovalt-swarm": {
+      "visual": "A large, dense swirling cloud of dozens of tiny fiends, each combining an iridescent black fly body and translucent buzzing wings with a bleached, hooked-beak vulture skull. Chattering ivory beaks, spindly chitinous legs, and fluttering wings overlap in a chaotic, churning mass. A sickly greenish haze of blight trails through the tightly packed swarm.",
+      "pose": "Dynamic three-quarter full-body surging swarm formation, spiraling forward in a dense, aggressive aerial cloud."
+    },
+    "sephone-haugini": {
+      "visual": "A medium-sized female human diabolist with imperious, sharp features, dark swept hair, and calculating eyes. She wears high-collared crimson-and-black silk robes intricately embroidered with golden infernal geometry, accented by an iron-and-ruby religious symbol hanging over her chest. She grips a tall, charred iron-shod staff whose twisted finial crackles with bright orange hellfire.",
+      "pose": "Dynamic three-quarter full-body spellcasting stance, raising her hellfire-crowned staff while extending her free hand in a sharp incantation."
+    },
+    "sister-endreah": {
+      "visual": "A medium-sized female human monastic leader with sharp, disciplined features, long braided dark hair, and intense eyes. She wears layered crimson-and-black martial robes trimmed in burnished gold, fitted bronze armguards, and linen-wrapped shins, with iron throwing darts holstered at her hip. In her right hand she wields a segmented, whip-like steel asp coil.",
+      "pose": "Dynamic three-quarter full-body coiled martial stance, whipping the segmented asp coil outward while keeping her free hand poised in a sharp guard."
+    },
+    "sister-of-the-golden-erinys": {
+      "visual": "A medium-sized female human warrior-monk of lithe, muscular build with a stern expression and close-cropped hair. She wears fitted crimson-and-gold monastic robes secured by a stylized golden-wing sash, with tight linen wraps around her fists and forearms. A neat row of steel throwing darts is strapped across her thigh.",
+      "pose": "Dynamic three-quarter full-body leaping strike, driving one wrapped fist forward while twisting her torso in fluid motion."
+    },
+    "skeletal-hellknight-bonesinger": {
+      "visual": "A medium-sized undead skeleton clad in cracked, blackened-steel Hellknight plate armor with spiked pauldrons and a horned greathelm. Cold pale-blue spectral light glows within its empty eye sockets and ribcage, while loose bleached bone shards orbit subtly around its gauntleted left claw. Its right hand grips a heavy, rune-scarred iron warhammer.",
+      "pose": "Dynamic three-quarter full-body commanding stance, hoisting its warhammer while raising its skeletal claw to summon swirling bone fragments."
+    },
+    "skirmancer-mage": {
+      "visual": "A medium-sized human arcane watchmage with alert eyes and neat, practical bearing. They wear a reinforced navy-and-brass brigandine coat stitched with silver runic cuffs, a polished brass watch badge on the lapel, and a leather quiver of silver-tipped arrows. They wield a rune-etched wooden shortbow whose bowstring shimmers with bright cyan arcane energy.",
+      "pose": "Dynamic three-quarter full-body aiming stance, drawing back a glowing arcane arrow along the rune-etched shortbow."
+    },
+    "spring-s-crown": {
+      "visual": "A small, whimsical cat-sized fey beast covered in iridescent, glittering emerald-and-gold scales that catch the light like gemstones. Delicate, translucent gossamer wings sprout from its shoulders, balanced by a long, sinuous tufted tail and expressive amber eyes. Fine, shimmering threads of silvery silk web trail gracefully from its nimble paws.",
+      "pose": "Dynamic three-quarter full-body fluttering perch, gossamer wings spread wide and glittery tail curling as it casts a strand of silver webbing."
+    },
+    "stumpfield-war-chanter-choir": {
+      "visual": "A gargantuan, tightly packed warband of exuberant green-skinned goblins with oversized ears and wide grins. They wear colorful, mismatched patched tunics, feathered caps, and improvised tin-pot helmets, brandishing jagged iron dogslicers alongside battered wooden drums, brass horns, and clanging cymbals. Brightly painted scrap banners flutter above the chaotic formation.",
+      "pose": "Dynamic three-quarter full-body marching chorus, goblins leaping and shouting in raucous unison with dogslicers and instruments raised high."
+    },
+    "stumpfield-war-saboteurs": {
+      "visual": "A gargantuan, scrambling troop of mischievous green-skinned goblins wearing soot-smudged leather aprons, oversized brass goggles, and patched hooded tunics. Bandoliers of glowing orange-and-green alchemical flasks cross their chests, paired with coils of wire snares, notched iron dogslicers, and makeshift wooden plank shields. Sparks and faint puffs of colored smoke drift from their gear.",
+      "pose": "Dynamic three-quarter full-body darting ambush formation, crouching low and dashing forward with glowing alchemical flasks and snares ready."
+    },
+    "swiftrun-clergy": {
+      "visual": "A gargantuan, disciplined formation of rural human priests of Erastil of varied ages and weathered, earnest expressions. Each wears sturdy forest-green and earthy brown woolen cloaks over practical leather jerkins, carved wooden stag-antler amulets, and worn leather boots. They are uniformly armed with tall yew longbows, full feathered quivers, and simple steel belt daggers.",
+      "pose": "Dynamic three-quarter full-body volley stance, ranks kneeling and standing in unison with longbows drawn taut at a unified angle."
+    },
+    "umok-beastspeaker-circle": {
+      "visual": "A gargantuan, cohesive troop of brightly haired gnomes with expressive eyes and resolute faces, dressed in moss-green, russet, and bark-brown woodland robes adorned with carved wooden charms and woven leaf-mantles. Each carries a gnarled oak staff topped with green-glowing primal talismans. Loyal woodland hounds, foxes, and perched hawks flank the gnomes in protective harmony.",
+      "pose": "Dynamic three-quarter full-body advancing circle, gnomes raising their oak staves in primal unison as their animal companions surge forward."
+    },
+    "varlario-demicci": {
+      "visual": "A medium-sized agender dhampir fetchling with slender, ash-pale features, luminous silver-gray eyes, and sleek shadow-dark hair. They wear a tailored charcoal-and-slate longcoat fastened with silver bone-shaped clasps, dark leather gloves, and a whispered-gray scarf, with faint wisps of living shadow clinging to their hem. They carry a slim curved steel dagger in one hand and a dark-wood hand crossbow in the other.",
+      "pose": "Dynamic three-quarter full-body stealthy stride, turning smoothly with the hand crossbow aimed forward and the curved dagger held low."
+    },
+    "velavi": {
+      "visual": "A medium-sized librarian devil with lean, sharp-featured crimson-tinted skin, swept-back dark horns, and calculating pale eyes. Dressed in crisp, dark charcoal archival robes with ink-stained cuffs, brass spectacles, and crimson-sealed scrolls tucked into a leather belt, they clutch a heavy iron-clasped ledger. Their dominant clawed hand wields an oversized, razor-nibbed iron-and-feather quill.",
+      "pose": "Dynamic three-quarter full-body poised stance, raising one finger near their lips in a silencing gesture while holding the sharp iron quill ready."
+    },
+    "viro-ahala": {
+      "visual": "A medium-sized male human Hellknight armiger with a broad-shouldered build and grim, determined expression beneath a raised steel visor. He wears dark steel half-plate armor with a crimson shoulder mantle, heavy articulated iron gauntlets, and a wooden crossbow slung across his back. He carries a straight steel longsword and a heavy, steel-rimmed shield.",
+      "pose": "Dynamic three-quarter full-body charging stance, driving forward behind his raised shield with his longsword angled for a heavy cut."
+    },
+    "warshard-wight": {
+      "visual": "A medium-sized undead wight with gaunt, desiccated ash-gray features, hollow eye sockets gleaming with pale necrotic green light, and tattered dark hair. It wears rusted, jagged iron armor plates lashed over frayed bone-moth vestments of Urgathoa. One clawed hand grips a wicked, curved scything blade forged from fused shards of dark iron.",
+      "pose": "Dynamic three-quarter full-body lunging stance, sweeping the jagged scything blade forward with its free clawed hand reaching outward."
+    },
+    "zombie-giant-bat": {
+      "visual": "A large, horse-sized undead bat with a fifteen-foot wingspan of tattered, parchment-gray leathery wing membranes and matted ash-brown fur. Its elongated, snouted head features large notched ears, sunken milky-white eyes, and jagged yellowed fangs. Pale, dusty wisps of stagnant gray mist drift from its ragged wings.",
+      "pose": "Dynamic three-quarter full-body clumsy aerial swoop, wide tattered wings beating unevenly as it lunges forward with bared fangs."
+    }
+  },
+  "pf2e.pfs-season-7-bestiary": {
+    "adma-heavenstriker": {
+      "visual": "A lithe, medium-sized female vishkanya thief with supple golden-olive skin, subtle iridescent scale patterns along her cheekbones and collarbones, and slit-pupiled amber eyes framed by sleek dark hair. She wears form-fitting charcoal leather armor accented with plum silk wraps, silver-buckled bandoliers, and fingerless climbing gloves. At her belt hang glowing alchemical flasks of pale emerald toxin alongside a slender, needle-pointed steel rapier with a filigree basket hilt.",
+      "pose": "Crouched in a coiled three-quarter stance with her rapier angled low and a stoppered emerald vial raised near the blade."
+    },
+    "athamaru-pirate": {
+      "visual": "A medium-sized amphibious athamaru raider with sleek blue-green scaled skin, flared crimson gill fringes, webbed hands and feet, and expressive golden-ringed fishlike eyes. They wear salt-cured sharkskin leather armor draped with braided kelp sashes, brass pirate buckles, and a weathered tricorn hat secured with cord. They carry a long barbed steel-tipped longspear and a heavy waterproof crossbow loaded with a seaweed-fletched harpoon bolt.",
+      "pose": "Lunging forward in a dynamic three-quarter stance, bracing the longspear across their body with the crossbow slung ready at their hip."
+    },
+    "athamaru-swab": {
+      "visual": "A leaner, medium-sized amphibious athamaru deckhand with mottled teal-and-silver scales, translucent dorsal fins, webbed digits, and wide amber eyes. Dressed in patched canvas breeches, a salt-stained linen vest, and a knotted red bandana over their brow, they carry simple rope-wrapped leather bracers. They are equipped with a wooden-shafted iron longspear and a compact bone-inlaid crossbow tucked into a rope baldric.",
+      "pose": "Stepping agilely in a three-quarter guard stance, holding the longspear diagonally forward with knees bent for balance."
+    },
+    "bartolo-posandi": {
+      "visual": "A broad-shouldered, medium-sized human male bodyguard with weathered olive skin, a neatly trimmed dark beard, and watchful brown eyes under a furrowed brow. He wears polished steel breastplate over a padded burgundy gambeson, sturdy leather gauntlets, and an embossed leather belt. He carries a solid iron-rimmed kite shield emblazoned with a noble crest and a well-balanced steel longsword.",
+      "pose": "Planted firmly in a protective three-quarter stance, raising his kite shield forward while holding his longsword ready at his flank."
+    },
+    "bartolo-posandi-3-4": {
+      "visual": "A seasoned, medium-sized human male bodyguard with tanned skin, scarred knuckles, close-cropped dark hair streaked with gray, and a resolute jaw. He is clad in heavier fluted half-plate armor trimmed in burnished bronze over a deep crimson surcoat and mail sleeves. In his hands are a reinforced steel tower-edged kite shield and a finely honed knightly longsword with a brass crossguard.",
+      "pose": "Braced in a commanding three-quarter defensive stance, angling his reinforced shield outward and drawing his longsword back for a counterstrike."
+    },
+    "captain-conziva": {
+      "visual": "A striking, medium-sized human nephilim ship captain with dusky bronze skin, swept-back curved obsidian horns, sharp dark claws, and fierce glowing gold eyes. She wears a tailored navy wool greatcoat with tarnished brass buttons and red silk cuffs over riveted leather brigandine and cuffed sea boots. She grips a tall iron-headed naval boarding pike wrapped in tarred twine along the shaft.",
+      "pose": "Striding boldly in a three-quarter stance, leveling her naval pike forward with her clawed off-hand raised in an authoritative gesture."
+    },
+    "claws-of-choral": {
+      "visual": "A heavily muscled, medium-sized dragonblood human enforcer with bronze-tinted skin overlaid with patches of crimson draconic scales along the jaw, forearms, and shoulders, plus faint ember-bright eyes. They wear battered dark leather armor reinforced with iron studs, spiked knuckle wraps, and a frayed crimson half-cape clasped with a dragon-claw pin. Across their shoulders rests a massive iron-headed maul etched with draconic scrollwork.",
+      "pose": "Leaning into an intimidating three-quarter stance, hefting the heavy maul in both scaled hands while exhaling a thin wisp of glowing sparks."
+    },
+    "demonologist": {
+      "visual": "A gaunt, medium-sized human occultist with pale skin, intense dark-ringed eyes, and unkempt raven hair streaked with silver. They wear layered charcoal-and-crimson ceremonial robes stitched with angular silver summoning sigils, a bronze medallion, and iron-ringed leather gloves. They carry a dark ironwood longspear engraved with abyssal runes alongside a brass-clasped grimoire suspended from their sash.",
+      "pose": "Standing in a poised three-quarter casting stance, planting the runed longspear with one hand while weaving a crimson summoning sigil with the other."
+    },
+    "diabolic-messenger": {
+      "visual": "A sleek, medium-sized human courier with sharp aristocratic features, slicked-back dark hair, and calculating gray eyes. They wear a tailored black-and-scarlet riding coat with high collar, supple black leather gloves, and a wax-sealed leather dispatch satchel strapped across the chest. A slender blued-steel rapier hangs openly at one hip while a concealed stiletto dagger slips from a wrist sheath.",
+      "pose": "Pivoting smoothly in a three-quarter stance, drawing the slender rapier forward with one hand while concealing the dagger behind their cloak."
+    },
+    "distracted-zaluraak": {
+      "visual": "A large, sinuous young arcane fortune dragon with gleaming metallic teal-and-violet scales, swept crystalline horns, broad translucent-veined wings, and bright inquisitive amber eyes. Clusters of gold coins, cut gemstones, silver chalices, and glowing magical trinkets cling magnetically across its chest, flanks, and shoulders, with several pieces subtly softening and shimmering from internal arcane heat. Its horned tail and clawed limbs trail faint motes of iridescent violet sparks.",
+      "pose": "Poised in an alert three-quarter stance with wings half-unfurled and neck craned curiously to one side, claws splayed as glowing treasure shimmers across its hide."
+    },
+    "eye-of-choral": {
+      "visual": "A large, spectral draconic construct forged from swirling translucent midnight shadow and incandescent veins of roaring orange-gold fire. Its horned dragon skull, jagged wing frames, and sweeping tail appear half-solidified from smoky obsidian glass filled with churning primal embers and flickering flames. Twin blazing crimson-gold eyes burn fiercely within its shadowy silhouette.",
+      "pose": "Hovering in a fierce three-quarter aerial swoop, wings spread wide and horned jaws parted to release a swirl of dark smoke and glowing embers."
+    },
+    "gloom-bulwark": {
+      "visual": "A stocky, medium-sized shadow-infused plant creature with a gnarled torso of charcoal-black bark, knotted roots serving as sturdy legs, and thick thorny vines coiled like natural armor. Clusters of bloated, dusk-purple shadow fruit dangle from its crooked boughs amidst wisps of pale noxious mist. Heavy, whip-like wooden branches extend from its broad shoulders in place of arms.",
+      "pose": "Hunched in a sturdy three-quarter stance, rearing one thick thorny branch high while coiling its lower vines defensively around its trunk."
+    },
+    "goblin-rigger": {
+      "visual": "A wiry, small-sized goblin sailor with mottled olive-green skin, oversized pointed ears pierced with brass rings, a wide toothy grin, and bright yellow eyes. Dressed in patched leather rigging gear, a striped red-and-white sash, and a rope harness hung with belaying pins, they wear mismatched buckled boots. They wield a notched curved scimitar and carry a compact wooden shortbow and quiver across their back.",
+      "pose": "Crouching nimbly in a three-quarter leaping stance, brandishing the notched scimitar overhead while clutching a knotted rope end in the other hand."
+    },
+    "greater-demonologist": {
+      "visual": "An imposing, medium-sized human arch-occultist with angular pallid features, fiery amber-lit eyes, and a braided silver-black beard or swept locks under a horned iron circlet. They wear opulent obsidian-and-scarlet vestments embroidered with intricate metallic geometry, heavy bronze chains draped across the shoulders, and crimson velvet gauntlets. They wield a gilded, rune-etched longspear pulsing with violet rift energy.",
+      "pose": "Standing tall in a commanding three-quarter stance, angling the glowing longspear forward while raising a crackling violet arcane sigil in their free hand."
+    },
+    "hellknight-armiger": {
+      "visual": "A stout, medium-sized dwarven Hellknight apprentice with ruddy skin, a tightly braided iron-gray beard clasped with steel rings, and stern dark eyes. They wear heavy blackened steel half-plate etched with austere geometric ridges, a crimson tabard, and a visorless iron helm tucked beneath an arm or worn low. They carry a spiked iron war flail in hand and a sturdy composite longbow strapped across their back.",
+      "pose": "Marching forward in a disciplined three-quarter stance, gripping the spiked war flail low and ready with feet planted wide."
+    },
+    "howling-terror": {
+      "visual": "A large, quadrupedal fiendish elemental beast forged from jagged plates of blackened furnace iron and streams of white-hot molten metal. Its gaping furnace-like maw glows with blinding hellfire beneath jagged iron tusks, while liquid sparks drip from its clawed metal paws and serrated iron spine. Thick tendrils of black foundry smoke curl upward from the glowing seams along its heavy armored hide.",
+      "pose": "Crouched in a predatory three-quarter lunge, jaws thrown wide in a fiery howl with one glowing iron-clawed forepaw raised to strike."
+    },
+    "imp-minion": {
+      "visual": "A tiny, two-foot-tall crimson-skinned fiend with sharp leathery bat wings, small curved black horns, mischievous glowing yellow eyes, and a wiry humanoid frame. It wears only a miniature tarnished brass collar and a ragged scrap of dark silk around its waist. A long, whip-thin tail ending in a gleaming barbed obsidian stinger curls menacingly above its shoulders.",
+      "pose": "Hovering in a nimble three-quarter mid-air crouch, wings beating sharply while its barbed tail curves forward ready to jab."
+    },
+    "imp-minion-3-4": {
+      "visual": "A cunning, tiny two-foot-tall crimson-and-soot fiend with tattered charcoal bat wings, twin swept horns, sly golden eyes, and sharp clawed fingers. A miniature iron bandolier carrying tiny wax-sealed parchment scrolls crosses its narrow chest. Its sinuous tail arches overhead, tipped with a glistening black venomous stinger.",
+      "pose": "Banking sharply in a three-quarter aerial hover, claws outstretched and barbed tail coiled forward to strike."
+    },
+    "infested-attendant": {
+      "visual": "A medium-sized undead servant with dry, ash-gray skin cracked by dull glowing amber fissures that emit faint wisps of yellow sulfur dust. They wear singed, tattered dark estate livery with tarnished brass buttons and frayed cuffs, while tiny pale beetles and glowing cinder motes crawl along their lapels and gaunt arms. Their sunken eyes glimmer with a dim, lifeless orange glow.",
+      "pose": "Lurching forward in a stiff three-quarter shambling stance, heavy fists raised unevenly as faint yellow sulfur dust drifts from their sleeves."
+    },
+    "kalagemmon-decayed-cyclops": {
+      "visual": "A towering, large undead cyclops with gaunt frost-blue skin dusted in rime, a single sunken pale-glowing eye set in the center of its broad forehead, and brittle gray hair crusted with icicles. It wears weathered bronze-and-hide scale armor cracked by age and draped with frozen wool pelts. In its massive bony hand it grips a heavy, frost-coated iron morningstar.",
+      "pose": "Striding heavily in a three-quarter stance, swinging the frost-rimed morningstar low at its side while looming forward."
+    },
+    "kalagemmon-decayed-resentment-witch": {
+      "visual": "A towering, large frost-rimed undead cyclops mystic with gaunt ice-pale skin, a single glowing cyan eye burning beneath a heavy brow, and tangled frost-stiffened hair woven with bone beads. Draped in tattered indigo-and-gray ritual shawls hung with icicle charms, hex pouches, and tarnished silver fetishes, it wears rusted bronze bracers. It carries a heavy iron morningstar wreathed in pale wintry mist.",
+      "pose": "Standing in a menacing three-quarter stance, propping the frost-wreathed morningstar in one hand while extending its other clawed hand to weave a pale hex."
+    },
+    "king-pirate-gorilla": {
+      "visual": "A massive, large silverback gorilla with dense jet-black fur, a gleaming silver-gray saddle across its broad muscular back, and fierce dark eyes beneath a heavy brow. It wears a grand weathered tricorn pirate captain's hat plumed with scarlet feathers, a gold-embroidered crimson sash across its broad chest, and thick brass rings around its wrists. Heavy knotted ship ropes and a gilded boarding belt cinch its waist.",
+      "pose": "Rearing up in a dominant three-quarter stance, beating one massive fist against its chest while baring its fangs in a booming challenge."
+    },
+    "kizrech": {
+      "visual": "An imposing, medium-sized agender vordine devil general with burnished crimson skin, twin swept iron-dark horns, glowing ember eyes, and sturdy cloven hooves that smolder with orange sparks. They wear ornate blackened-iron plate armor engraved with infernal rank insignia and a flared scarlet military mantle clasped with brass chains. They wield a heavy spiked iron shield and a gleaming crimson-edged unholy trident crackling with hellish heat.",
+      "pose": "Advancing in a disciplined three-quarter martial stance, thrusting the glowing trident forward past their spiked iron shield as sparks trail from their hooves."
+    },
+    "kizrech-11-12": {
+      "visual": "A formidable, medium-sized agender vordine devil commander with deep crimson skin, tall ridged horns crowned with a spiked blackened-iron diadem, and smoldering cloven hooves. Clad in masterwork fluted black-steel plate trimmed in molten gold filigree with a tattered crimson war-cloak, they project ruthless infernal authority. They bear a reinforced black-iron tower shield and a long returning unholy trident glowing with furnace-bright runes.",
+      "pose": "Braced in a commanding three-quarter combat stance, drawing the runed trident back to hurl while angling their heavy shield forward."
+    },
+    "kizrech-7-22": {
+      "visual": "A stern, medium-sized agender vordine devil officer with crimson skin, sharp angular features, curved obsidian horns, and fiery cloven hooves. They wear disciplined dark-iron legionary breastplate, layered segmented pauldrons, and a deep burgundy officer's sash fastened with infernal iron medals. In their hands are a heavy steel-bossed shield and a three-pronged black-iron trident of Dis.",
+      "pose": "Striding forward in a crisp three-quarter stance, holding the iron trident diagonally across their body behind their raised shield."
+    },
+    "lesser-marsh-giant": {
+      "visual": "An eleven-foot-tall, large amphibious marsh giant with slick gray-green mottled skin, wide fishlike jaws lined with sharp teeth, dark beady eyes, and finned ears. Draped in sodden hide loincloths, tangled fishing nets, and necklaces of bleached river shells and driftwood talismans, it has thick webbed hands and feet. It wields a heavy, rust-pitted iron gaff hook lashed to a stout timber pole.",
+      "pose": "Hunched forward in a heavy three-quarter stride, gripping the hooked gaff pole in both massive hands ready to sweep and snag."
+    },
+    "lyari-zinfeld": {
+      "visual": "A gaunt, medium-sized undead ghoul with taut, chalk-gray skin, hollow dark-ringed eyes, pointed ears, and elongated obsidian claws. She wears tattered, dust-stained dark traveler's garments wrapped in heavy oxidized iron chains draped across her shoulders and forearms. From her grip hangs a wicked weighted chain-and-manacle weapon glowing faintly with pale spectral light.",
+      "pose": "Crouched in a coiled three-quarter stalking stance, swinging the iron shackle-chain low with one hand while reaching forward with her other clawed hand."
+    },
+    "lyari-zinfeld-3-4": {
+      "visual": "A lean, medium-sized undead ghoul with pallid ash-toned skin, sharp elongated fangs, feverish pale-yellow eyes, and talon-like fingers. Clad in shredded charcoal robes bound tightly with rusted iron shackles and tarnished silver clasps, she carries an eerie aura of cold dread. She wields a heavy spectral-lit iron shackle flail wrapped tightly around her gaunt forearm.",
+      "pose": "Leaping forward in a predatory three-quarter stance, whirling the heavy iron shackle weapon overhead with claws bared."
+    },
+    "marcos-s-marauders": {
+      "visual": "A gargantuan, tightly coordinated mercenary troop of rugged human soldiers wearing matching weathered dark-steel breastplates, mud-splattered ochre cloaks, and brimmed iron helmets engraved with protective wards. Front-rank fighters grip curved steel sabers and bucklers while rear-rank marksmen shoulder heavy repeating crossbows and bandoliers of bolts. Weathered crimson-and-black unit pennants rise above their disciplined ranks.",
+      "pose": "Advancing together in a unified three-quarter wedge formation, front blades angled forward and rear crossbows leveled for a synchronized volley."
+    },
+    "marshy-snapdrake": {
+      "visual": "A large, graceful drake-shaped elemental plant built upon a sinuous frame of dark living bog-wood, its entire body and broad wings woven from thousands of vibrant magenta, amber, and violet marsh snapdragon blossoms acting as overlapping scales. Thorny vine tendrils form its horned crest and clawed limbs, while its long tail terminates in a razor-edged crescent blade of hardened wood. Fine clouds of shimmering golden pollen drift from its fluttering floral wings.",
+      "pose": "Gliding low in a sinuous three-quarter swoop, floral wings spread wide and thorny scythe-tail sweeping forward as golden pollen trails behind."
+    },
+    "naiad-commander": {
+      "visual": "A regal, medium-sized amphibious naiad fey captain with luminous sea-foam pale skin, pointed elven ears, bright aquamarine eyes, and cascading blue-green hair that flows like living water. She wears a tailored teal-and-gold nautical captain's coat trimmed with mother-of-pearl buttons over coral-accented leather and high sea boots. In her hands gleam a translucent rapier and a matching parrying main-gauche sculpted entirely from pressurized swirling water.",
+      "pose": "Poised in an elegant three-quarter dueling stance, extending her aqueous rapier forward while holding the water main-gauche high in guard."
+    },
+    "naiad-raider": {
+      "visual": "A fierce, medium-sized amphibious naiad fey bruiser with glistening pale-teal skin, pointed ears, storm-gray eyes, and wild streaming hair woven with sea glass and kelp. She wears salt-hardened leather armor reinforced with jagged abalone shell plates, rope wraps around her forearms, and a heavy leather belt. Across her shoulders she hefts a massive war maul formed from churning, compressed dark-blue water.",
+      "pose": "Charging forward in a powerful three-quarter stance, gripping the surging aqueous maul with both hands mid-swing."
+    },
+    "naiad-ship-hunter": {
+      "visual": "A keen-eyed, medium-sized amphibious naiad fey bounty hunter with shimmering aqua-tinted skin, elven ears, and braided sea-green hair pinned with bone clasps. Clad in sleek barnacle-studded leather armor, a hooded waterproof oilskin cloak, and utility pouches slung across her waist, she looks built for swift pursuit. She wields a long crystalline boarding pike of sculpted water while a compact orb of swirling water hovers beside her palm.",
+      "pose": "Crouching in a focused three-quarter hunter's stance, sighting down the length of her aqueous boarding pike with the floating water orb poised at her side."
+    },
+    "naiad-warrior": {
+      "visual": "An athletic, medium-sized amphibious naiad fey warrior with iridescent pale blue-green skin, pointed elven ears, and flowing cerulean hair cascading down her back. She wears lightweight scale armor crafted from overlapping pale coral plates and woven sea-kelp wraps bound with silver cord. She grips a gleaming three-pronged trident formed from solid, rippling translucent water.",
+      "pose": "Balanced in a fluid three-quarter fighting stance, angling her aqueous trident forward with knees bent and weight shifted to strike."
+    },
+    "naiad-water-defender": {
+      "visual": "An agile, medium-sized amphibious naiad fey leader with luminous blue-tinted skin, sharp elven features, watchful turquoise eyes, and dark teal hair tied back with a crimson silk ribbon. Dressed in sleek midnight-blue sea-silk layers, studded leather bracers, and a brass-buckled sash, she exudes nimble confidence. She holds a curved shortsword of shimmering solid water in one hand and guides a hovering translucent water orb with the other.",
+      "pose": "Balanced lightly on the balls of her feet in a three-quarter evasive stance, angling the aqueous shortsword low while the water orb orbits her raised wrist."
+    },
+    "naiad-water-guardian": {
+      "visual": "A swaggering, medium-sized amphibious naiad fey sheriff with pale sea-glass skin, pointed elven ears, and cascading turquoise hair under a wide-brimmed weathered leather hat. They wear a salt-stained dark duster coat over riveted leather armor with a tarnished silver star badge pinned to the chest. They carry a sleek spear of swirling pressurized water in one hand and a floating sphere of shimmering water above the other.",
+      "pose": "Standing in a confident three-quarter stance, resting the aqueous spear upright in one hand while raising the glowing water orb at shoulder height."
+    },
+    "ogre-hunter": {
+      "visual": "A hulking, large ogre hunter with hunched muscular shoulders, mottled sallow-gray skin, a heavy tusked underbite, and coarse dark hair tied in messy knots. Clad in patchwork furs, stitched hide bracers, and a belt hung with bone snares and iron pitons, it carries a bundle of barbed hunting tridents strapped across its back. In its massive hands it grips a heavy curved iron ogre hook.",
+      "pose": "Lumbering forward in a menacing three-quarter stance, swinging the heavy curved ogre hook low while leaning into a broad stride."
+    },
+    "olinda-posandi": {
+      "visual": "A poised, medium-sized human female diabolist with pale olive skin, sharp dark eyes, and dark hair styled in an austere braided crown. She wears tailored crimson-and-obsidian velvet robes accented with gold geometric embroidery, high-collared lace, and a silver star pendant. In her gloved hand rests an ornate curved steel ritual dagger with an engraved brass hilt.",
+      "pose": "Standing in a composed three-quarter stance, holding the ritual dagger diagonally across her chest while extending her other hand in an infernal summoning gesture."
+    },
+    "olinda-posandi-3-4": {
+      "visual": "A commanding, medium-sized human female diabolist with aristocratic features, dark hair swept beneath a slender iron-and-ruby circlet, and cold calculating eyes. She is draped in richly layered black-and-scarlet ceremonial robes trimmed with metallic bronze thread, a crimson silk mantle, and leather spellcaster gloves. She carries a finely wrought silver-and-iron ritual dagger that gleams with faint ember-red light.",
+      "pose": "Stepping forward in an authoritative three-quarter stance, raising her glowing ritual dagger while channeling a swirling ember-red rune in her free palm."
+    },
+    "partially-decomposed-rat-swarm": {
+      "visual": "A large, writhing carpet of dozens of gaunt undead rats with patchy ash-gray fur, exposed bleached rib and skull contours, and dull milky-yellow eyes. Their ragged ears, curled skeletal tails, and sharp ivory teeth bristle in a dense, tangled mass. Faint wisps of pale gray dust rise from the scurrying cluster.",
+      "pose": "Surging forward in a dense three-quarter wave, dozens of undead rats clambering over one another with jaws snapping ahead."
+    },
+    "pirate-goblin": {
+      "visual": "A small, scrappy tailed goblin pirate with bright green skin, oversized jagged ears, a long whip-like green tail, and wide amber eyes above a toothy grin. Wearing a knotted red headscarf, a patched vest over tattered breeches, and a rope belt, they look eager for boarding mischief. They wield a crude jagged iron dogslicer and have a battered shortbow slung across their shoulders.",
+      "pose": "Darting forward in a low three-quarter crouch, slashing the jagged dogslicer ahead with their tail curled high for balance."
+    },
+    "pirate-gorilla": {
+      "visual": "A large, powerfully built gorilla with thick charcoal-black fur, broad muscular shoulders, and dark expressive eyes beneath a prominent brow ridge. Around its neck is knotted a faded red pirate bandana, and a sturdy rope harness cinched with brass rings and a cutlass-less leather belt wraps its chest. Its massive knuckles and heavy jaws look primed for boarding ship decks.",
+      "pose": "Charging forward in a knuckle-walking three-quarter lunge, raising one massive dark fist to smash downward."
+    },
+    "recently-slain-rat-swarm": {
+      "visual": "A large, frantic mass of dozens of pallid, glassy-eyed undead rats with matted brown-and-gray fur, stiff limbs, and yellowed incisors bared wide. Packed tightly together, their bristling whiskers and whipping bald tails form a relentless, chittering tide. A faint, sickly pale mist clings low over their crowded backs.",
+      "pose": "Swarming rapidly in a three-quarter surge, the leading ranks rearing up on hind legs with bared teeth."
+    },
+    "shriveled-leaf-of-talhindir": {
+      "visual": "A medium-sized incorporeal undead apparition shaped like a slender hooded figure woven from curling, dried black-and-russet autumn leaves and drifting tendrils of ink-dark shadow. Beneath the tattered leafy cowl, two faint amber pinpricks glow within a hollow void of twilight mist. Wisps of desiccated foliage and dark smoke constantly peel away and reform along its elongated, reaching arms.",
+      "pose": "Drifting forward in a haunting three-quarter hover, one shadowy leaf-woven arm outstretched to deliver a chilling touch."
+    },
+    "skeleton-adept": {
+      "visual": "A medium-sized animated human skeleton composed of yellowed, dust-dry bones held together by faint violet occult threads, with dim pale sparks glowing inside its eye sockets. It wears frayed indigo apprentice robes, a worn leather satchel, and a tarnished brass pendant. Clutched tightly in its bony fingers is a thick, leather-bound occult journal with fluttering parchment pages.",
+      "pose": "Standing in a slightly hunched three-quarter stance, clutching the open journal against its ribs while raising its other bony hand in a stiff gesture."
+    },
+    "skeleton-coven-aspirant": {
+      "visual": "A medium-sized animated skeleton of weathered ivory bone with pale greenish-white glimmers deep within its empty eye sockets. Draped in tattered moss-gray witch shawls hung with knotted twine, dried herbs, and tiny bone charms, it wears a crooked dark hood. It grips a curved iron ritual dagger in one skeletal hand and holds feathered throwing darts tucked between the fingers of the other.",
+      "pose": "Leaning forward in a furtive three-quarter stance, angling the curved dagger low while readying a feathered dart to cast."
+    },
+    "skeleton-guard": {
+      "visual": "A medium-sized mindless animated skeleton made of bleached, nicked bones with hollow shadowed eye sockets and a clenched bony jaw. It wears rusted remnants of a chainmail hauberk, a cracked iron pauldron, and a weathered leather belt. It wields a pitted curved scimitar in one bony hand with a worn wooden shortbow and quiver slung across its spine.",
+      "pose": "Advancing rigidly in a three-quarter guard stance, holding the notched scimitar raised to slash across its front."
+    },
+    "skeleton-wolfguard": {
+      "visual": "A medium-sized quadrupedal skeletal wolf composed entirely of interlocking bleached canine bones, jagged ribs, and a long articulated spine. Faint icy-white pinpricks of light glimmer inside its hollow eye sockets behind snapping ivory fangs. Ragged scraps of weathered leather collar hang loosely around its bony neck vertebrae.",
+      "pose": "Bound forward in a swift three-quarter pouncing stride, low to the ground with skeletal jaws snapped wide open."
+    },
+    "the-scourge-of-woodsedge": {
+      "visual": "A dread, medium-sized levitating undead assassin shrouded in a billowing charcoal-and-crimson tattered mantle over blackened scale-and-leather armor, its face concealed beneath a sleek silver-gray funerary mask with glowing pale slits for eyes. Half a dozen razor-sharp dark steel throwing blades orbit silently in a slow halo around its shoulders and waist. In its gauntleted grip gleams a long, wickedly curved obsidian-edged blade trailing wisps of cold shadow.",
+      "pose": "Hovering menacingly in a three-quarter aerial stance, sweeping its curved dark blade outward as orbiting throwing knives align forward."
+    },
+    "thoroughbred-nightmare": {
+      "visual": "A large, sleek fiendish warhorse with muscular jet-black hide, glowing furnace-red eyes, and sharp iron-dark fangs inside its snorting muzzle. Roaring tongues of orange-and-gold flame erupt in place of its flowing mane, streaming tail, and blazing fetlocks above charred iron-black hooves. Thick coils of acrid dark gray smoke billow continuously from its nostrils and burning hooves.",
+      "pose": "Rearing dynamically in a three-quarter airborne gallop, flaming forehooves striking the air as fire and dark smoke stream backward."
+    },
+    "timonithaea": {
+      "visual": "A radiant, medium-sized amphibious naiad queen with luminous porcelain-aqua skin, delicate elven features, glowing sapphire eyes, and long cascading hair that shimmers like sunlit turquoise water. She wears a regal flowing gown woven from iridescent sea-foam silk, pearl chains, and filigree silver shell ornaments, crowned with a delicate coral-and-silver diadem. A brilliant sphere of swirling, sunlit water hovers effortlessly above her open palm.",
+      "pose": "Poised gracefully in a regal three-quarter stance, one hand extended toward the viewer with the luminous water orb floating above her fingers."
+    },
+    "timonithaea-7-9": {
+      "visual": "An awe-inspiring, medium-sized amphibious naiad queen with glowing pale-teal skin, ethereal elven features, radiant aquamarine eyes, and sweeping liquid hair crowned by a tall crest of white coral and shimmering silver. She is draped in a majestic layered gown of translucent waterfall silk, pearl-beaded pauldrons, and flowing azure ribbons that ripple as if submerged. Twin streams of crystalline water spiral around her forearms into a bright levitating water orb.",
+      "pose": "Standing tall in a commanding three-quarter stance, sweeping both arms gracefully as the radiant water orb swells before her."
+    },
+    "torn-trio": {
+      "visual": "An eerie, medium-sized levitating undead entity formed from three gaunt, pale porcelain-gray figures bound closely back-to-back by dark occult linen wrappings and tarnished iron bands. Each weathered visage bears hollow shadowed eyes and parted silent lips, crowned with tattered dark burial shrouds that trail downward in mist. Six elongated, pale banded arms extend asymmetrically from the fused form, crackling with faint cold necromantic vapor.",
+      "pose": "Hovering crookedly in a three-quarter floating stance, multiple bound arms reaching outward at staggered angles in an uncanny flurry."
+    },
+    "undead-hellknight": {
+      "visual": "A grim, medium-sized undead warrior encased in battered, blackened-steel Hellknight plate armor with spiked pauldrons and a horned full helm from which two cold pale-blue eyes gleam. Tattered crimson tabard scraps hang beneath a heavy chain belt, and faint gray frost clings to the dented iron plates. It carries a scarred black-iron shield, a spiked iron morningstar, and a long steel-headed spear strapped across its back.",
+      "pose": "Marching implacably in a three-quarter combat stance, raising its heavy iron shield while drawing the spiked morningstar back to strike."
+    },
+    "undead-hellknight-7-12": {
+      "visual": "An imposing, medium-sized undead Hellknight clad in heavy spiked obsidian-black plate armor scarred by age, with a horned closed visor glowing with eerie pale-cyan eye-lights. A frayed dark-red surcoat and rusted iron chains drape across its broad chest and gauntleted forearms. Gripped in both iron-clad hands is a heavy two-handed war flail with a wickedly spiked steel head.",
+      "pose": "Advancing steadily in a menacing three-quarter stance, swinging the heavy spiked war flail forward in a wide arc."
+    },
+    "undead-hellknight-armiger": {
+      "visual": "A gaunt, medium-sized undead squire wearing mismatched dark-iron half-plate, rusted chainmail sleeves, and a faded crimson Hellknight apprentice tabard. Beneath an open-faced steel sallet helm, its desiccated ash-gray face shows hollow eye sockets lit by faint cold sparks. It clutches a heavy iron-chained war flail with battered steel gauntlets.",
+      "pose": "Stepping forward in a rigid three-quarter stance, holding the war flail aloft with both hands ready to bring it crashing down."
+    },
+    "undead-hellknight-maralictor": {
+      "visual": "A towering, medium-sized undead Hellknight officer clad in ornate, spiked blackened-steel full plate engraved with infernal runes, crowned with tall swept metallic helm horns and glowing violet eyes behind the visor. A tattered royal-crimson cloak pinned with iron chains billows behind its broad armored shoulders. It dual-wields a spiked black-iron war flail in one gauntlet and a heavy runed warhammer in the other, both wreathed in crackling dark violet void energy.",
+      "pose": "Striding forward in a commanding three-quarter battle stance, sweeping the void-wreathed war flail wide while raising the warhammer to crush."
+    },
+    "withered-leaf-of-talhindir": {
+      "visual": "A medium-sized spectral undead shade composed of brittle, curled dark-brown and ash-black autumn leaves swirling around a translucent core of cold shadow. A ragged mantle of dry foliage drapes over its narrow ghostly shoulders, framing two dim, sorrowful pale lights beneath a shadowy hood. Trailing wisps of twilight mist and crumbling dry leaves drift continuously from its skeletal-thin shadowy hands.",
+      "pose": "Gliding silently in a tilted three-quarter hover, reaching one dark leaf-veiled hand forward as shadow mist curls around its lower form."
+    }
   }
 }

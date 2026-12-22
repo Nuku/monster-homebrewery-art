@@ -36643,6 +36643,222 @@
           }
         }
       }
+    },
+    "amLD0YfFcG8ejrME": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/algriever.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/algriever.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/algriever.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "V67VC975O8iC1Yq2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/animated-axe.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/animated-axe.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/animated-axe.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "1zClr6JrKhMo2xCu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/argyrzei.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/argyrzei.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/argyrzei.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "BK4gQmGPX4BW4hyb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/bakeneko.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/bakeneko.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/bakeneko.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ZzKbQTDlUuyCd0PF": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/corpse-sugi.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/corpse-sugi.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/corpse-sugi.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ELmJu6nt0nW1hvqz": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/dalgyal-gwishin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/dalgyal-gwishin.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/dalgyal-gwishin.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "z1FBK5Mi6nWxvkn2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/exorcist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/exorcist.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/exorcist.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "HxgtQw1rldkMf83o": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/false-governor.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/false-governor.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/false-governor.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "F7Bqz4kI1rhm4AzW": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/gurglegut.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/gurglegut.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/gurglegut.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
     }
   }
 }
