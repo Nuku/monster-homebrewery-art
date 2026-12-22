@@ -48634,5 +48634,511 @@
         }
       }
     }
+  },
+  "pf2e.shades-of-blood-bestiary": {
+    "FyW3TEgHPqM9eDcN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shades-of-blood-bestiary/aeon-stone-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/aeon-stone-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/aeon-stone-swarm.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "EgVCDx5HEUs7e0th": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shades-of-blood-bestiary/alzira-mustanir.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/alzira-mustanir.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/alzira-mustanir.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "lv37YXdRoPLyR90O": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shades-of-blood-bestiary/amphibious-chupacabra.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/amphibious-chupacabra.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/amphibious-chupacabra.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "j6JGWiMMFMeBV7Bz": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shades-of-blood-bestiary/animated-treasure-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/animated-treasure-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/animated-treasure-swarm.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "UrRajhTDwYg40Rms": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shades-of-blood-bestiary/anoreth-zorillen.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/anoreth-zorillen.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/anoreth-zorillen.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "kTTnDtBuAnfdJwoW": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shades-of-blood-bestiary/anvaca.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/anvaca.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/anvaca.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "aX9sC59BYbnUg9Tb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shades-of-blood-bestiary/auzmere.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/auzmere.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/auzmere.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RtNr5A739WpvpEEG": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shades-of-blood-bestiary/batkin-guard.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/batkin-guard.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/batkin-guard.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "CKm5mJeZJwRlOu27": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shades-of-blood-bestiary/bulbous-blood-ooze.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/bulbous-blood-ooze.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/bulbous-blood-ooze.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "5BdcWUKNe0Y8Jiaq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shades-of-blood-bestiary/camazotz-cultist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/camazotz-cultist.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/camazotz-cultist.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "to8imCECPsArwlE2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shades-of-blood-bestiary/clockwork-corpse.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/clockwork-corpse.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/clockwork-corpse.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "n7NcIxT3kfhZjDL1": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shades-of-blood-bestiary/clockwork-sentry.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/clockwork-sentry.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/clockwork-sentry.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Y1uFZHLnPjMyLvHS": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shades-of-blood-bestiary/conductor.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/conductor.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/conductor.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "UuXREGQxhDv8KQFq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shades-of-blood-bestiary/creeping-clot.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/creeping-clot.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/creeping-clot.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "vu6NVlTlomKNghZM": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shades-of-blood-bestiary/danva.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/danva.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/danva.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "nq70qRFWZOyJkmDC": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shades-of-blood-bestiary/deg.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/deg.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/deg.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7xaJIYGhyJD31lfG": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shades-of-blood-bestiary/dero-punk.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/dero-punk.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/dero-punk.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "exHroW4CMNK2pnKv": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shades-of-blood-bestiary/dero-sentry.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/dero-sentry.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/dero-sentry.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "wWG6YZdae68YNR3E": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shades-of-blood-bestiary/desmohund.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/desmohund.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/desmohund.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "zsLGLqVmxIcRFMpU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shades-of-blood-bestiary/erissa.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/erissa.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/erissa.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "K9GtagRQfD3GrMH1": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/shades-of-blood-bestiary/favored-thrall.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/favored-thrall.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/shades-of-blood-bestiary/favored-thrall.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
   }
 }
