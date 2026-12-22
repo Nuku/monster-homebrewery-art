@@ -42242,5 +42242,3081 @@
         }
       }
     }
+  },
+  "pf2e.gatewalkers-bestiary": {
+    "kgW2ycNTgQsMmkTC": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/ainamuuren.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/ainamuuren.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/ainamuuren.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JrMv2lQ1hRTpMumk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/alkoasha.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/alkoasha.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/alkoasha.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7VoxPNp1BMlhGrss": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/amelekana.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/amelekana.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/amelekana.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "bnKUnG9XzsKzIUxK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/ancient-tupilaq.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/ancient-tupilaq.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/ancient-tupilaq.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "l64HY5lbpITe0WHZ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/animate-dream.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/animate-dream.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/animate-dream.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "uTaGZT1vl7UG9tdf": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/apothecary-s-cabinet.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/apothecary-s-cabinet.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/apothecary-s-cabinet.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MiOTuSswwDadkxoq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/arctic-bloom.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/arctic-bloom.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/arctic-bloom.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "eRRWMgdYHwNIm6zp": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/aspect-of-ruun.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/aspect-of-ruun.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/aspect-of-ruun.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Yy2DDehhj47BMWgP": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/blackfrost-guecubu.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/blackfrost-guecubu.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/blackfrost-guecubu.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "5kcL1xtNY0apAwhO": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/blackfrost-prophet.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/blackfrost-prophet.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/blackfrost-prophet.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "2mq2bKfkW7gtxKla": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/blackfrost-zombie.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/blackfrost-zombie.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/blackfrost-zombie.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "qsRrYCsKLiMwZ1I9": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/bolan-nogasso.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/bolan-nogasso.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/bolan-nogasso.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "9pu5FhW9oW1mZaaC": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/capstan-swabbie.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/capstan-swabbie.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/capstan-swabbie.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "EfoaqozIWUdm8unh": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/captain-salah.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/captain-salah.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/captain-salah.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "AihjWbZiorAJ80gE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/cliffhunter-pteranodon.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/cliffhunter-pteranodon.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/cliffhunter-pteranodon.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "u1VUKkC4mBDhi7YZ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/creeping-evil.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/creeping-evil.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/creeping-evil.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6HB8S40uMTxM9prV": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/crownbound-constellation.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/crownbound-constellation.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/crownbound-constellation.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "bz5OjD8rYMm1M4EC": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/delphon.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/delphon.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/delphon.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "SbJe7zmuevvBFhad": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/demonic-muckrager.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/demonic-muckrager.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/demonic-muckrager.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "NeNIMJO0P1KA8KCM": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/demontangle.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/demontangle.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/demontangle.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Ol3XPxYXHmSHYlk8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/deniigi.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/deniigi.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/deniigi.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "CBCMrAi44SYguevM": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/desa-desa.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/desa-desa.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/desa-desa.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "8typuC7n5nE01Gzu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/dreamscraper.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/dreamscraper.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/dreamscraper.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "tjDGU0T5RYZG49EN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/elder-thing.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/elder-thing.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/elder-thing.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4LTBKID3ZcZgyOVw": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/elder-thing-researcher.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/elder-thing-researcher.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/elder-thing-researcher.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "AeM32zT3kFOOAugS": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/equendia.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/equendia.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/equendia.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MnOXwpGD3vJIFydk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/etward-ritalson.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/etward-ritalson.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/etward-ritalson.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "rrMtTABR1587fJGU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/ghodrak-the-quick.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/ghodrak-the-quick.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/ghodrak-the-quick.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "16Ru7zfHAHD544xO": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/glimmervine.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/glimmervine.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/glimmervine.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "h5S6ayqQTa7r6p8w": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/gokeki.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/gokeki.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/gokeki.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "yTREQiKhDqp16UeO": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/green-monkey.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/green-monkey.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/green-monkey.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "PAQHiQqCcfFo8koZ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/ilakni.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/ilakni.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/ilakni.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "N659rGqG2uyI2gp5": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/ilverani-sentry.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/ilverani-sentry.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/ilverani-sentry.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "X7ScCatwncmk5P9o": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/immolis.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/immolis.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/immolis.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "cFXimh6v7f02kWri": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/innumma.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/innumma.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/innumma.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "58GbVCENX813DbHw": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/jarvs.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/jarvs.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/jarvs.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ZzVs5T27LnLhRZ5u": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/kaneepo-the-slim.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/kaneepo-the-slim.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/kaneepo-the-slim.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "yJSqKx1kBbadhQX6": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/kareq.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/kareq.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/kareq.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "eR1tzQX7WrTsJMb3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/kitari-lambossa.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/kitari-lambossa.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/kitari-lambossa.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7LdB1zPPNiWX4Ji5": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/kvernknurr.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/kvernknurr.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/kvernknurr.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "xZjA4N72SIQ2zosk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/leiko.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/leiko.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/leiko.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "qbTNd1UeIxYEihNs": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/mindmoppet.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/mindmoppet.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/mindmoppet.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "A9gKXEQXwKb4U6wA": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/myroga.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/myroga.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/myroga.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "kneoApQfhlRhhp1R": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/oaksteward-enforcer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/oaksteward-enforcer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/oaksteward-enforcer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MmyFD8SI0IvzCTuR": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/oaksteward-enforcer-gatehouse.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/oaksteward-enforcer-gatehouse.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/oaksteward-enforcer-gatehouse.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RwdczmexMQkSckwL": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/ocluai.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/ocluai.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/ocluai.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "m1M7f4Rd5zuBRVDe": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/ogmunzorius.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/ogmunzorius.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/ogmunzorius.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "mcNpKicW6L1E327u": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/pholebis.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/pholebis.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/pholebis.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "78E4gYNIFP3jd8Bt": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/protosoul.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/protosoul.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/protosoul.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "itAkkjCM3EUQ4heC": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/quarry-construct.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/quarry-construct.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/quarry-construct.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "wdeje31VJ7Ivcdd6": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/sakuachi.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/sakuachi.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/sakuachi.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "41cLllp5tBGim7Cp": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/sickly-eshmok.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/sickly-eshmok.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/sickly-eshmok.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "BlF4FiqivSuigBxy": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/skin-beetle.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/skin-beetle.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/skin-beetle.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "COyGm2KW6YKFE67u": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/skin-beetle-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/skin-beetle-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/skin-beetle-swarm.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "DP1XF7ygEPlBOdVB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/snowy-owl.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/snowy-owl.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/snowy-owl.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "DWT0VLHV9MCbbjbx": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/stone-breasted-owl.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/stone-breasted-owl.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/stone-breasted-owl.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "HypIeplCDn0Phqs4": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/symbiotic-amoeba.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/symbiotic-amoeba.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/symbiotic-amoeba.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "DAfDg86y1mWHHQEy": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/temagyr.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/temagyr.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/temagyr.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "FGOMsKi1Z0a7uJJy": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/the-guest.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/the-guest.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/the-guest.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "cgCENLL4fwwGxvzo": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/the-looksee-man.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/the-looksee-man.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/the-looksee-man.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "WY4QIzNxE69QH2yd": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/ulikuq.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/ulikuq.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/ulikuq.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "f1Wpj3sqUrfr4m6K": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/valmar.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/valmar.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/valmar.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "wt9kH6AwMRuSeGBV": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/vhisa-resgrido.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/vhisa-resgrido.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/vhisa-resgrido.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "piLAtgB51zXEHmFt": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/gatewalkers-bestiary/yaiafineti.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/yaiafineti.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/gatewalkers-bestiary/yaiafineti.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
+  },
+  "pf2e.quest-for-the-frozen-flame-bestiary": {
+    "fnpv7Dg7QJWSdz6z": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/animated-blade.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/animated-blade.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/animated-blade.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "cnTAIcjKu01I7eJ0": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/arboreal-tar-tree.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/arboreal-tar-tree.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/arboreal-tar-tree.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "xDZMFbTuDu4OFgj8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/ardissa-prendergant.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/ardissa-prendergant.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/ardissa-prendergant.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "2nnCyf8LBxLAWKRE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/ardissa-s-porter.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/ardissa-s-porter.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/ardissa-s-porter.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "TbVMaYNvcXUI5aY8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/ashen-swale.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/ashen-swale.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/ashen-swale.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "pQMgLVlFeGjScENC": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/azi.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/azi.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/azi.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "LL3XklJHogUKWDfh": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/bargott.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/bargott.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/bargott.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "UFKiRCIj9ETec46r": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/beaver.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/beaver.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/beaver.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "PsRObxHMe71zJi8d": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/bone-warrior.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/bone-warrior.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/bone-warrior.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "F4bNgQx2NLOwSlBR": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/burnbearer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/burnbearer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/burnbearer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "vEfQXwx3qetnYcSI": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/burning-mammoth-commando.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/burning-mammoth-commando.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/burning-mammoth-commando.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "koxcnymhEMtf0Uye": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/burning-mammoth-hunter.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/burning-mammoth-hunter.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/burning-mammoth-hunter.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JGvGPeoie5k1fGkv": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/burning-mammoth-longshield.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/burning-mammoth-longshield.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/burning-mammoth-longshield.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "O87CB2RiM0WCDz8P": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/burning-mammoth-reaver.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/burning-mammoth-reaver.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/burning-mammoth-reaver.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6yYVpWETVv3vFHvP": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/cairn-wight-g4.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/cairn-wight-g4.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/cairn-wight-g4.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "kxO7gXbpcmY1pi7p": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/calcifda.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/calcifda.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/calcifda.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "9LKXjZrmeSjeGseL": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/castoroides.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/castoroides.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/castoroides.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "haLAebehr7ppMlPn": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/corrupted-elder-tree.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/corrupted-elder-tree.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/corrupted-elder-tree.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "BPZryWdi6LB9N9KC": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/crawling-hand-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/crawling-hand-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/crawling-hand-swarm.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "dPJxDpVcDFDQqwWO": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/desiak.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/desiak.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/desiak.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "QdDoqb0RSy1Mer5Q": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/everburning-mammoth.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/everburning-mammoth.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/everburning-mammoth.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "VyXYqiIWYpyx9QJm": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/fiendish-arboreal.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/fiendish-arboreal.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/fiendish-arboreal.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "kNMrvb2zDm7tKjVP": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/gathganara.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/gathganara.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/gathganara.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "tgUdk3pTQ6yHHLTH": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/giant-tapir.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/giant-tapir.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/giant-tapir.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "iEOeCyL10neiaShj": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/giant-tapir-snared.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/giant-tapir-snared.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/giant-tapir-snared.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "OeJlR7ZSSc0azABd": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/glyptodon.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/glyptodon.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/glyptodon.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "VA2L044R2WXupQl4": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/graylok-ambusher.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/graylok-ambusher.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/graylok-ambusher.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "TlYG0Hyxh7gI7Jd8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/graylok-artillerist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/graylok-artillerist.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/graylok-artillerist.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "EyyCB9QBJKpsap5b": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/graylok-gatebreaker.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/graylok-gatebreaker.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/graylok-gatebreaker.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "T0AapaQCmo5pBSQq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/groplit.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/groplit.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/groplit.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7yanFrY21w21ZNFP": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/hegremon.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/hegremon.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/hegremon.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "xp9lr0RN2TYqgP5M": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/hobji.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/hobji.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/hobji.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RPXXt5bgFCqKibZ3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/idovik.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/idovik.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/idovik.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "UGB689LLMK5Vi0Nc": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/ivarsa.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/ivarsa.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/ivarsa.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "hNHljzF0xpUBKiA9": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/jesseri-the-hailstorm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/jesseri-the-hailstorm.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/jesseri-the-hailstorm.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "8kGAwppxApSa6vyl": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/kadlaka.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/kadlaka.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/kadlaka.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "jNv046Jhoq4yEMey": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/lagofir.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/lagofir.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/lagofir.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "hh9uR1teglhRRhY8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/loblobi.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/loblobi.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/loblobi.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "QC2noL9T0y8Ny5eU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/lomok.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/lomok.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/lomok.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "XxKWVyq21NGiDCaR": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/long-horned-bison.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/long-horned-bison.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/long-horned-bison.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "o5apaaqJlL7A48N8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/long-horned-bison-beheaded.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/long-horned-bison-beheaded.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/long-horned-bison-beheaded.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "nBoysLyDYIZaaAHP": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/metuak.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/metuak.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/metuak.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "9znaKK6OeZnQ03Wc": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/necrohusk.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/necrohusk.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/necrohusk.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "r9RTeZGlX8Asicku": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/pakano.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/pakano.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/pakano.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ZKxZgklb78PULu10": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/pakano-level-12.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/pakano-level-12.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/pakano-level-12.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "yAYQeZI1W7XGeoMf": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/rhino-warriors.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/rhino-warriors.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/rhino-warriors.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "EWT9OXxBuKQLQMHj": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/rime-sludge.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/rime-sludge.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/rime-sludge.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ovrQ2R9HJJhC1Yij": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/roru.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/roru.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/roru.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "3uWNAMSPf0y2Bx0g": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/skeletal-woolly-rhinoceros.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/skeletal-woolly-rhinoceros.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/skeletal-woolly-rhinoceros.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "OpPfAFkJ1ctWAWdq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/syarstik-painted-tiger.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/syarstik-painted-tiger.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/syarstik-painted-tiger.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RuVQUpUOLAE2x2tY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/tar-ooze.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/tar-ooze.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/tar-ooze.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "HCtfUGao82L0sVBo": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/tar-zombie-mammoth.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/tar-zombie-mammoth.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/tar-zombie-mammoth.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "L3PGythRjyCdM322": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/tar-zombie-predator.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/tar-zombie-predator.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/tar-zombie-predator.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Z637TaszmZsJTmBZ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/tar-zombie-snatcher.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/tar-zombie-snatcher.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/tar-zombie-snatcher.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "0GArHVfN0VxejVZp": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/throttled-blindheim.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/throttled-blindheim.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/throttled-blindheim.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "kOLKFJ4Llso96HiD": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/turkek.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/turkek.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/turkek.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "KeOKPlxxBw5m2wly": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/varilyn-vare-eridge.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/varilyn-vare-eridge.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/varilyn-vare-eridge.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "zXTacktEPpjUlYr3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/venexus.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/venexus.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/venexus.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ZxKGQpbkXVLI7lab": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/venexus-s-chosen.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/venexus-s-chosen.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/venexus-s-chosen.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "nwbgz8PNXaHPU5tg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/venexus-s-wyrmling.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/venexus-s-wyrmling.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/venexus-s-wyrmling.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "wuV8k7N1cEJBYNbK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/weykoward.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/weykoward.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/weykoward.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "8qtTf1FvvBrcEypA": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/yana-no-trail.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/yana-no-trail.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/yana-no-trail.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "0KrkQLsLX2PPUus7": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/zombie-mammoth.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/zombie-mammoth.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/zombie-mammoth.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "lJJ81JBAIuI72Fq2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/quest-for-the-frozen-flame-bestiary/zombie-megaloceros.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/zombie-megaloceros.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/quest-for-the-frozen-flame-bestiary/zombie-megaloceros.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
   }
 }
