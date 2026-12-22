@@ -46327,6 +46327,656 @@
           }
         }
       }
+    },
+    "s9deoXkbvvkvX9xZ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/raudltz-arudora.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/raudltz-arudora.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/raudltz-arudora.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Gva6GAH3WjjRi8Wd": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/rembles-worthy.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/rembles-worthy.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/rembles-worthy.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "HxfGix5hfdApKP1A": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/ryhasphinea-arudora.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/ryhasphinea-arudora.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/ryhasphinea-arudora.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "yPYQC2bfOYmqcfIB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/sahkil-imp.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/sahkil-imp.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/sahkil-imp.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "XbaIHmvgqjLChTKq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/sanctum-guardian.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/sanctum-guardian.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/sanctum-guardian.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Mw0cHFd5a4RGEqPn": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/servitor-phantom-brewer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/servitor-phantom-brewer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/servitor-phantom-brewer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7KhhBPqRFYMDZmtm": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/servitor-phantom-cook.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/servitor-phantom-cook.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/servitor-phantom-cook.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "buABPmUgUvhWxVaS": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/servitor-phantom-housekeeper.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/servitor-phantom-housekeeper.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/servitor-phantom-housekeeper.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "GT0G3ELbvhtfCw1A": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/servitor-phantom-valet.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/servitor-phantom-valet.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/servitor-phantom-valet.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "y4pwwFi0rSVwHOz6": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/shirail-animender.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/shirail-animender.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/shirail-animender.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "2DdJrqM3R6iCcGtl": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/slaughtermay.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/slaughtermay.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/slaughtermay.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "L8qYcku10bEa1LhU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/sludge-troll.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/sludge-troll.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/sludge-troll.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "G3D4rcYmVv4eusog": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/soul-glutton.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/soul-glutton.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/soul-glutton.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "I5RtQqy4YfR2oMjo": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/sovina-vosslund.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/sovina-vosslund.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/sovina-vosslund.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "YG6fgp2Kv0WtP8RH": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/taxidermy-allosaurus.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/taxidermy-allosaurus.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/taxidermy-allosaurus.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7HpyOEQQBVmjVzA8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/the-mistake.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/the-mistake.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/the-mistake.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "KkvwNJShZzZQxGgN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/vault-bats.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/vault-bats.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/vault-bats.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "weLjvcmjY81S9CV9": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/velicarn-death-coach.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/velicarn-death-coach.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/velicarn-death-coach.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "pRlJ0cepzWAyJeSJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/velicarn-dullahan.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/velicarn-dullahan.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/velicarn-dullahan.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "2p3wbBbpEe5N5fKs": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/velicarn-s-head.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/velicarn-s-head.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/velicarn-s-head.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "NUDYN5z3klNDlkfS": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/vink-cratched.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/vink-cratched.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/vink-cratched.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "CzNZG7eukyjlg28r": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/vinlach.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/vinlach.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/vinlach.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ZNSDataoZlnuv8eP": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/voldrak.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/voldrak.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/voldrak.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "v83koNIO6mZA3cL5": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/wrathful-armor.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/wrathful-armor.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/wrathful-armor.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "e22OfdurIIrOUdx3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/zaurgaulus.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/zaurgaulus.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/zaurgaulus.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "VQrtNCtgkoNuCaxn": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/zizminarial.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/zizminarial.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/zizminarial.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
+  },
+  "pf2e.triumph-of-the-tusk-bestiary": {
+    "WIyB0Bgud8kL2BCh": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/triumph-of-the-tusk-bestiary/ankhrav.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/ankhrav.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/triumph-of-the-tusk-bestiary/ankhrav.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
     }
   }
 }
