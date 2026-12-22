@@ -45318,5 +45318,655 @@
         }
       }
     }
+  },
+  "pf2e.bastion-of-blasphemies-bestiary": {
+    "SudB6sBMNJr8tbaI": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/alisendra-arudora.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/alisendra-arudora.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/alisendra-arudora.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "maHaC9jJNyUwILdz": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/amondi.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/amondi.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/amondi.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "qLUE00lfPwlt5dNM": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/amyleda-blackwell.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/amyleda-blackwell.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/amyleda-blackwell.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "919AP58ceDMPI5IU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/anophilex.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/anophilex.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/anophilex.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ZixxJrXEmD4voY9g": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/aron-mordimus.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/aron-mordimus.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/aron-mordimus.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "htHIpxVMhoHrGiDu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/arth-wiltur.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/arth-wiltur.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/arth-wiltur.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "gbuh5CHc7mr2YU2A": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/augsten-arudora.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/augsten-arudora.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/augsten-arudora.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "amsxeDlpOVfUTxbx": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/ausken-dast.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/ausken-dast.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/ausken-dast.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "YUJG5Ou3TJvt1eGI": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/aznithakantus.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/aznithakantus.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/aznithakantus.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "fzR7RcghT8KUk4nd": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/banijer-greely.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/banijer-greely.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/banijer-greely.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "F0t6Eogd0KJdboXq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/bastardhall-rat.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/bastardhall-rat.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/bastardhall-rat.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ns5h9AY1kPboyPln": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/brensen-firecask.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/brensen-firecask.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/brensen-firecask.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4rQYgIPrbA83EDVC": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/carrion-angel.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/carrion-angel.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/carrion-angel.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "aEuFu2OCViPxG08f": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/caydserris-arudora.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/caydserris-arudora.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/caydserris-arudora.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "fRjJkktWp7s8NBN7": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/danrasteian-the-magnificent.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/danrasteian-the-magnificent.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/danrasteian-the-magnificent.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "9nWMGCqmJ62CUKIU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/dazerien-arudora.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/dazerien-arudora.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/dazerien-arudora.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "LN7MXD38Zs2bDoW6": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/eragayl-arudora.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/eragayl-arudora.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/eragayl-arudora.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "jjJtjn6IC9SC7zl3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/esmira-vermidian.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/esmira-vermidian.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/esmira-vermidian.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "br1fuSnpsRfkYW1z": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/ghostlight-sister.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/ghostlight-sister.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/ghostlight-sister.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MRlVMpd6UntdsBgU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/ghostly-guest.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/ghostly-guest.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/ghostly-guest.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "UAgosUUeyJkx3EbY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/ghoulish-gardener.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/ghoulish-gardener.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/ghoulish-gardener.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6dBcCjhYDsxvP8Lj": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/ghoulrilla.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/ghoulrilla.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/ghoulrilla.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Iwk2qT4lVyrvoz3B": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/gogiteth-bastion-of-blasphemies.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/gogiteth-bastion-of-blasphemies.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/gogiteth-bastion-of-blasphemies.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "p7pbqkwEQ9EaVWGa": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/grampa-sizzle.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/grampa-sizzle.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/grampa-sizzle.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Gxn47A5xWacBglVu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/grinder-widget.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/grinder-widget.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/grinder-widget.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "dEpqEmmwRgGnMAiB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/grindylow-stalker.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/grindylow-stalker.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/grindylow-stalker.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "l4VX4Iwxdyyo4mAI": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/ilana-greenbough.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/ilana-greenbough.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/ilana-greenbough.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
   }
 }

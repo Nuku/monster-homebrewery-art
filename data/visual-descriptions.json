@@ -8198,5 +8198,581 @@
       "visual": "A gaunt, sinister Medium-sized male daemon with smooth pale-violet skin, an elongated bald skull, and hollow glowing arcane eyes. He wears tattered, floating occult scholar's robes inscribed with faded necrotic glyphs and silver chains. Four long, writhing serpentine tentacles sprout from his back and shoulders, crackling with dark magical force.",
       "pose": "He hovers slightly forward in a poised three-quarter full-body stance, arms raised in dark incantation as his four serpentine tentacles lash outward."
     }
+  },
+  "pf2e.triumph-of-the-tusk-bestiary": {
+    "ankhrav": {
+      "visual": "A horse-sized, six-legged burrowing insectoid predator covered in frost-dusted dark slate-brown chitinous armor plates with jagged dorsal ridges. Its broad armored head features faceted icy-amber eyes, long segmented antennae, and heavy serrated mandibles glistening with pale green acid. Thick digging forelegs tipped with hooked spurs support its low, heavily segmented carapace.",
+      "pose": "Crouched low in a dynamic three-quarter full-body stalking stance, mandibles parted wide and forelegs braced as if lunging forward."
+    },
+    "ankhrav-hive-mother": {
+      "visual": "A towering, huge-sized insectoid monarch encased in thick frost-rimed obsidian and slate-blue chitin plates, with a swollen, heavily armored segmented abdomen. Unlike smaller kin, it bears an enormous pair of razor-edged, mantis-like raptorial forelimbs folded beneath a horned head with glowing amber compound eyes. Massive serrated mandibles drip luminous green acid beside twitching frost-coated antennae.",
+      "pose": "Reared up in an imposing three-quarter full-body threat display, towering mantis-like forelimbs raised high and mandibles flared wide to strike."
+    },
+    "aurochs": {
+      "visual": "A massive, muscular wild Belkzen bovine standing nearly seven feet tall at its humped shoulders, clad in thick shaggy dark-brown and russet winter fur dusted with dry grit. Sweeping three-foot-long ivory horns curve forward and upward to spear-sharp dark tips from a broad, heavy-browed head. Heavy cloven hooves and a corded neck emphasize its immense wild strength.",
+      "pose": "Captured mid-charge in a powerful three-quarter full-body stride, head lowered with curved horns aimed forward and hooves driving hard."
+    },
+    "aurochs-herd": {
+      "visual": "A dense, thunderous formation of massive wild Belkzen aurochs bulls and cows packed shoulder-to-shoulder, their thick shaggy russet and charcoal hides streaked with trail dust. Leading bulls with humped muscular shoulders form a bristling front wall of three-foot curved ivory horns, flanked by sturdy cows and younger beasts. Heavy cloven hooves churn dry grit beneath their collective bulk.",
+      "pose": "Surging forward together in a dynamic three-quarter full-body stampede, front-line bulls lowering their horns in a tight protective wedge."
+    },
+    "azorena": {
+      "visual": "A slender, poised dromaar woman with olive-grey skin, subtle lower tusks, sharp amber eyes, and long dark hair woven into intricate braids adorned with small bone beads. She wears layered Belkzen scholar robes of deep indigo, faded ochre, and stitched dark leather trimmed with arcane embroidery and leather scroll pouches. One hand cradles a rune-etched silver-and-obsidian arcane orb while soft silvery runes shimmer around her slender fingers.",
+      "pose": "Standing in a poised three-quarter full-body spellcasting stance, one hand raised weaving glowing arcane gestures while holding her bonded focus close."
+    },
+    "blisterwell-gaoler": {
+      "visual": "A stocky, heavily scarred Belkzen orc warden with weathered olive-green skin, thick upturned tusks, and a stern brow beneath a riveted iron cap. They wear dark boiled-leather armor reinforced with iron studs, heavy gauntlets, and a wide belt hung with a clanking iron key ring and rusted manacles. A notched shortsword hangs at one hip, a heavy crossbow is slung across the back, and a weighted leather sap is gripped tightly in hand.",
+      "pose": "Striding forward in a stern three-quarter full-body stance, slapping the weighted sap against one palm while glaring ahead with commanding authority."
+    },
+    "blisterwell-oathrisen": {
+      "visual": "An imposing, heavily armored undead warrior clad in battered, dark gunmetal full plate etched with weathered Belkzen runes and draped in a tattered charcoal-and-crimson surcoat. Beneath a grim sculpted iron war-mask, hollow eye sockets gleam with pale spectral blue light, and wisps of ghostly mist curl from the armor's joints. Both gauntleted hands grip a massive, nicked curved falchion shrouded in faint pale whispers of ethereal vapor.",
+      "pose": "Advancing steadily in a menacing three-quarter full-body battle stance, heavy falchion angled diagonally across the torso ready to cleave."
+    },
+    "blisterwell-warrior": {
+      "visual": "A wiry, muscular Belkzen orc rider with sun-weathered green skin, scarred arms, and dark hair tied back in a rough topknot with leather thongs. They wear patched aurochs-hide armor reinforced with mismatched riveted iron pauldrons, thick riding gauntlets, and heavy strapped boots. A jagged iron war pick is gripped in one hand while a balanced throwing hatchet is held ready in the other.",
+      "pose": "Leaning forward in a balanced three-quarter full-body combat stance, war pick raised high for a downward swing and hatchet cocked back."
+    },
+    "bloodwing": {
+      "visual": "A huge, ferocious crimson-and-obsidian scaled wyvern with broad leathery bat-like wings veined in dark charcoal and a crested, horned draconic head full of jagged fangs. A rugged iron-and-leather Belkzen riding saddle with heavy cinch straps is buckled behind its armored shoulders. Its muscular hind legs end in hooked talons, and its long, whip-like tail terminates in a gleaming venomous barbed stinger.",
+      "pose": "Banking sharply in a dynamic three-quarter full-body swooping pose, massive wings swept wide, talons outstretched, and barbed tail curled overhead to strike."
+    },
+    "bristle-boar": {
+      "visual": "A stout, four-foot-tall Belkzen wild boar with tough, mud-caked grey-brown hide and scarred muscular flanks. A dense mane of long, rigid, quill-like ivory and charcoal spines bristles along its thick neck and arched back. Upturned razor-sharp tusks jut from its heavy snout beneath small, fierce amber eyes.",
+      "pose": "Lunging forward in an aggressive three-quarter full-body charge, head dropped low, dorsal spines fanned outward, and hooves digging in."
+    },
+    "bugark": {
+      "visual": "A hulking undead orcish ice-mummy wrapped in frost-rimed, tattered linen burial bindings layered beneath corroded iron-and-bone Belkzen war plates. Exposed desiccated blue-grey skin is dusted with rime, icy blue fire burns within sunken eye sockets, and chill vapor trails from a tusked jaw. Thick wrapped hands grip a massive frost-encrusted two-handed iron maul.",
+      "pose": "Pivoting into a heavy three-quarter full-body smash, swinging the frost-rimed maul back over one shoulder as icy mist curls from its mouth."
+    },
+    "bull-of-zagresh": {
+      "visual": "An enormous, towering Belkzen war-bovine with immense muscular shoulders, thick coarse black-and-rust fur, and fierce crimson-rimmed eyes. Crowning its massive skull are huge, jagged branching horns shaped like those of a colossal stag, strung with battered iron rings. Crude ochre and crimson war-paint marks its broad chest and scarred flanks.",
+      "pose": "Rearing slightly in a furious three-quarter full-body charge, branching stag-like horns dipped forward and massive front hooves pawing fiercely."
+    },
+    "champion-of-zagresh": {
+      "visual": "A towering, broad-shouldered dromaar war-zealot with ash-olive skin, prominent tusks, and ritual scars across a fierce scowling face. They wear battered blackened half-plate studded with iron spikes, draped in a shaggy crimson-dyed aurochs pelt and bearing Zagresh's cracked skull-and-flame emblem on the breastplate. A massive iron-banded greatclub rests in their gauntleted grip, with a heavy crossbow strapped across their back.",
+      "pose": "Planted in an intimidating three-quarter full-body battle stance, gripping the massive greatclub with both hands mid-swing."
+    },
+    "death-tower-necromancer": {
+      "visual": "A gaunt, weathered Belkzen orc spellcaster with pale grey-green skin, sunken dark-rimmed eyes, and braided white-streaked hair adorned with small bone pins. Draped in tattered obsidian and ash-grey layered robes hung with iron chains and carved bone fetishes, they carry a heavy skull-headed iron mace in one hand. Crackling pale-violet necrotic energy coalesces into a glowing spectral skeletal hand hovering beside their outstretched left palm.",
+      "pose": "Standing in a commanding three-quarter full-body casting pose, iron mace angled low while gesturing forward with the spectral-wreathed hand."
+    },
+    "deathless-zealot-of-zagresh": {
+      "visual": "A gaunt, formidable undead orc warrior with desiccated slate-grey skin pulled tight over prominent tusks and glowing ember-orange eyes. Clad in scorched, jagged iron-and-bone war armor over a shredded crimson tabard emblazoned with Zagresh's broken symbol, they radiate faint drifting cinders and dark amber divine energy. Both bony gauntleted hands clutch a heavy spiked iron-shod greatclub.",
+      "pose": "Striding relentlessly forward in a dynamic three-quarter full-body assault stance, hoisting the spiked greatclub high for a crushing blow."
+    },
+    "diskah-night-watcher": {
+      "visual": "A tall, weathered dromaar Shoanti shaman woman with sun-bronzed olive skin, subtle tusks, and intricate silvery-grey Shoanti lunar tattoos curving across her shaved scalp and muscular arms. She wears layered buckskin, bone-beaded hide armor, and silver crescent talismans, with a throwing hatchet tucked into her belt. One hand wields a rune-carved battle axe while the other raises a traditional Shoanti klar—a horned reptile-skull shield fitted with a short curved blade—bathed in faint silvery moonlight.",
+      "pose": "Balanced in a fierce three-quarter full-body warrior-shaman stance, klar raised defensively in front and battle axe drawn back to strike."
+    },
+    "fattened-war-pig": {
+      "visual": "An enormously rotund, heavily muscled six-hundred-pound Belkzen war swine with thick mud-caked coarse brown-grey hide and deep heavy rolls of winter bulk across its broad shoulders. Long flared ivory tusks jut from a scarred, wrinkled snout beneath stubborn dark eyes. A battered leather-and-iron riding harness and saddle straps are buckled tightly around its barrel-like torso.",
+      "pose": "Barreling forward in a momentum-heavy three-quarter full-body trot, head lowered to bulldoze ahead with tusks angled outward."
+    },
+    "flood-ghoul": {
+      "visual": "A gaunt, hunched amphibious undead ghoul with mottled, waterlogged blue-grey skin draped in clinging river silt, tangled dark weeds, and shredded muddy rags. Its elongated arms end in sharp yellowed claws, and its wide, sunken-eyed face splits into a snarling jaw lined with jagged teeth. Murky water drips steadily from its limbs and lank matted hair.",
+      "pose": "Crouched in a predatory three-quarter full-body ambush stance, clawed hands outstretched low and body coiled to leap forward."
+    },
+    "floodslain-mage": {
+      "visual": "A sodden, battered undead spellcaster with pale, water-swollen slate skin and wide, glassy eyes frozen in an expression of startled terror. Clinging, waterlogged Belkzen mage robes encrusted with river mud, silt, and snagged driftwood twigs hang heavily over its lean frame. Dark floodwater drips from its clawed fingers as eerie pale-blue arcane mist swirls around its raised hands.",
+      "pose": "Staggering forward in an eerie three-quarter full-body casting stance, clawed hands lifted outward as murky water and arcane vapor coil around them."
+    },
+    "floodslain-orc": {
+      "visual": "A waterlogged, battered undead Belkzen orc with bloated pale-green skin, prominent tusks, and wide milky eyes locked in frozen panic. Clad in sodden, tattered hide armor and iron-buckled straps fouled with river reeds and wet mud, the creature drips murky silt from its tattered sleeves. One clenched fist grips a rusted, jagged orc knuckle dagger while the other hand reaches forward.",
+      "pose": "Lurching forward in a relentless three-quarter full-body lunge, knuckle dagger thrusting ahead and free hand reaching out to grasp."
+    },
+    "floodslain-wolf": {
+      "visual": "A gaunt, waterlogged undead wolf with matted wet charcoal-grey fur heavily tangled with river weeds and pale silt. Bruised, weathered flanks show hints of bony ribs beneath damp hide, and its wide glassy eyes stare in permanent panic. Murky floodwater drips from its snarling, fang-lined jaws and mud-caked paws.",
+      "pose": "Crouched low in a swift three-quarter full-body predatory stride, jaws snapping forward and tail trailing low."
+    },
+    "graveknight-umbra": {
+      "visual": "A dread undead warlord encased in ornate, frost-rimed blackened full plate armor covered in jagged flanges and unholy runes, with a tattered dark indigo cloak billowing behind. Cold pale-blue fire burns within the narrow visor slit of its horned greathelm. Gauntleted hands wield a massive frost-encrusted greataxe dripping icy mist, while a frost-wreathed composite longbow and quiver hang across its back.",
+      "pose": "Standing in a commanding three-quarter full-body battle stance, swinging the frost-rimed greataxe diagonally forward with ominous poise."
+    },
+    "great-ironbill": {
+      "visual": "A towering, nine-foot-tall stork-like Belkzen wading bird covered in sleek slate-grey and charcoal plumage with pale barred wing tips. Long, scaly dark legs end in sharp gripping talons, supporting a slender, upright feathered body. Its crowning feature is an enormous, heavy, metallic-grey wedge-shaped beak with a sharp hooked tip.",
+      "pose": "Poised in an alert three-quarter full-body stance, wings half-spread for balance and massive iron-grey beak snapped slightly open to clatter."
+    },
+    "hold-sergeant": {
+      "visual": "A broad-shouldered, battle-scarred Belkzen orc officer with weathered green skin, brass-ringed tusks, and braided dark hair. They wear a riveted iron breastplate over layered hide armor, spiked shoulder guards, and a frayed red-ochre war cloak pinned with a bone clasp. A heavy curved falchion is raised in one hand, while a quiver of iron-tipped javelins is strapped across the back.",
+      "pose": "Standing firm in a commanding three-quarter full-body stance, falchion lifted high as if barking orders to advancing troops."
+    },
+    "hold-warrior": {
+      "visual": "A sturdy, muscular Belkzen orc fighter with dark olive skin, prominent lower tusks, and war-paint streaks across the brow. Dressed in salvaged studded leather, mismatched iron pauldrons, and bone talismans tied at the belt, they embody Belkzen resourcefulness. One hand grips a heavy curved orc necksplitter axe while the other holds a barbed wooden javelin ready to hurl.",
+      "pose": "Braced in a ready three-quarter full-body combat stance, javelin drawn back slightly and curved axe angled low at the side."
+    },
+    "hold-warrior-forge": {
+      "visual": "A soot-streaked, powerfully built Belkzen orc smith-warrior with dark green skin, singed braids, and thick scarred forearms. They wear a heavy, scorched leather blacksmith's apron reinforced with iron plates over studded hide armor and thick riveted gauntlets. Both hands grip a heavy, square-faced iron warhammer bearing forge-scars and faint glowing heat-tint along its striking head.",
+      "pose": "Swinging into a sturdy three-quarter full-body strike, heavy warhammer drawn back with knees bent and shoulders squared."
+    },
+    "k-zaard-the-drover": {
+      "visual": "A lean, wiry Belkzen orc drover with a cunning sneer, gold-capped lower tusks, and narrow watchful eyes beneath a weathered leather hood. They wear a dust-caked patched leather coat hung with coiled hemp rope, bone charms, and belt pouches, with a sharp dagger tucked at the hip. Across their shoulders and in hand rests a wicked iron-spiked orc skewermaul.",
+      "pose": "Shifting weight backward in a sly three-quarter full-body stance, skewermaul held at a guarded diagonal as if ready to strike or dart away."
+    },
+    "kar": {
+      "visual": "A scrappy, energetic young Belkzen orc child with bright amber eyes, stubby budding lower tusks, and wild tousled dark hair tied with a frayed red rag. Dressed in an oversized patched hide tunic, mismatched leather shin wraps, and a crooked belt pouch, they carry themselves with fierce youthful bravado. One hand enthusiastically brandishes a notched hand-hatchet.",
+      "pose": "Leaping forward in a spirited three-quarter full-body stance, hatchet raised high overhead with a wide, eager grin."
+    },
+    "magical-forge": {
+      "visual": "An immense, huge-sized animated cast-iron and soot-blackened stone blacksmith's furnace walking on four heavy riveted iron legs. Its wide, hinged iron firebox door gapes open like a blazing maw packed with roaring orange-gold coals and dancing sparks, flanked by iron bellows and hanging tongs. A thick riveted iron chimney rises from its domed top, belching embers and dark smoke.",
+      "pose": "Lumbering forward in a heavy three-quarter full-body stride, fiery iron door swung wide open and front iron legs stomping down."
+    },
+    "marguk-cleftneck": {
+      "visual": "A hulking, scarred green-skinned troll whose thick split upper neck supports two snarling, tusked heads with mismatched wild hair and yellow eyes. Strapped-on plates of salvaged battered iron armor cover portions of its broad chest, one shoulder, and a forearm over rugged leather wrappings. One massive clawed hand grips a notched oversized warhammer while the other clawed hand flexes menacingly.",
+      "pose": "Advancing in a towering three-quarter full-body combat stance, swinging the massive warhammer wide while both heads snarl in different directions."
+    },
+    "molog": {
+      "visual": "An imposing veteran Belkzen orc warlord with scarred dark-olive skin, iron-banded tusks, and a fierce battle-hardened gaze. Clad in ornate dark iron and wyvern-hide lamellar armor with horned shoulder plates, they bear a tattered crimson-and-black war standard mounted on a tall iron pole strapped to their back. They wield a wicked long-hafted glaive, with a composite shortbow and quiver slung cleanly at the hip.",
+      "pose": "Planted in an authoritative three-quarter full-body stance, sweeping the long glaive forward as the war standard billows overhead."
+    },
+    "moonstalker": {
+      "visual": "A translucent, silvery-indigo spectral Shoanti hunter of the Lyrune-Quah, their ethereal form etched with glowing lunar geometric tattoos across the arms and brow. Wispy, floating hide-and-feather garments dissolve into pale moonlight vapor along their hem, with a glowing ghostly shortsword sheathed at the waist. Ethereal hands draw a luminous ghostly composite longbow nocked with a radiant pale arrow.",
+      "pose": "Hovering lightly in a focused three-quarter full-body archery stance, ghostly bow drawn to full tension and aimed steadily forward."
+    },
+    "murshek": {
+      "visual": "A lean, wind-scoured Belkzen orc sky-scout with weathered olive skin, braided hair, and bone-rimmed flight goggles pushed up onto their brow. They wear snug dark wyvern-leather riding armor fitted with heavy harness buckles, padded knee guards, and a green-stained belt pouch. Both hands grip a long iron-tipped riding spear whose blade gleams with a faint slick of pale green venom.",
+      "pose": "Braced in an agile three-quarter full-body lunge, thrusting the long riding spear diagonally forward with balanced footing."
+    },
+    "nakasha": {
+      "visual": "A powerfully built, battle-scarred Belkzen orc martial artist with dark olive-iron toned skin, close-cropped dark hair, and intense focused eyes. Dressed in sleeveless dust-colored wrapped linen tunics, a braided leather sash, and heavy iron-studded cloth wrappings bound tightly around both forearms, hands, and shins. Their muscular frame radiates disciplined strength, with bare iron-hardened fists raised in an unarmed guard.",
+      "pose": "Rooted in a dynamic three-quarter full-body martial arts stance, lead fist thrust forward and rear fist chambered tight near the ribs."
+    },
+    "old-herok": {
+      "visual": "A colossal, ancient Belkzen water orm—a massive serpentine, long-necked aquatic reptile covered in silt-colored, moss-streaked overlapping scales and weathered ridges. Broad, muscular paddle-like fins extend from its flanks for gliding through murky water and loose sand, tapering into a thick, powerful whip-like tail. Small whiskered barbels frame its wide, toothy crocodilian snout beneath shrewd ancient amber eyes.",
+      "pose": "Coiled in a sinuous three-quarter full-body surge, long neck arched high with toothy jaws parted and sweeping tail curled behind."
+    },
+    "old-marrow": {
+      "visual": "An ancient, battle-scarred large warg with thick silver-streaked charcoal fur, a notched ear, and pale weathered scars crisscrossing its broad muzzle and heavy shoulders. Muscular limbs end in worn dark claws, and piercing pale-amber eyes gleam with grizzled intelligence. Massive bone-crushing jaws sit slightly parted to reveal yellowed, notched fangs.",
+      "pose": "Prowling forward in a low, dominant three-quarter full-body stride, head lowered menacingly and weight coiled over its powerful forelegs."
+    },
+    "one-eye-phantom": {
+      "visual": "An eerie, translucent pale-violet orcish spirit whose tattered ethereal hide armor and jagged cloak drift into swirling mist at the edges. Across its spectral chest and brow glows the stark, fractured single-eye emblem of the One Eye Hold, with one eye socket blazing brighter than the other. Ghostly hands grip a luminous phantom greatclub, while translucent spectral javelins hover in a quiver across its back.",
+      "pose": "Floating forward in a haunting three-quarter full-body lunge, swinging the glowing phantom greatclub downward with spectral trails."
+    },
+    "oracle-of-zagresh": {
+      "visual": "A wild-eyed dromaar mystic with ash-olive skin, elongated savage claws, sharpened lower tusks, and fierce eyes blazing with dark crimson fire. Draped in scorched crimson-and-black layered hide vestments adorned with iron spikes, rattling bone charms, and a jagged iron emblem of Zagresh, they carry a bundle of barbed javelins across one shoulder. One clawed hand grips a notched orc necksplitter axe while dark destructive sparks crackle around the other.",
+      "pose": "Lunging forward in a frenzied three-quarter full-body battle pose, necksplitter raised high and clawed off-hand reaching out with crackling dark magic."
+    },
+    "orc-child": {
+      "visual": "A scrappy, sturdy young Belkzen orc child with olive-green skin, small emerging lower tusks, and dark hair tied in two uneven braids. They wear a practical patched hide tunic cinched with a braided cord belt, worn leather boots, and a small carved wooden charm at the neck. One hand clutches a simple, well-worn utility dagger.",
+      "pose": "Standing in an alert, cautious three-quarter full-body stance, knees slightly bent and worn dagger held defensively in front."
+    },
+    "orc-doomsayer": {
+      "visual": "A wild-haired, scarred Belkzen orc zealot with weathered green skin, ritual ash markings across the cheeks, and fierce fanatical eyes. Draped in tattered dark-ochre and charcoal robes hung with shattered iron holy symbols of fallen orc deities and bone prayer beads, they radiate grim fervor. One hand swings a heavy spiked iron flail trailing faint sparks of fading amber divine fire.",
+      "pose": "Striding forward in a dramatic three-quarter full-body preaching stance, one arm raised in proclamation while whirling the spiked flail."
+    },
+    "orc-hunter": {
+      "visual": "A lean, sharp-eyed Belkzen orc tracker with weathered olive skin, dark braided hair, and keen amber eyes. They wear layered, rugged hide armor intricately inlaid with carved megafauna bone trophies forming geometric battle-patterns across the shoulders and bracers. A heavy bone-backed composite longbow is held ready, with a coiled leather whip and a notched shortsword secured at the belt.",
+      "pose": "Crouched in a sleek three-quarter full-body tracking stance, drawing the composite longbow smoothly with steady focus."
+    },
+    "orc-raider": {
+      "visual": "A fierce, heavily muscled Belkzen orc barbarian with scarred dark-green skin, war-paint streaks, and wild windswept hair. Clad in a strapped leather battle harness, riveted iron bracers, and fur-trimmed shoulder guards, their body is wreathed in subtle rising heat shimmer and drifting fiery cinders. Both hands wield a massive notched greatsword, while weighted iron bolas hang coiled from the belt.",
+      "pose": "Charging forward in a furious three-quarter full-body cleave, greatsword swung wide in a sweeping arc trailed by glowing embers."
+    },
+    "orc-rampager": {
+      "visual": "An agile, broad-shouldered Belkzen orc shock-trooper with scarred olive skin, prominent tusks, and fierce intensity in their eyes. They wear light, flexible salvaged hide-and-chain armor built for speed, with a strung longbow and arrow quiver slung diagonally across the back. Both scarred hands grip the long haft of a brutal, curved orc necksplitter axe.",
+      "pose": "Sprinting into a momentum-driven three-quarter full-body slash, leaning hard into a sweeping cut with the curved necksplitter."
+    },
+    "orc-spinecracker": {
+      "visual": "A stocky, powerfully muscled Belkzen orc pugilist with weathered green skin, thickened knuckles, and old dueling scars across broad shoulders. Wearing a reinforced leather vest, heavy belt, and strapped forearm guards, they have a shortbow and quiver slung across the back. Both massive hands are encased in heavy, riveted iron gauntlets studded with wicked knuckle spikes.",
+      "pose": "Squared up in a low three-quarter full-body grappling stance, spiked gauntlets raised near the jaw and shoulders coiled to strike."
+    },
+    "orc-vagabond": {
+      "visual": "A rugged, travel-worn Belkzen orc veteran with sun-baked olive skin, a scarred brow, and a stern no-nonsense expression. Draped in a tattered dust-grey cloak over patched studded leather and salvaged iron plates, they carry practical road gear and belt pouches. A notched iron battle axe rests in one hand while a strung longbow and quiver are slung across the opposite shoulder.",
+      "pose": "Standing in a wary three-quarter full-body guard stance, weight balanced and battle axe held ready at the hip."
+    },
+    "otehika-cinder-eater": {
+      "visual": "An athletic, sun-bronzed Shoanti human warrior of the Sklar-Quah with intricate charcoal-and-crimson flame tattoos across their shaved scalp, brow, and muscular arms. They wear stitched tan hide armor trimmed with bone beads, red-ochre cloth wraps, and hawk-feather charms, with a composite shortbow and quiver strapped across the back. One hand wields a finely notched battle axe while the other grips a balanced throwing hatchet.",
+      "pose": "Pivoting dynamically in a swift three-quarter full-body twin-weapon stance, battle axe sweeping forward and hatchet poised to follow."
+    },
+    "palpares": {
+      "visual": "A colossal, gargantuan antlion-like Belkzen desert-silt insect dominated by a massive, heavily plated, sand-encrusted hulking segmented abdomen. Six stout, armored digging legs tipped with curved spades support its low, wide chassis, dusted with dry tan grit. Its broad, flat shovel-like armored head bears clustered dark eyes and an enormous pair of serrated, curved venomous pincers jutting straight ahead.",
+      "pose": "Surging forward in a terrifying three-quarter full-body ambush stance, massive serrated pincers spread wide and plated abdomen braced low."
+    },
+    "paskis-nine-knives": {
+      "visual": "A sleek, agile Belkzen orc assassin with dark olive skin, sharp calculating eyes, and braided hair tucked behind a dark scarf. Clad in fitted charcoal-dyed leather armor with silent soft boots, they wear an impressive array of nine sheathed throwing daggers arrayed neatly across a crossed leather bandolier and waist belt. One hand grips a curved orc knuckle dagger while the other holds a slender dagger gleaming with pale green poison.",
+      "pose": "Crouched in a fluid three-quarter full-body dueling stance, both blades angled low and body twisted as if gliding between strikes."
+    },
+    "porphyry-guard": {
+      "visual": "A disciplined, broad-shouldered Belkzen orc sentinel with weathered green skin and neatly braided dark hair beneath an open-faced dark iron half-helm. They wear polished scale armor of dark reddish-brown porphyry-tinted iron over sturdy leather, accented with matching iron greaves and gauntlets. One hand carries a finely forged battle axe, while a composite longbow and arrow quiver are slung cleanly across the back.",
+      "pose": "Planted in a stalwart three-quarter full-body sentinel stance, battle axe angled upright at the ready with resolute bearing."
+    },
+    "porphyry-shield-bearer": {
+      "visual": "A heavily armored Belkzen orc phalanx defender clad in thick dark-crimson porphyry-tinted iron plate armor, heavy pauldrons, and a grim iron-crested helm. One gauntleted arm bears a massive, iron-rimmed steel shield studded across its face with sharp forward-facing metal spikes. The other hand grips a compact, balanced iron war hatchet ready to strike from behind cover.",
+      "pose": "Braced tightly in a resolute three-quarter full-body defensive stance, spiked shield thrust forward and hatchet poised beside its rim."
+    },
+    "shadefield-spirit": {
+      "visual": "A wraithlike, translucent humanoid ghost shrouded in swirling smoky ash and drifting orange cinders. Tattered spectral garments of a fallen commoner billow violently as if caught in a roaring storm wind, fading into ghostly vapor below the knees. Hollow eyes burn like dying embers, and both outstretched spectral hands flicker with eerie pale-orange phantom fire.",
+      "pose": "Sweeping forward in a haunting three-quarter full-body float, fiery spectral hands reaching outward as cinders trail behind."
+    },
+    "skeletal-drummer": {
+      "visual": "An animated, yellowed humanoid skeleton wearing a ragged, moth-eaten leather baldric, tarnished brass buckles, and tattered scraps of a martial drummer's coat. A large, weathered hide-and-iron Belkzen war drum decorated with crude painted skulls is slung diagonally across its bony ribs. Bony hands grip two heavy bone-and-wood drumsticks, with faint violet undead energy shimmering along the drumhead.",
+      "pose": "Marching forward in an energetic three-quarter full-body stride, one drumstick striking the war drum and the other raised high in rhythm."
+    },
+    "skinslough": {
+      "visual": "An eerie, lean amphibious undead humanoid with damp, ash-grey features and pale milky eyes. Its loose, pale, parchment-like outer hide hangs in damp, tattered folds and trailing ribbons from its shoulders, arms, and waist like weathered shed linen. Damp, gaunt hands gather a tangled, leathery woven snare net ready to cast over prey.",
+      "pose": "Lurching forward in a sinuous three-quarter full-body stance, swinging the weighted leathery snare wide to ensnare a target."
+    },
+    "sklar-quah-warrior": {
+      "visual": "A lean, sun-bronzed Shoanti human warrior of the Sun Clan with stark charcoal flame tattoos across their shaved head and muscular shoulders. Clad in red-ochre and tan stitched hide armor accented with carved bone beads, leather arm wraps, and hawk feathers, they carry a composite shortbow and quiver across the back. One hand wields a sturdy battle axe while the other holds a notched throwing hatchet.",
+      "pose": "Crouched in a swift three-quarter full-body skirmisher stance, battle axe angled forward and hatchet drawn back for a quick strike."
+    },
+    "spite-screamer": {
+      "visual": "A gaunt, sinewy undead orcish wight with ash-pale desiccated skin pulled taut over sharp cheekbones and prominent tusks, eyes blazing with cold hateful violet fire. Clad in corroded dark-iron scale armor and ragged grave-stained leather straps, its jaw hangs unhinged in a furious shriek. One clawed hand grips a jagged dark-iron falchion shrouded in faint shadowy void energy.",
+      "pose": "Rushing forward in a ferocious three-quarter full-body lunge, falchion sweeping wide while unleashing a piercing undead scream."
+    },
+    "stormblood-tiger": {
+      "visual": "A towering, heavily muscled large hybrid of Belkzen orc and tiger, covered in rain-slicked burnt-orange fur striped in stark black with a pale furry chest. Its ferocious feline-orcish head sports prominent upturned lower tusks alongside razor-sharp tiger fangs and glowing golden eyes. Wearing shredded Belkzen leather waist-wraps and riveted iron bracers, it grips a massive notched battle axe in one clawed paw.",
+      "pose": "Lunging in a ferocious three-quarter full-body pounce, massive battle axe swung high while its free clawed paw rakes forward."
+    },
+    "the-carcass-man": {
+      "visual": "A hulking, large-sized stitched-and-riveted juggernaut construct forged from weathered dark-tanned hide, heavy iron structural bands, and bolted megafauna bone plates. Three massive muscular arms—two in standard sockets and a third grafted firmly to its broad iron-strapped torso—end in heavy iron-studded fists. Crowning its broad shoulders is a grim iron-bolted helm-like head ringed with multiple glowing amber ocular lenses and protruding ivory war-tusks.",
+      "pose": "Lumbering forward in an overwhelming three-quarter full-body assault stance, all three massive arms swinging and bracing to crush anything ahead."
+    },
+    "tooth-fairy-leader": {
+      "visual": "A mischievous, wiry tiny fey standing barely eight inches tall, with translucent tattered moth-like wings, pale mottled skin, and a wide unsettling grin packed with mismatched ivory teeth. Dressed in a tiny patchwork vest of leather scraps and a rattling necklace strung with collected teeth, it looks both wicked and proud. One tiny hand brandishes a serrated miniature tusk-blade while the other clutches crude, oversized iron pliers.",
+      "pose": "Hovering agilely in a dynamic three-quarter full-body flight pose, wings blurring slightly as it jabs the oversized pliers and tusk-blade forward."
+    },
+    "trighoul": {
+      "visual": "A nightmarish, large-sized mutagenic desert aberration with pale ochre, leathery hairless hide stretched over a hunched, sinewy torso and a wide, toothy slit-eyed maw. Below its waist, its body splits into three long, powerfully muscled serpentine tentacles bristling with hundreds of pale needle-like neural spines. The spined tentacles curl and flex independently like living tendrils.",
+      "pose": "Gliding swiftly forward in a menacing three-quarter full-body pose, balanced on two rippling spined tentacles while the third whips forward to grab."
+    },
+    "troll": {
+      "visual": "A gangly, hunched large forest troll with mossy, bark-textured olive-green rubbery skin, tangled root-like dark hair, and long knobby limbs. Its wide, slavering jaw is packed with jagged yellowed teeth beneath small cruel yellow eyes, and its oversized hands end in thick curved black claws. A heavy leather-and-stone bola hangs knotted at its ragged waist-wrap.",
+      "pose": "Hunched forward in a loping three-quarter full-body stride, long clawed arms reaching wide and jaw snapping ahead."
+    },
+    "ungukk-fleshdredge": {
+      "visual": "An imposing, aged Belkzen orc mystic with heavily scarred olive-grey skin, pale braided beard, and fierce eyes glowing with dark amber divine power. Draped in heavy tattered dark-crimson and charcoal robes hung with rattling brass chains, weathered bone talismans, and a fractured iron symbol of Zagresh, he radiates unsettling cursed authority. One gnarled hand grips a heavy rune-carved iron-shod war club while dark golden energy crackles around his raised free hand.",
+      "pose": "Standing tall in a commanding three-quarter full-body stance, war club braced low and free hand lifted in a roaring invocation."
+    },
+    "verthok-the-reaper": {
+      "visual": "A menacing, heavily armored dromaar unholy champion encased in jagged blackened plate armor etched with cruel angular trim and draped in a tattered crimson mantle. A sinister horned iron war-mask conceals their face, with baleful crimson light glaring from its narrow eye slits. One hand wields a wicked dark-iron orc necksplitter wreathed in dark unholy shimmer, the other carries a spiked steel shield, and a composite longbow hangs across their back.",
+      "pose": "Advancing in a ruthless three-quarter full-body combat stance, spiked shield angled forward and dark-iron necksplitter raised to cleave."
+    },
+    "war-auroch": {
+      "visual": "A colossal, huge-sized Belkzen war-bred aurochs bull clad in heavy riveted iron-and-hide war barding strapped across its massive humped shoulders and flanks. Bold white-and-ochre orc hold war-paint streaks its dark shaggy hide, while wicked spiked iron ornaments cap its immense curved horns. Sharp-toed iron hoof shoes reinforce its massive cloven feet.",
+      "pose": "Charging relentlessly in a thunderous three-quarter full-body stampede, iron-capped horns lowered and massive armored shoulders driving forward."
+    },
+    "war-pig": {
+      "visual": "A lean, fiercely muscled large Belkzen war swine with coarse mud-flecked charcoal-brown bristles, battle-scarred snout, and long upturned ivory tusks. Thick powerful legs end in sturdy cloven hooves built for rough badland terrain. A rugged riveted leather war-saddle, iron-ringed bridle, and strapped stirrups are secured tightly across its broad back.",
+      "pose": "Galloping forward in an aggressive three-quarter full-body charge, tusks angled low and snout raised in an outraged squeal."
+    },
+    "warcat-of-rull": {
+      "visual": "A terrifying, huge hippo-sized Belkzen apex predator combining the immense muscular build of a giant lion with overlapping slate-grey and russet reptilian scales. Thick bony armor plates ridge its broad spine, neck, and massive shoulders, surrounding a heavy feline head armed with huge piercing fangs. Enormous padded paws armed with curved iron-hard claws grip the ground with deadly power.",
+      "pose": "Crouched low in a coiled three-quarter full-body pounce stance, scaly tail lashing behind and massive fanged jaws roaring wide."
+    },
+    "wight-spell-sniper": {
+      "visual": "A lean, desiccated undead archer with ash-grey leathery skin, sunken cheeks, and cold glowing violet eyes peering from beneath a tattered dark hood. Draped in a frayed charcoal cloak over corroded studded leather armor and a hip quiver of dark-fletched arrows, it radiates chill menace. Bony hands draw a rune-etched composite shortbow nocked with an arrow crackling with shadowy violet void energy.",
+      "pose": "Crouched in a poised three-quarter full-body sniping stance, bow drawn taut and glowing void-infused arrow aimed with lethal precision."
+    },
+    "wingripper-wyvern-rider": {
+      "visual": "A hardened Belkzen orc aerial warrior with wind-burnished olive skin, scarred brow, and fierce determination. Clad in strapped dark wyvern-scale leather flight armor, spiked iron shoulder guards, and a wind-whipped scarlet scarf, they are outfitted for high-altitude combat. One gauntleted hand wields a gleaming curved falchion, while a composite shortbow and quiver are secured tightly across the back.",
+      "pose": "Balanced in a dynamic three-quarter full-body battle stance, curved falchion swept diagonally forward as their scarf trails behind."
+    },
+    "yagrekash": {
+      "visual": "A heroic, battle-forged immortal orcish einherji clad in gleaming bronze-and-iron warplate draped with heavy dark wolf pelts and riveted fur-lined boots. A fierce sculpted iron warmask covers their face, pulsing with a radiant golden battle-aura around its brow and tusk-guards. Gauntleted hands wield a massive rune-etched greatclub, with a curved war dagger sheathed at the heavy belt.",
+      "pose": "Planted in an indomitable three-quarter full-body champion's stance, hoisting the rune-etched greatclub high in a bold challenge."
+    },
+    "zdagren-half-ear": {
+      "visual": "A sharp-eyed, battle-hardened Belkzen orc tactician with weathered olive skin, neat braided hair, and a distinctive cleanly notched half-missing left ear. Dressed in practical reinforced iron-studded brigandine, sturdy leather bracers, and a short weathered dark cloak, they exude disciplined veteran competence. Both hands dual-wield matching curved, notched orc knuckle daggers.",
+      "pose": "Balanced in an agile three-quarter full-body dueling stance, crossing both knuckle daggers in a crisp guard ready to strike."
+    },
+    "zombie-brown-bear": {
+      "visual": "A massive, shambling undead brown bear with patchy, matted dark-brown fur revealing weathered grey-brown hide and glimpses of yellowed ribs along its gaunt flanks. Dull, milky eyes stare blankly from a scarred, sagging muzzle lined with yellowed fangs. Heavy paws tipped with cracked, dirt-caked claws lumber forward with relentless mindless force.",
+      "pose": "Reared partially upright in a heavy three-quarter full-body mauling stance, massive clawed forepaws swinging wide and jaws gaping."
+    }
+  },
+  "pf2e.shades-of-blood-bestiary": {
+    "aeon-stone-swarm": {
+      "visual": "A Large swirling construct composed of hundreds of multifaceted magical aeon stones—spindles, prisms, ellipsoids, and rhomboids in iridescent sapphire, violet, emerald, and amber—orbiting a luminous arcane core. Crackling filaments of crystalline light lace between the floating gems as they shift into geometric resonant formations. Sharp faceted shards glint across the dense, hovering cluster.",
+      "pose": "Hovering in a dynamic three-quarter spiraling vortex, the outer ring of glowing gemstones flaring outward as several sharp stones launch forward."
+    },
+    "alzira-mustanir": {
+      "visual": "A Medium female elf beastkin cleric of Camazotz with a slender, tall build, dusky alabaster skin, notched batlike ears, and angular predatory features. She wears layered soot-black and deep-crimson ceremonial vestments adorned with obsidian bat-wing talismans and dark leather wraps. In her right hand she grips a curved dark-iron sickle etched with cavernous runes.",
+      "pose": "Stepping forward in a dynamic three-quarter stance, her sickle raised in a sweeping arc while her free hand channels a wisp of shadowy divine energy."
+    },
+    "amphibious-chupacabra": {
+      "visual": "A Small, lithe amphibious reptilian predator standing three and a half feet tall with sleek, slightly reflective slate-green and teal scales. Frilled dark gills line its neck, webbed claws tip its agile limbs, and a ridge of sharp bony spines runs from its hunched back down its finned tail. Its narrow muzzle parts to reveal needlelike fangs beneath glowing amber eyes.",
+      "pose": "Crouched low in a coiled three-quarter pouncing stance, claws digging forward and spiny tail lashed taut behind it."
+    },
+    "animated-treasure-swarm": {
+      "visual": "A Large construct swarm made of hundreds of gleaming gold coins, tarnished silver goblets, jeweled rings, ornate daggers, and antique blades whirling together in a chaotic metallic tempest. Filigreed crowns, emerald brooches, and razor-edged trinkets tumble and clash within the dense, self-propelled mass. Faint golden arcane sparks dance along the edges of the clattering hoard.",
+      "pose": "Surging forward in a dynamic three-quarter whirlwind, blades and coins cresting outward like a breaking metallic wave."
+    },
+    "anoreth-zorillen": {
+      "visual": "A Medium agender human wizard of slender, scholarly build with sharp observant eyes and wind-tousled dark hair. They wear layered indigo and charcoal travel robes reinforced with stitched scrap-metal arcane wards, brass buckles, and leather scroll satchels. They carry a rune-carved ashwood staff crowned with a glowing pale crystal, with a tiny keen-eyed familiar perched on their shoulder.",
+      "pose": "Standing in a poised three-quarter spellcasting stance, planting their staff firmly while tracing a luminous ward in the air with their free hand."
+    },
+    "anvaca": {
+      "visual": "A Tiny grizzled agender poppet soldier fashioned from weathered stitched burlap, scarred carved wood, and battered bronze hoplite plates. Their stitched cloth face bears determined button-and-enamel eyes beneath a dented, crested miniature bronze helm. They carry a round moon-emblazoned buckler shield, a miniature iron-tipped longspear, and a brass clockwork bolt emitter strapped to one forearm.",
+      "pose": "Advancing in a resolute three-quarter hoplite stance, buckler braced forward and longspear leveled past the rim with the forearm emitter angled to fire."
+    },
+    "auzmere": {
+      "visual": "A Small female dero with a wiry, hunched subterranean frame, pale gray-blue skin, milky white pupil-less eyes, and a wild shock of tangled off-white hair. She wears dark scavenged cavern leathers studded with pale blue crystal shards and utility straps. She wields a long, three-pronged steel ranseur with a compact hand crossbow holstered at her hip.",
+      "pose": "Lunging in a sharp three-quarter skirmisher's stance, thrusting her pronged ranseur forward with knees bent and eyes fixed intensely ahead."
+    },
+    "batkin-guard": {
+      "visual": "A Medium human batkin guard of athletic build in hybrid form, featuring large notched bat ears, short dark fur along the forearms, and pronounced canine teeth. Clad in practical dark-dyed studded leather armor, gauntlets, and a weathered hooded cloak, the guard carries a heavy spiked iron morningstar. A compact wooden shortbow and feathered quiver are slung across the back.",
+      "pose": "Planted in an alert three-quarter guard stance, morningstar held ready across the chest with weight shifted onto the balls of the feet."
+    },
+    "bulbous-blood-ooze": {
+      "visual": "A Large mindless ooze forming a massive, quivering, bulbous mound of glossy deep-crimson translucent gel. Swollen dark-ruby vesicles pulse beneath its slick membrane, while thick, heavy pseudopods bulge and ripple outward from its gelatinous bulk. Viscous crimson droplets cling to its rounded, undulating surface.",
+      "pose": "Lurching forward in a dynamic three-quarter surge, two thick crimson pseudopods rearing up to slam downward."
+    },
+    "camazotz-cultist": {
+      "visual": "A Medium human cultist of Camazotz with a lean, weathered build and intense, shadowed eyes. Draped in tattered soot-black and deep-crimson hooded robes cinched with knotted cord and bone-and-obsidian bat charms, they wear scuffed leather boots and wrist wraps. They grip a rough-hewn wooden spear tipped with a jagged dark-iron head.",
+      "pose": "Braced in a fierce three-quarter thrusting stance, driving the iron-tipped spear forward with both hands."
+    },
+    "clockwork-corpse": {
+      "visual": "A Medium undead clockwork construct combining a gaunt, weathered humanoid cadaver with tarnished brass gears, riveted copper plates, and glass vials of glowing green fluid. A heavy brass wind-up key juts from its hunched back, and exposed clockwork cogs whir within its patched torso. Its right forearm is replaced by a wicked serrated steel arm blade.",
+      "pose": "Stalking forward in a jerky three-quarter stride, the serrated metal arm blade raised to slash while its other clenched mechanical fist swings wide."
+    },
+    "clockwork-sentry": {
+      "visual": "A Large, towering Azlanti magitech clockwork construct built of burnished brass, dark steel plating, and intricate exposed gears. It possesses four heavily articulated mechanical arms fitted with pneumatic pistons and iron gauntlets, topped by a domed faceplate housing glowing blue arcane optics. Faint arcs of azure energy crackle along its shoulder vents and chest core.",
+      "pose": "Advancing in an imposing three-quarter enforcer's stance, two upper fists cocked for a pneumatic strike while its lower arms reach forward to seize."
+    },
+    "conductor": {
+      "visual": "A Medium velstrac fiend of tall, gaunt, eerie silhouette with ashen pallid skin and a dark, shadowed visage framed by a stitched iron-studded cowl. It wears a tattered obsidian-and-iron conductor's tailcoat draped with hooked black chains and barbed clasps. Long pale clawed fingers grip a jagged wrought-iron conductor's baton trailing faint wisps of dark shadow.",
+      "pose": "Floating slightly above the ground in a theatrical three-quarter conducting stance, sweeping the jagged iron baton aloft while its other clawed hand gestures dramatically."
+    },
+    "creeping-clot": {
+      "visual": "A Medium amphibious ooze resembling a glistening, lumpy mound of thick, dark-burgundy semi-solidified gel. Plates of hardened, rough crimson-brown carapace crust over its hunched dome like a natural armored shell, while slick, whip-like crimson tendrils slither from its base. A glossy sheen coats its pulsing, mineral-flecked surface.",
+      "pose": "Creeping forward in a low three-quarter lunge, armored crust angled ahead as several slick tendrils whip outward in a lashing arc."
+    },
+    "danva": {
+      "visual": "A Medium female ugothol aberration spy with a lithe, subtly elongated humanoid build and rubbery pale-gray skin. Her smooth, unsettlingly featureless face is split by three vertical gill-like slits where eyes and mouth should be, framed by a dark hooded spy's cloak over sleek leather garb. She carries a slender darkwood staff while her free hand ends in tapered gray claws.",
+      "pose": "Gliding in a stealthy three-quarter crouch, staff held diagonally at the ready as her clawed hand curls forward amidst faint shimmering illusion wisps."
+    },
+    "deg": {
+      "visual": "A Small male dero engineer with a wiry subterranean build, gray-blue skin, milky white eyes, and wild gray hair tucked beneath brass-lensed goggles. Wisps of dark shadow cling to his grease-stained leather apron and bandolier of pressurized greenish cytillesh-gas canisters. He wears a reinforced iron gauntlet on one hand and hefts a bulky magitech energy expulsor cannon bristling with glowing blue crystal coils.",
+      "pose": "Braced in a wide three-quarter firing stance, hefting the glowing crystal-coiled energy expulsor forward with a manic grin."
+    },
+    "dero-punk": {
+      "visual": "A Small, scrawny dero with a wiry hunched frame, pale gray-blue skin, milky white pupil-less eyes, and a spiky shock of tangled off-white hair. Clad in patched dark cavern rags, mismatched leather wraps, and a rope belt, the punk clutches a notched iron dagger. Faint bluish crystal dust clings to the frayed hems of its clothes.",
+      "pose": "Crouched in a scrappy three-quarter ambush stance, holding the notched dagger low and angled upward for a swift strike."
+    },
+    "dero-sentry": {
+      "visual": "A Small male dero sentry with a tough, wiry subterranean build, gray-blue skin, milky white eyes, and bristling pale gray hair. He wears riveted dark cavern leather armor, scarred bracers, and heavy boots, with weighted iron bolas looped at his waist. Across his shoulder rests a hefty iron-banded wooden greatclub.",
+      "pose": "Standing in a firm three-quarter sentry stance, gripping the heavy greatclub in both hands and pivoting as if to swing."
+    },
+    "desmohund": {
+      "visual": "A Small vampiric bat-hound with a sleek, muscular canine frame covered in dense charcoal-black fur. It combines a wolf's agile hindquarters with large notched bat ears, an upturned leaf-like nose, wickedly sharp fangs, and leathery dark wing membranes stretching from its forelegs to its flanks. Its eyes gleam with a fierce, nocturnal amber glint.",
+      "pose": "Leaping forward in a dynamic three-quarter glide-pounce, leathery foreleg wings flared wide and fanged jaws snapping open."
+    },
+    "erissa": {
+      "visual": "A Medium incorporeal poltergeist spirit taking the form of a translucent, smoky-white and pale-violet spectral woman. Her long ghostly hair billows weightlessly around a sorrowful, furious visage, and her tattered burial gown dissolves into wispy mist at the hem. Splintered shards of wood, iron keys, and jagged stone debris orbit her ethereal form.",
+      "pose": "Hovering in an agitated three-quarter stance, arms flung wide as telekinetic debris spirals violently around her."
+    },
+    "favored-thrall": {
+      "visual": "A Medium human thrall of lean, pale appearance with hollowed cheeks and dark-rimmed eyes gleaming with fanatical devotion. Dressed in fine but weathered burgundy-and-black aristocratic livery stitched with silver trim and a tattered shoulder cape, they wear supple leather gloves. In their hand is an ornate curved steel dagger.",
+      "pose": "Stepping protectively into a three-quarter defensive stance, dagger angled forward and free arm extended as if shielding a master."
+    },
+    "firitula": {
+      "visual": "A Medium medusa humanoid with an athletic, regal build, olive-tinted subtly scaled skin, and piercing golden-emerald eyes. A writhing crown of glossy dark-green venomous vipers coils and hisses in place of her hair. She wears sleek bronze-trimmed dark robes over supple leather bracers, wielding a carved composite shortbow with a shortsword sheathed at her hip.",
+      "pose": "Pivoting in a poised three-quarter archer's stance, drawing back a venom-tipped arrow while her serpentine locks rear forward."
+    },
+    "fogfisher": {
+      "visual": "A Large floating aberration shaped like a buoyant, ovoid bell of pulsing, translucent pale-gray gelatinous tissue shrouded in wisps of curling mist. Dozens of slender, spike-tipped tendrils dangle from its underside, surrounding a long, barbed bone-like harpoon hook coiled beneath its translucent core. Faint luminescent veins shimmer inside its pale dome.",
+      "pose": "Drifting in a dynamic three-quarter aerial swoop, its spike-tipped tendrils trailing behind as the barbed harpoon hook shoots forward."
+    },
+    "freileth": {
+      "visual": "A Medium undead vampire mastermind wizard of tall, aristocratic build with alabaster skin, glowing crimson eyes, sharp fangs, and swept-back midnight hair. Clad in a high-collared obsidian velvet arcane coat embroidered with silver sigils and crimson lining, they wear silver rings over elongated pale claws. Dark necrotic runes flicker softly around their fingers.",
+      "pose": "Standing in a commanding three-quarter spellcasting stance, one clawed hand raised to weave dark magic while the other sweeps their billowing coat back."
+    },
+    "fulthrethu": {
+      "visual": "A Large amphibious aberration resembling a sinister, wide-bodied manta ray with mottled slate-green hide draped in tangled kelp and wet flotsam. A dozen glowing orange eyes cluster across its flat, ridged brow above a crescent-shaped toothy maw on its underside. Behind it trails a long, muscular whip-like tail lined with pale gripping suckers.",
+      "pose": "Gliding in an undulating three-quarter lunge, pectoral fins flared wide and suckered tail coiling forward to strike."
+    },
+    "geff": {
+      "visual": "A Medium male dero surgeon of unusually tall, gaunt build with pale gray-blue skin, milky white eyes behind brass magnifying spectacles, and wild white hair. He wears a heavy, weathered rubberized leather surgical apron over dark cavern clothes, thick gloves, and a belt of glass vials. In his hands he carries a gleaming steel scalpel and a toothed metal bonesaw.",
+      "pose": "Leaning forward in a clinical, menacing three-quarter stance, holding the gleaming scalpel poised aloft and the bonesaw angled low."
+    },
+    "glormungost": {
+      "visual": "A Medium agender ugothol vampire alchemist with a gaunt, elongated pale-gray frame and an unsettlingly smooth shifting face pierced by crimson-glinting vertical slits and sharp fangs. They wear a tattered dark alchemist's coat strapped with leather bandoliers of glowing ruby glass flasks and stoppered vials. One clawed hand grips a curved iron sickle while the other holds a volatile crimson alchemical bomb.",
+      "pose": "Twisting in a dynamic three-quarter lobbing stance, cocking back the glowing crimson bomb to throw while keeping the sickle poised defensively."
+    },
+    "grusk-the-pusk": {
+      "visual": "A Small male pusk demon with a squat, hunched frame, awkward lanky limbs, and slack folds of mottled pale-olive skin hanging loosely from his wiry torso. His wide, sneering face features stubby dark horns, beady yellow eyes, and a jagged grin of sharp teeth. Gnarled hands and feet end in thick, hooked black claws.",
+      "pose": "Hunched in a feral three-quarter lunge, slashing forward with both clawed hands and jaws snapped wide."
+    },
+    "hiss-beetle": {
+      "visual": "A Small giant beetle measuring three feet long with a glossy, armored dark-mahogany and charcoal carapace. Six sturdy, jointed insect legs support its rounded body, while powerful serrated mandibles jut from its armored head. A pair of bioluminescent amber-gold organs glows brightly on the back of its abdomen.",
+      "pose": "Scuttling forward in a defensive three-quarter stance, mandibles spread wide and glowing abdominal organs angled upward."
+    },
+    "hurkum": {
+      "visual": "A Large male ogre boss standing ten feet tall with a massively muscled, hulking frame, mottled sallow-gray hide, and a scarred brow over gnarled lower tusks. He wears crudely riveted iron pauldrons, thick patchwork fur pelts, and heavy leather wraps, with a bundle of crude javelins strapped across his back. In his massive hands he grips a wickedly curved heavy iron ogre hook.",
+      "pose": "Striding forward in a thunderous three-quarter stance, swinging the heavy ogre hook wide while lifting one heavy boot as if to punt a foe."
+    },
+    "idebilor": {
+      "visual": "A Medium human vrykolakas vampire cleric of Zura with a gaunt, feral undead frame, weathered dark-gray skin, wild matted dark hair, and elongated claws. Yellowed fangs protrude from a snarling mouth beneath hollow, burning crimson eyes. They are draped in tattered crimson-and-black ecclesiastical rags adorned with Zura's fanged skull-and-rose iconography.",
+      "pose": "Crouched in a predatory three-quarter lunge, clawed hands raking forward and ragged vestments swirling behind."
+    },
+    "ilnaphrae": {
+      "visual": "A Medium elite vampire count of commanding, aristocratic stature with pale marble skin, piercing crimson eyes, and swept-back silver-streaked dark hair. Dressed in an ornate black-and-burgundy high-collared duelist's coat over fine silver-filigree armor and polished riding boots, they exude icy authority. They wield an engraved steel rapier in one hand and a compact repeating crossbow in the other.",
+      "pose": "Poised in an elegant three-quarter duelist's stance, leveling the repeating crossbow ahead while the rapier blade sweeps back in guard."
+    },
+    "inizkar": {
+      "visual": "A Medium female lizardfolk astronomer with a lithe, dignified reptilian build, iridescent teal-and-ochre scales, a subtle dorsal crest, and bright amber eyes. She wears deep-blue scholar's vestments embroidered with golden constellations, a leather sash holding a woven sling, and a brass astrolabe at her belt. She carries a carved wooden staff tipped with a golden celestial ring.",
+      "pose": "Standing in an alert three-quarter stance, holding her celestial-topped staff forward while her free clawed hand gestures toward an arc of faint starlight."
+    },
+    "kaba": {
+      "visual": "A Medium vampire count with a sleek, predatory aristocratic build, deathly pale skin, sharp fangs, and a severe dark coiffure. Clad in tailored obsidian-and-crimson noble attire with a high-collared billowing cloak and silver clasps, Kaba carries a finely balanced steel rapier. A sleek composite shortbow and quiver of dark-fletched arrows are slung over one shoulder.",
+      "pose": "Stepping forward in a fluid three-quarter lunge, extending the rapier in a precise thrust while their dark cloak billows dramatically."
+    },
+    "kalakaigh": {
+      "visual": "A Medium murder demon of lean, sinewy humanoid build with ash-gray skin laced with dark obsidian striations and sharp, angular musculature. Twin curved black horns sweep back from a snarling, skull-like fiendish visage with glowing crimson eyes. Clad only in ragged dark leather straps and a tattered obsidian loincloth, it wields twin curved steel kukris.",
+      "pose": "Darting forward in a lethal three-quarter crouching slash, twin kukris crossed in front as it surges into a strike."
+    },
+    "keeper-of-ancorato": {
+      "visual": "A Gargantuan incorporeal oceanic beast spirit manifesting as a colossal, luminous sea-green and deep-indigo ethereal leviathan. Combining the graceful majesty of a spectral cephalopod and a sea serpent, its translucent body glows with faint ancient runes and drifting motes of pale starlight. Long, flowing spectral tentacles trail ribbons of misty azure light.",
+      "pose": "Coiling upward in a sweeping three-quarter spectral arc, luminous tentacles unfurling outward in a protective yet formidable sweep."
+    },
+    "lesser-shadow-scamp": {
+      "visual": "A Small elemental shadow scamp with an impish, bat-like body of smoky obsidian and deep indigo, pointed ears, and glowing pale-violet eyes. Paper-thin, ragged shadowy wings sprout from its narrow back, and a curling tail trails dark wisps. A clinging cloud of swirling twilight gloom partially wraps its mischievous frame.",
+      "pose": "Flitting in a playful, darting three-quarter hover, wings snapped wide and fanged little jaws opened to exhale a puff of shadow."
+    },
+    "living-guard": {
+      "visual": "A Medium elite human palace guard of broad-shouldered, disciplined build clad in polished burnished-steel half-plate armor over a crimson-and-gold royal tabard. A plumed open-faced steel helm frames a resolute, vigilant face, and leather gauntlets grip a tall steel halberd. A composite shortbow and leather quiver are strapped neatly across the back.",
+      "pose": "Braced in a crisp three-quarter martial stance, halberd held diagonally across the body ready to parry or thrust."
+    },
+    "losko": {
+      "visual": "A Medium undead skeletal champion composed of weathered ivory bones held together by dark necrotic force, with cold pale-blue fire burning inside its hollow eye sockets. It wears battered, rusted dark-iron plate armor and a frayed cloak pinned at the shoulder with a tarnished silver badge. Bony gauntleted hands grip a heavy flanged steel warhammer.",
+      "pose": "Advancing in a relentless three-quarter battle stance, raising the heavy warhammer overhead for a crushing downward blow."
+    },
+    "miranette": {
+      "visual": "A Medium female succubus demon of supernaturally alluring, slender build with dusky-pale skin, sweeping curved obsidian horns, large dark leathery bat wings, and a sinuous barbed tail. She wears flowing crimson-and-black silk garments with filigree jewelry, her fingers tipped with sharp dark claws. A long, flowing crimson silk bladed scarf lined with gleaming steel edges coils around her shoulders and wrists.",
+      "pose": "Poised in a graceful, sinuous three-quarter stance, whipping one end of her bladed scarf outward in a lethal arc while her wings flare wide."
+    },
+    "morlock-thrall": {
+      "visual": "A Medium male morlock nosferatu thrall with a hunched, wiry subterranean build, pale chalky skin, large luminous white eyes, and sparse dark hair. Draped in ragged cavern hides, rusted chain links, and tattered cloth wraps, he bears a gaunt, feverish expression. He clutches a heavy, nicked steel falchion in his calloused hands.",
+      "pose": "Crouching in a desperate three-quarter forward lunge, swinging the heavy falchion in a wide cleaving arc."
+    },
+    "nalushae-meronis": {
+      "visual": "A Medium female human vampire sorcerer with a regal, menacing build, porcelain-pale skin, glowing ruby eyes, and cascading midnight-black hair. She wears sweeping obsidian-and-crimson silk robes accented with silver filigree and a high structured collar. One clawed hand grips a twisted darkwood arcane staff while faint dark-crimson sparks curl around her other hand.",
+      "pose": "Standing in an imperious three-quarter stance, leaning slightly back as she raises her clawed hand to unleash dark sorcery."
+    },
+    "netherworld-sprigjack": {
+      "visual": "A Tiny shadow-touched fey plant creature whose wicked little body is woven from blackened Netherworld brambles, pale thorny vines, and gnarled twigs. A shaggy cap of smoky-gray moss tops its head above glowing dim-amber eyes and a wide mouth formed by a canyon of splintered sticks. Sharp wooden splinters jut like claws from its spindly fingers.",
+      "pose": "Springing forward in a mischievous three-quarter leap, thorny arms outstretched and splintered maw stretched wide."
+    },
+    "netherworld-vampire-bat-swarm": {
+      "visual": "A Large churning swarm of dozens of shadow-touched vampire bats with sleek obsidian fur, tattered smoky-gray wing membranes, and pinprick glowing crimson eyes. Tiny needlelike fangs glint from their snarling upturned snouts as thin ribbons of dark gloom trail from their fluttering wings. The dense aerial mass twists together into a single predatory cloud.",
+      "pose": "Swooping downward in a dynamic three-quarter spiraling dive, dozens of dark wings beating in unison."
+    },
+    "nizca-iricol": {
+      "visual": "A Medium nonbinary ancient Azlanti human strigoi cleric of Nin, tall and commanding with pale, shadow-veined skin, luminous violet-silver eyes, and archaic features framed by dark flowing hair and a weathered golden circlet. They wear ancient obsidian-and-indigo ceremonial robes over ornate dark bronze-filigree armor, with living tendrils of Netherworld shadow curling from their mantle. One hand grips an ornate ebony-and-gold sword cane while the other extends elongated shadowy claws.",
+      "pose": "Hovering slightly in a sovereign three-quarter stance, sword cane angled forward and shadow tendrils fanning outward like dark wings."
+    },
+    "ogenni": {
+      "visual": "A Large ogre boss standing ten feet tall with a massive, heavily muscled frame, scarred putty-colored hide, braided dark hair, and a broad snarling jaw with jutting lower tusks. Clad in scavenged iron shoulder plates, studded leather belts, and coarse beast pelts, Ogenni carries bundled javelins across the back. Heavy calloused fists grip an oversized curved iron ogre hook.",
+      "pose": "Planted in a dominant three-quarter brawling stance, hoisting the iron ogre hook across the shoulders while barking a fierce command."
+    },
+    "okoa": {
+      "visual": "A Medium female strix strigoi vampire with a lithe, shadowy avian-humanoid build, soot-black skin, pointed ears, and glowing pale-amber eyes. Massive ragged dark-feathered wings sprout from her back, shedding faint wisps of Netherworld gloom over her sleek dark leather scouting armor. She wields a curved wooden shortbow, her fingers tipped with sharp dark claws.",
+      "pose": "Banking in a swift three-quarter aerial strafe, wings swept back and shortbow drawn taut toward a target below."
+    },
+    "onak": {
+      "visual": "A Small agender elite dero strangler with a wiry, agile subterranean frame, pale gray-blue skin, milky white eyes, and a wild halo of gray hair. Outfitted in dark buckled leather armor with glowing blue bottled-lightning vials strapped to the belt, Onak also carries a compact hand crossbow at the hip. Both hands grip a wicked, rattling iron spiked chain.",
+      "pose": "Whirling in a taut three-quarter stance, snapping the iron spiked chain outward in a sweeping ensnaring loop."
+    },
+    "romi-bracken": {
+      "visual": "A Medium male human werebat cult leader in hybrid form, possessing a lean, sharp-featured frame with notched pointed bat ears, short dark fur along the jaw, and leathery dark wings folded behind his shoulders. He wears scavenged, patched dark leather armor beneath a ragged crimson-trimmed cloak. In his main hand he wields a jagged dark-steel curved blade, paired with a wicked offhand dagger.",
+      "pose": "Darting forward in a nimble three-quarter skirmishing lunge, wings flared for balance as both blades slice ahead."
+    },
+    "rukh": {
+      "visual": "A Medium male strix strigoi vampire of broad-shouldered, ominous stature with charcoal-pale skin, pointed ears, and glowing crimson eyes beneath a dark cowl. Expansive tattered midnight-black feathered wings spread from his back, wreathed in curling tendrils of living shadow. Draped in layered obsidian robes with silver clasps, he bares elongated shadow-sheathed claws.",
+      "pose": "Descending in a menacing three-quarter glide, tattered wings sweeping wide and clawed hands reaching forward through swirling dark mist."
+    },
+    "shadow-tainted-pachycephalosaurus": {
+      "visual": "A Large bipedal dinosaur fifteen feet long with muscular hind legs, a thick balancing tail, and mottled charcoal-and-slate reptilian scales streaked with eerie wisps of dark shadow. Its broad, compact neck supports a heavy dome-shaped bony skull ringed with blunt horns and ridges. Its dark eyes glint with an unnatural shadowy haze.",
+      "pose": "Charging forward in a thunderous three-quarter headbutt stance, armored dome lowered and heavy tail extended straight behind."
+    },
+    "shankfingers": {
+      "visual": "A Small elite redcap fey standing three feet tall with a hunched, wiry wizened frame, pointed ears, crooked yellow teeth, and tangled white hair and beard. A deep-crimson pointed woolen cap sits atop his head, paired with tattered dark leather garb, spiked iron gauntlets, and heavy clanking iron-shod boots. He hefts an oversized, wickedly gleaming steel halberd.",
+      "pose": "Sprinting forward in a manic three-quarter charge, heavy iron boots stomping and oversized halberd swung back for a vicious cleave."
+    },
+    "strigoi-progenitor": {
+      "visual": "A Medium ancient strigoi vampire sovereign of towering, regal yet terrifying presence with chalk-pale aristocratic features and hollow eyes burning with deep crimson light. Clad in archaic dark-silver filigree armor and tattered obsidian vestments, its entire form is swathed in billowing ribbons of living Netherworld shadow. Long, pale fingers end in razor-sharp shadow-wreathed claws.",
+      "pose": "Rising in a majestic three-quarter levitating stance, arms spread wide as tendrils of dark shadow surge outward from its cloak."
+    },
+    "strigoi-servant": {
+      "visual": "A Medium strigoi vampire servant with a lean, predatory frame, ashen pale skin laced with faint dark veins, sharp fangs, and glowing dim-red eyes. Clad in dark fitted leather-and-mail armor draped with a tattered shadowy mantle, the servant carries a dark-steel longsword at the ready. A sleek shortbow and quiver of black-fletched arrows are slung across the back.",
+      "pose": "Crouched in a swift three-quarter stalking stance, longsword angled low and clawed off-hand poised to strike."
+    },
+    "tokainen": {
+      "visual": "A Medium conflicted dhampir priest of tall, gaunt build with pale alabaster skin, subtle fangs, dark shadowed eyes, and windblown black hair. He wears weathered dark-crimson and slate priestly vestments scarred with glowing ember-like cataclysm runes and iron prayer beads. In his hands he wields a heavy chained iron meteor hammer.",
+      "pose": "Pivoting in a dynamic three-quarter martial stance, whirling the chained iron meteor hammer in a wide sweeping arc."
+    },
+    "tokainen-s-chosen": {
+      "visual": "A Medium human fanatic warrior of athletic, hardened build wearing dark iron-studded leather armor over a charcoal tunic emblazoned with a glowing ember-orange cataclysm sigil on the chest. Scarred forearms and leather bracers grip a long, curved-blade steel guisarme, while weighted iron bolas hang from a sturdy belt. Their face is set in grim, unwavering resolve.",
+      "pose": "Braced in a forward three-quarter polearm stance, angling the hooked guisarme blade to trip and strike."
+    },
+    "tormonshild": {
+      "visual": "A Tiny storm-born amphibious aberration resembling a two-foot-long frog with six spindly webbed legs and slick skin the color of a dark storm cloud. Its bulging pale eyes sit above an absurdly oversized gaping maw lined with tiny needlelike teeth. Glistening beads of rainwater and faint static sheen cling to its damp hide.",
+      "pose": "Springing forward in a wide three-quarter leap, all six webbed legs splayed and oversized mouth snapping wide."
+    },
+    "tormonshild-swarm": {
+      "visual": "A Large wriggling swarm of dozens of tiny, six-legged storm-gray frog-like aberrations with slick rain-sheened hides and oversized gaping jaws. Pale bulging eyes and splashing droplets of translucent mist punctuate the surging cluster of storm-born pests. The creatures tumble over one another in a frantic, ravenous tide.",
+      "pose": "Surging forward in a chaotic three-quarter leaping wave, dozens of tiny six-legged amphibians bounding outward."
+    },
+    "tormonwird": {
+      "visual": "A Medium storm-born amphibious aberration the size of a large dog, featuring a squat, muscular six-legged toad-like body with mottled storm-cloud blue-gray skin. An inflated, translucent vocal throat sac pulses with watery energy beneath its cavernously wide toothy maw, framed by bulging golden eyes. Glossy moisture and faint swirling mist cling to its ridged back.",
+      "pose": "Crouched in a heavy three-quarter pouncing stance, throat sac puffed wide and massive jaws parted mid-croak."
+    },
+    "vampire-nettle": {
+      "visual": "A Small carnivorous plant formed from a tightly coiled mound of dark-green thorny vines and narrow, serrated triangular leaves. A single three-foot-tall central stalk rises from the tangled mass, crowned by a drooping, bell-shaped blossom whose pale white petals are richly tipped in deep crimson. Slender root-like tendrils curl along its base.",
+      "pose": "Swaying forward in a sinuous three-quarter strike, thorny vines lashing outward while the crimson-tipped blossom nods ominously."
+    },
+    "vampire-servant": {
+      "visual": "A Medium undead vampire servitor of lithe, hollow-cheeked build with deathly pale skin, sharp fangs, and piercing crimson eyes. Dressed in practical dark-gray and black hooded infiltration garb, soft leather boots, and fingerless wraps, they move with quiet menace. Pale, elongated claws flex from both hands.",
+      "pose": "Prowling forward in a low three-quarter stalking crouch, claws raised and head tilted with predatory focus."
+    },
+    "vampire-servitor": {
+      "visual": "A Medium undead vampire servitor archer with a lean, athletic frame, pale marble skin, swept dark hair, sharp fangs, and glowing red eyes. Clad in dark fitted leather armor, a tattered midnight cloak, and a hip quiver of black-fletched arrows, they carry a tall composite longbow. Sharp pale claws tip their bow-drawing fingers.",
+      "pose": "Standing in a taut three-quarter archer's stance, drawing the composite longbow to full tension while stepping lightly on the balls of the feet."
+    },
+    "vikandian": {
+      "visual": "A Medium male human nosferatu swashbuckler of gaunt, ancient undead appearance with sunken pallid skin, a hairless angular brow, elongated pointed ears, and needlelike fangs. He wears faded, tattered aristocratic burgundy-and-black velvet finery with frayed lace cuffs, a plumed Cavalier hat, and polished buckled boots. In his clawed hand he flourishes an ornate silver-hilted sword cane.",
+      "pose": "Lunging in a flamboyant three-quarter fencer's stance, sword cane extended in a swift riposte while his free clawed hand sweeps wide for panache."
+    },
+    "vinn-karskell": {
+      "visual": "A Medium male human monk of compact, sinewy martial build with weathered tan skin, focused dark eyes, and a closely cropped beard. Dressed in simple wrapped charcoal-and-ochre monastic trousers, a frayed waist sash, and bare forearms bound tightly in linen cloth wraps, he carries no weapons. Calloused hands are shaped into fierce, taut wolf-claw strikes.",
+      "pose": "Crouched low in a fierce three-quarter wolf-stance lunge, one wrapped arm striking forward while the other guards his torso."
+    },
+    "viper-bat": {
+      "visual": "A Huge Darklands beast combining a colossal, coiled serpentine body with a fanged bat-like head and expansive leathery bat wings. Its naturally pale fur is matted nearly jet-black by a slick, glistening coat of dark oily sheen, while its eyes glow bright crimson. Glistening venom beads along its sharp fangs and flared wingtips.",
+      "pose": "Coiling upward in a towering three-quarter aerial strike, huge leathery wings spread wide and fanged bat-head lunging forward."
+    },
+    "vool": {
+      "visual": "A Medium male morlock rogue with a wiry, hunched subterranean build, pale chalky skin, large luminous white eyes, and patchy tangled hair. Clad in patched dark leather armor and a scavenger's belt hung with tinkered metal scraps and pouches, he moves with nervous agility. In his hands he grips an improvised wooden stake mounted onto a sturdy pick handle.",
+      "pose": "Springing in a nimble three-quarter leaping stance, wooden stake pick cocked back to drive downward."
+    },
+    "vye": {
+      "visual": "A Small elite dero necromancer of wiry subterranean build with gray-blue skin, milky white eyes, and wild silver-white hair. Draped in ragged obsidian-and-bone necromantic robes trimmed with pale crystal charms and silver clasps, she carries a skull-headed iron light mace. Wisps of cold, pale-green necrotic mist curl around her free hand.",
+      "pose": "Standing in a commanding three-quarter spellcasting stance, raising her glowing necrotic hand while gripping the light mace low."
+    },
+    "web-grub": {
+      "visual": "A Medium giant maggot variant shaped like a plump, segmented, pale cream-colored larva the size of a human child. Sparse stiff dark hairs bristle along its fleshy rings, leading to a dark chitinous head capsule fitted with snapping serrated mandibles. Glistening strands of sticky white silk trail from its mouthparts.",
+      "pose": "Rearing its front segments upward in a three-quarter lunge, serrated mandibles spread wide as a strand of sticky web shoots forward."
+    },
+    "werebat-warrior": {
+      "visual": "A Medium human werebat warrior of muscular, feral hybrid build covered in dark brownish-gray fur, with large notched bat ears, a fanged snout, and leathery dark wings spread from the back. Clad in battered dark leather armor, studded bracers, and a harness holding wooden javelins, the warrior wields a slender steel rapier. Sharp claws tip the bare toes and off-hand.",
+      "pose": "Lunging in a fierce three-quarter combat stance, thrusting the rapier ahead while its leathery wings thrash wide behind."
+    },
+    "xarbaene": {
+      "visual": "A Medium elite vampire count of imperious, sharply dressed aristocratic build with pale ivory skin, glowing crimson eyes, and long braided dark hair. Wearing an embroidered obsidian-and-silver courtier's coat with a high structured collar, crimson waist sash, and dark leather gloves, Xarbaene radiates lethal grace. They wield a gilded steel rapier in one hand and a finely crafted repeating crossbow in the other.",
+      "pose": "Advancing in a poised three-quarter noble combat stance, aiming the repeating crossbow forward while angling the gilded rapier ready to parry."
+    },
+    "yobnobby": {
+      "visual": "A Tiny female jinkin gremlin inventor standing a foot tall with a scrawny pale-gray fey body, oversized batlike ears, glowing yellow eyes, and a mischievous toothy grin. She wears cobbled-together miniature brass-and-scrap-iron clockwork armor complete with tiny steaming vents and copper rivets. Oversized, articulated bladed tekko-kagi claws are strapped fiercely to her forearms.",
+      "pose": "Darting forward in an energetic three-quarter slash, extending her bladed tekko-kagi claws wide as tiny sparks puff from her armor."
+    },
+    "zer": {
+      "visual": "A Small dero reckless scientist with a manic, wiry subterranean build, pale gray-blue skin, milky white eyes behind cracked brass goggles, and wild electrocuted white hair. Clad in a scorched leather laboratory coat crammed with bubbling emerald and amber vials, Zer carries a curved steel sickle in one hand. The other hand holds a glowing, smoking glass alchemical grenade.",
+      "pose": "Leaning forward in a wild three-quarter throwing stance, cocking back the glowing alchemical grenade with an unhinged grin."
+    },
+    "zovi": {
+      "visual": "A Small female dero inventor with a keen-eyed, wiry subterranean frame, pale gray-blue skin, milky white eyes, and tied-back silver-gray hair. She wears a reinforced dark leather-and-brass artificer's harness fitted with a steaming magitech propulsion pack strapped to her back. On her forearm and hands she operates an intricate mechanized battle-grapple launcher with jagged iron claws and coiled steel cable.",
+      "pose": "Boosting forward in a dynamic three-quarter stance, propulsion pack flaring lightly as she aims her mechanized battle-grapple launcher ahead."
+    }
   }
 }
