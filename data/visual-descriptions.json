@@ -6024,5 +6024,675 @@
       "pose": "Three-quarter full-body surging swarm rushing forward in a dense, tumbling wave of claws and tentacles.",
       "swarm": true
     }
+  },
+  "pf2e.revenge-of-the-runelords-bestiary": {
+    "abysium-sentinel": {
+      "name": "Abysium Sentinel",
+      "visual": "A Small Thassilonian construct sculpted from dull blue-green abysium skymetal in the form of an ornate carved skull, with articulated metallic clawed legs tucked beneath its jaw. Eerie emerald-green luminescence glows from its hollow eye sockets, etched rune seams, and parted metallic teeth.",
+      "pose": "Three-quarter full-body hovering stance angled forward, clawed skymetal legs splayed and emerald energy gathering in its mouth.",
+      "swarm": false
+    },
+    "adamantine-sentinel": {
+      "name": "Adamantine Sentinel",
+      "visual": "A Small Thassilonian construct forged from dark, burnished adamantine in the shape of a fierce canine skull etched with fine silver constellation patterns across its brow and snout. Articulated dark metal claws fold beneath its jaw while pale blue electrical sparks crackle across its engraved star-lines and eye sockets.",
+      "pose": "Three-quarter full-body airborne lunge tilting forward, metallic claws extended and electric arcs snapping around its skull.",
+      "swarm": false
+    },
+    "aethusa": {
+      "name": "Aethusa",
+      "visual": "A Medium Thassilonian human mage clad in layered deep indigo and gold-trimmed scholar's robes embroidered with geometric seven-pointed arcane runes. She carries a slender, rune-etched ceremonial dagger at her hip, with luminous golden runic sigils orbiting her open palms and framing her determined face.",
+      "pose": "Three-quarter full-body spellcasting stance stepped forward, one hand drawing her dagger while the other weaves glowing golden runes.",
+      "swarm": false
+    },
+    "ancient-one": {
+      "name": "Ancient One",
+      "visual": "A Large towering, faceless cosmic aberration shrouded in voluminous, tattered robes of weathered silver-gray and void-black cloth that drift as if suspended in stillness. Beneath its deep empty hood, pale elongated limbs ending in dark wretched claws emerge from frayed sleeves, surrounded by faint shimmering distortions of frozen time.",
+      "pose": "Three-quarter full-body levitating stance gliding forward, tattered sleeves billowing and dark clawed hands raised to unleash temporal rays.",
+      "swarm": false
+    },
+    "ancient-one-the-ashen-man-s-anger": {
+      "name": "Ancient One (The Ashen Man's Anger)",
+      "visual": "A Large towering, faceless temporal aberration cloaked in scorched, tattered robes of ash-gray and smoldering charcoal fabric fringed with drifting cinders. One elongated dark-clawed hand reaches forward while the other grips a jagged, translucent blade of fractured golden-violet temporal energy humming with destructive arcs.",
+      "pose": "Three-quarter full-body hovering combat stance surging forward, jagged temporal blade swept back to strike and clawed off-hand outstretched.",
+      "swarm": false
+    },
+    "animate-nightmare-disaster": {
+      "name": "Animate Nightmare (Disaster)",
+      "visual": "A Large swirling incorporeal phantasm of ash-choked storm clouds, cracked obsidian shards, and flickering volcanic embers coalesced into a looming, jagged silhouette. Writhing tendrils of dark smoke and splintered phantom stone lash outward from its hollow, ember-lit visage.",
+      "pose": "Three-quarter full-body surging aerial stance leaning forward, smoky tendrils whipping outward and ember-lit fragments swirling.",
+      "swarm": false
+    },
+    "animate-nightmare-disorder": {
+      "name": "Animate Nightmare (Disorder)",
+      "visual": "A Large shifting incorporeal apparition composed of tangled, mismatched violet-gray dream mist, fractured geometric shards, and spiraling ribbons of chaotic shadow. Asymmetric, multi-jointed spectral tendrils whip wildly from its flickering, ever-changing featureless form.",
+      "pose": "Three-quarter full-body hovering twist lunging forward, erratic spectral tendrils lashing in jagged overlapping arcs.",
+      "swarm": false
+    },
+    "animate-nightmare-famine": {
+      "name": "Animate Nightmare (Famine)",
+      "visual": "A Large gaunt, skeletal incorporeal wraith woven from parched ochre dust, desiccated brown husks, and hollow pale-gray vapor. Sunken glowing amber eyes peer from a starved, elongated spectral skull as wispy, grasping tendrils of withered mist curl outward.",
+      "pose": "Three-quarter full-body hunched levitating glide reaching forward, desiccated spectral tendrils grasping hungrily through swirling dust.",
+      "swarm": false
+    },
+    "animate-nightmare-plague": {
+      "name": "Animate Nightmare (Plague)",
+      "visual": "A Large billowing incorporeal specter formed of sickly chartreuse mist, dark violet miasma, and swirling clouds of phantom spore-motes. Tattered shroud-like folds of toxic vapor drift around its hollow, glowing yellow-green eyes as writhing misty tendrils reach forward.",
+      "pose": "Three-quarter full-body drifting aerial stance sweeping forward, toxic vapor tendrils coiled outward to strike.",
+      "swarm": false
+    },
+    "areelu-vorlesh": {
+      "name": "Areelu Vorlesh",
+      "visual": "A Medium stately cambion woman with swept-back curved obsidian horns, dark leathery bat-like wings, and intense crimson eyes, draped in high-collared midnight-black and deep burgundy arcane robes trimmed with silver filigree. Dark clawed hands grip a gleaming astral-etched dagger while faint spectral locust-motes and abyssal runes shimmer around her shoulders.",
+      "pose": "Three-quarter full-body hovering stance with dark wings flared wide, astral dagger poised low and clawed off-hand conjuring arcane energy.",
+      "swarm": false
+    },
+    "baolen": {
+      "name": "Baolen",
+      "visual": "A Gargantuan ancient squid-like leviathan with a mottled slate-blue and deep indigo ridged mantle, piercing golden-amber eyes, and a massive hooked chitinous beak. Ten immense, muscular sucker-lined tentacles and arms—adorned with tarnished bronze rings and barnacle-encrusted ancient relics—coil outward around swirling ribbons of shimmering violet ink.",
+      "pose": "Three-quarter full-body surging aquatic crouch, ridged mantle angled forward and massive tentacles whipping wide around its snapping beak.",
+      "swarm": false
+    },
+    "belimarius": {
+      "name": "Belimarius",
+      "visual": "A Medium regal Thassilonian human woman with sharp features, dark braided hair crowned by an angular emerald-and-gold diadem, wearing voluminous jade-green and obsidian layered robes stitched with glowing abjuration runes. She wields an ornate Thassilonian halberd crackling with emerald arcane light, with crystalline runic shards orbiting her shoulders.",
+      "pose": "Three-quarter full-body hovering imperial stance angled forward, glowing halberd held diagonally across her frame and free hand raised in command.",
+      "swarm": false
+    },
+    "bittersweet-sister": {
+      "name": "Bittersweet Sister",
+      "visual": "A Medium lean, eerie moon hag with silvery-blue skin, tangled white hair cascading like mist, and luminous pale crescent eyes set in a sharp, smiling visage. Draped in tattered nocturnal indigo and silver-threaded layered shawls, she displays elongated dark talons gleaming with cold lunar light.",
+      "pose": "Three-quarter full-body prowling stride leaning forward, clawed hands curved outward and pale lunar shimmer trailing from her fingers.",
+      "swarm": false
+    },
+    "clockwork-whale": {
+      "name": "Clockwork Whale",
+      "visual": "A Gargantuan mechanical leviathan shaped like a fusion of a toothed whale and a sleek shark, armored in riveted sea-weathered bronze and brass hull plates with exposed spinning clockwork gears along its flanks. Its cavernous hinged jaws span nearly a third of its body, lined with interlocking serrated steel gear-teeth and flanked by glowing crystal sensory arrays.",
+      "pose": "Three-quarter full-body surging swimming arc banking forward, massive geared jaws gaping wide and articulated bronze tail fin sweeping.",
+      "swarm": false
+    },
+    "commander-yrasthura": {
+      "name": "Commander Yrasthura",
+      "visual": "A Gargantuan towering female rune giant with slate-charcoal skin covered in glowing crimson Thassilonian sigils, clad in heavy blackened steel warplate and a jagged iron war-crown. She grips a colossal rune-etched greatsword in one massive hand and a towering bronze-tipped longspear in the other.",
+      "pose": "Three-quarter full-body commanding martial stride planted wide, greatsword raised high to cleave and longspear braced forward.",
+      "swarm": false
+    },
+    "czaresia": {
+      "name": "Czaresia",
+      "visual": "A Gargantuan towering female rune giant with dark charcoal skin inscribed from brow to forearm with incandescent red Thassilonian runes, dressed in layered spiked iron armor and heavy dark pelts. She wields a massive flanged war-mace of blackened bronze etched with glowing runic bands.",
+      "pose": "Three-quarter full-body advancing battle stance, shoulders squared and heavy runic mace swung back for a crushing overhead strike.",
+      "swarm": false
+    },
+    "dream-aethusa": {
+      "name": "Dream Aethusa",
+      "visual": "A Medium ethereal Thassilonian human wizard clad in flowing translucent robes of starlit indigo, pearl-white, and gold woven with luminous dream-mist. She carries an ornate gilded bec de corbin polearm crowned by a floating three-pointed star of radiant silver-gold light.",
+      "pose": "Three-quarter full-body levitating stance swept gracefully forward, gilded polearm leveled and radiant starlight orbiting her raised hand.",
+      "swarm": false
+    },
+    "elder-shantak": {
+      "name": "Elder Shantak",
+      "visual": "A Large elephant-sized cosmic beast with an elongated, scaly horse-like head, jagged toothy jaws, and sleek iridescent blue-black reptilian scales coated in a translucent astral sheen. Immense, leathery bat-like wings and long talon-tipped forelimbs span outward from its lean, muscular frame.",
+      "pose": "Three-quarter full-body swooping aerial dive, massive bat-like wings flared wide, scaly jaws snapping, and taloned forelimbs reaching forward.",
+      "swarm": false
+    },
+    "elemental-tsunami": {
+      "name": "Elemental Tsunami",
+      "visual": "A Huge cresting colossus of churning, deep-ocean sapphire water crowned with frothing white sea-foam and streaked with swirling ribbons of dark iridescent violet ink. Massive surging wave-arms and a looming aquatic visage of rushing currents rise from its turbulent watery base.",
+      "pose": "Three-quarter full-body crashing surge rearing forward, foaming wave-fists drawn back to slam down in a sweeping arc.",
+      "swarm": false
+    },
+    "erzgeist": {
+      "name": "Erzgeist",
+      "visual": "A Medium ghostly, semitransparent bat-like spirit whose spectral body bristles with crystalline growths and jagged phantasmal rock shards veined with gleaming gold ore. Glittering ruby-red eyes and fangs of solid gold gleam between expansive wings formed of drifting pale-gold smoke, ending in gilded spectral claws.",
+      "pose": "Three-quarter full-body swooping aerial stance, smoky gold wings spread wide and gilded clawed hands slashing forward.",
+      "swarm": false
+    },
+    "goldgorger": {
+      "name": "Goldgorger",
+      "visual": "A Medium hulking, four-limbed metal elemental with a dense, hunched torso of layered raw gold, iron, and hammered bronze plates crusted with flaky orange rust. Heavy clawed forelimbs and massive interlocking adamantine jaws glow faintly with molten slag between jagged metallic teeth.",
+      "pose": "Three-quarter full-body crouched lunge leaning forward, rusted metallic claws braced wide and adamantine jaws snapping open.",
+      "swarm": false
+    },
+    "insatiable-bore-worm-swarm": {
+      "name": "Insatiable Bore Worm Swarm",
+      "visual": "A Large roiling, undulating carpet of thousands of finger-length segmented pale-ochre and mottled-gray subterranean worms coated in glistening amber-green corrosive slime. Countless circular, needle-toothed maws writhe together in a dense, swarming mass crawling over one another.",
+      "pose": "Three-quarter full-body surging swarm wave cresting forward, thousands of segmented worms coiling and lunging in unison.",
+      "swarm": true
+    },
+    "jandelay-tolokand": {
+      "name": "Jandelay Tolokand",
+      "visual": "A Large towering, faceless humanoid aberration with cracked basalt-gray skin and a hollow, furnace-like chest glowing with dull orange embers and venting plumes of dark ash-smoke. Heavy, geometric rune-patterned soles anchor its gaunt striding legs while long soot-stained hands trail wisps of noxious gray haze.",
+      "pose": "Three-quarter full-body inexorable striding stance marching forward, smoldering chest thrust out and heavy soot-stained arms swinging.",
+      "swarm": false
+    },
+    "javownir": {
+      "name": "Javownir",
+      "visual": "A Large gaunt, elongated dreamland aberration shrouded in voluminous, patchwork robes stitched from iridescent dream-fabric, shimmering starlit silk, and shifting translucent veils. Slender, multi-jointed pale hands wield an oversized gleaming silver sewing needle trailing luminous violet threads.",
+      "pose": "Three-quarter full-body hovering lunge angled forward, billowing patchwork robes trailing and giant silver needle thrust out to stitch.",
+      "swarm": false
+    },
+    "knight-of-malice": {
+      "name": "Knight of Malice",
+      "visual": "A Medium sinewy, pale-gray winged sinspawn with a split, lower-jawed fanged mouth, glowing emerald eyes, and tattered leathery bat-like wings sprouting from its hunched back. Clad in jagged dark-iron breastplate and spiked greaves etched with envy runes, it grips an ornate steel halberd with wickedly clawed hands.",
+      "pose": "Three-quarter full-body swooping martial stance, leathery wings flared wide and rune-etched halberd thrust forward for a sweeping strike.",
+      "swarm": false
+    },
+    "kraken-caller": {
+      "name": "Kraken Caller",
+      "visual": "A Medium amphibious fish-like humanoid with sleek iridescent teal-blue scales, spiny dorsal fins along its skull and forearms, wide webbed claws, and sharp needle-toothed jaws. Wearing coral-studded kelp wrappings and bone-and-shell charms, it carries a barbed bronze trident draped in dried sea-tendrils.",
+      "pose": "Three-quarter full-body predatory combat stance stepped forward, barbed bronze trident leveled to thrust and clawed off-hand poised.",
+      "swarm": false
+    },
+    "liralarue": {
+      "name": "Liralarue",
+      "visual": "A Medium graceful, dream-touched human warrior-mystic wrapped in billowy layers of shimmering silver-lavender and midnight-blue silk that dissolve at the hems into luminous mist. She wields a long, curved steel naginata etched with swirling crescent motifs, with faint pearlescent dream-ribbons trailing behind her.",
+      "pose": "Three-quarter full-body airborne martial stance gliding forward, curved naginata swept in a wide defensive arc as luminous silk trails.",
+      "swarm": false
+    },
+    "lograsi": {
+      "name": "Lograsi",
+      "visual": "A Medium broad-shouldered human general clad in tailored charcoal-and-silver lamellar armor beneath a high-collared dark military cloak with braided crimson epaulettes. Twin translucent wings of swirling black shadow unfurl behind his shoulders as he wields a slender steel rapier wreathed in dark violet energy.",
+      "pose": "Three-quarter full-body duelist's lunge stepped forward, shadow wings fanned wide, glowing rapier extended in a sharp thrust and cloak sweeping.",
+      "swarm": false
+    },
+    "lythazossa": {
+      "name": "Lythazossa",
+      "visual": "A Gargantuan serpentine spectral linnorm composed of translucent pale-jade and ghostly ash-blue ectoplasm, with a horned draconic skull, jagged spectral fangs, and two powerful clawed forelimbs. Its immensely long, wingless body coils into a trailing ghostly tail wreathed in pale funeral flames and swirling necrotic mist.",
+      "pose": "Three-quarter full-body coiled aerial S-curve surging forward, spectral jaws snapping wide, clawed forelimbs striking, and long ghostly tail lashing.",
+      "swarm": false
+    },
+    "maddenmist": {
+      "name": "Maddenmist",
+      "visual": "A Medium imposing amphibious fish-like humanoid with deep abyssal-blue scales, flared crimson-tipped dorsal crests, and predatory fanged jaws. Draped in layered salt-crusted ceremonial robes adorned with abyssal shells and tarnished brass rings, he wields a gnarled driftwood-and-coral staff topped with a glowing sea-glass orb.",
+      "pose": "Three-quarter full-body commanding stance leaning forward, coral staff raised high to channel arcane tides and clawed hand extended.",
+      "swarm": false
+    },
+    "maze-weaver": {
+      "name": "Maze-Weaver",
+      "visual": "A Huge bloated, monstrous arachnid with mottled violet-black chitin, a cluster of gleaming crimson eyes above venomous fangs, and nine asymmetric, barbed spiny legs. Several forelegs clutch a heavy spiked war flail and coiled silver-gray bolas woven from hardened, metallic-sheen dream-silk.",
+      "pose": "Three-quarter full-body rearing arachnid stance braced on barbed legs, swinging its silk-woven war flail forward while readying web bolas.",
+      "swarm": false
+    },
+    "peacock-phoenix": {
+      "name": "Peacock Phoenix",
+      "visual": "A Gargantuan radiant, incorporeal avian spirit shaped like an immense phoenix with the sweeping, eye-spotted tail plumes of a royal peacock, woven entirely from blazing turquoise, emerald, and golden arcane fire. Shimmering prismatic feathers flare around its crested golden-flame head and outstretched luminous wings.",
+      "pose": "Three-quarter full-body soaring aerial display, immense fiery wings spread wide and iridescent eye-spotted tail plumes fanning brilliantly behind.",
+      "swarm": false
+    },
+    "phantom-of-desire": {
+      "name": "Phantom of Desire",
+      "visual": "A Medium shifting, uncanny humanoid apparition formed from shimmering mirage-like gold and crimson mist, with an idealized yet eerily hollow porcelain mask-like face. Translucent silk-like garments flicker and warp around its hovering silhouette as elongated, razor-tipped illusory fingers trail sparkling psychic wisps.",
+      "pose": "Three-quarter full-body floating glide beckoning forward, shimmering robes rippling and elongated illusory claws reaching out.",
+      "swarm": false
+    },
+    "quoroc": {
+      "name": "Quoroc",
+      "visual": "A Large warped, asymmetrical giant octopus with a bulbous, ridged violet-gray mantle studded with bony chitinous spurs and mismatched luminous yellow eyes. Eight thick, muscular sucker-lined tentacles—several twisted with jagged hooked ridges—curl around its heavy dark chitinous beak.",
+      "pose": "Three-quarter full-body coiled forward lunge, ridged mantle pitched low and spiked tentacles whipping outward to ensnare.",
+      "swarm": false
+    },
+    "ravenous-crypt": {
+      "name": "Ravenous Crypt",
+      "visual": "A Huge animated stone mausoleum of weathered gray granite and mossy marble, featuring a carved pediment bearing a scowling dwarven elder's visage and massive iron-bound double doors that gape like jagged jaws. Four thick, pillar-like stone legs support its heavy rectangular vault body.",
+      "pose": "Three-quarter full-body lumbering charge stomping forward on stone pillar-legs, iron-bound vault doors flung wide like snapping jaws.",
+      "swarm": false
+    },
+    "risen-runelord-envy": {
+      "name": "Risen Runelord (Envy)",
+      "visual": "A Medium regal, dream-forged Thassilonian sovereign clad in ornate emerald-green and obsidian layered robes embroidered with glowing silver envy runes and a high angular collar. Eyes gleaming with translucent dream-light, the figure manifests a shimmering, rune-etched crystalline halberd crackling with emerald abjuration arcs.",
+      "pose": "Three-quarter full-body commanding stance stepped forward, crystalline halberd planted diagonally and free hand raised channeling emerald sigils.",
+      "swarm": false
+    },
+    "risen-runelord-gluttony": {
+      "name": "Risen Runelord (Gluttony)",
+      "visual": "A Medium imposing, dream-forged Thassilonian sovereign draped in tattered, opulent plum-purple and tarnished gold ceremonial vestments adorned with stylized bone-ivory clasps and glowing gluttony sigils. Its gaunt, hollow-cheeked visage glows with pale violet dream-mist as it wields a shimmering spectral scythe-like polearm.",
+      "pose": "Three-quarter full-body looming stride leaning forward, spectral polearm swept wide and gaunt hand clawing outward with violet mist.",
+      "swarm": false
+    },
+    "risen-runelord-lust": {
+      "name": "Risen Runelord (Lust)",
+      "visual": "A Medium aristocratic, dream-forged Thassilonian sovereign dressed in flowing crimson-and-gold layered silk robes accented with filigree pauldrons and glowing enchantment runes. A translucent crown of rose-gold light hovers over its brow as it wields a sleek, glowing gilded guisarme polearm.",
+      "pose": "Three-quarter full-body poised stride angled forward, gilded polearm held gracefully across the body and free hand extended in a charming gesture.",
+      "swarm": false
+    },
+    "risen-runelord-pride": {
+      "name": "Risen Runelord (Pride)",
+      "visual": "A Medium haughty, dream-forged Thassilonian sovereign clad in resplendent teal-blue, violet, and gilded layered robes trimmed with iridescent peacock-feather embroidery and glowing pride sigils. Wreathed in shimmering prismatic illusions, the figure grips a radiant, mirror-bright gilded bec de corbin polearm.",
+      "pose": "Three-quarter full-body imperious stance tilted slightly back, mirror-bright polearm angled forward and prismatic runes flaring around its raised palm.",
+      "swarm": false
+    },
+    "risen-runelord-aethusa-ii": {
+      "name": "Risen Runelord Aethusa II",
+      "visual": "A Medium stately female dream-forged Thassilonian runelord wearing high-collared royal indigo and burnished gold layered robes etched with luminous silver geometric runes. A crescent bronze diadem rests on her dark hair as she wields a crackling, dream-forged Thassilonian polearm glowing with pale azure energy.",
+      "pose": "Three-quarter full-body authoritative battle stance, azure-glowing polearm leveled forward and free hand tracing radiant runes in the air.",
+      "swarm": false
+    },
+    "risen-runelord-alaznist": {
+      "name": "Risen Runelord Alaznist",
+      "visual": "A Medium fierce female dream-forged Thassilonian runelord with wild flame-crimson hair, a jagged obsidian crown, and layered scarlet-and-black war-robes edged in molten bronze spikes and glowing wrath runes. She brandishes a blazing, rune-inscribed ranseur polearm wreathed in incandescent orange-red arcane flames.",
+      "pose": "Three-quarter full-body aggressive lunge stepped wide, flaming ranseur thrust forward and free hand wreathed in roaring scarlet fire.",
+      "swarm": false
+    },
+    "risen-runelord-haphrama": {
+      "name": "Risen Runelord Haphrama",
+      "visual": "A Medium stern male dream-forged Thassilonian runelord with a sharp bearded visage, dressed in heavy slate-gray and gilded crimson layered robes reinforced with engraved bronze shoulder plates. Glowing dream-runes drift along his sleeves as he wields a broad-bladed, spectral Thassilonian polearm.",
+      "pose": "Three-quarter full-body planted martial stance, broad-bladed spectral polearm gripped in both hands and swung ready to cleave.",
+      "swarm": false
+    },
+    "risen-runelord-jurah": {
+      "name": "Risen Runelord Jurah",
+      "visual": "A Medium commanding female dream-forged Thassilonian runelord clad in layered deep-emerald and midnight-velvet ceremonial robes clasped with faceted amber brooches and glowing runic trim. Translucent dream-mist curls around her tall collared mantle as she holds a luminous, forked Thassilonian polearm.",
+      "pose": "Three-quarter full-body advancing stance, forked luminous polearm braced diagonally forward and free hand conjuring amber dream-sparks.",
+      "swarm": false
+    },
+    "risen-runelord-kaliphesta": {
+      "name": "Risen Runelord Kaliphesta",
+      "visual": "A Medium austere female dream-forged Thassilonian runelord draped in flowing silver-trimmed obsidian and deep-teal layered robes patterned with intricate abjuration sigils. Her shimmering eyes glow with pale cyan dream-light as she manifests a slender, hooked crystalline polearm.",
+      "pose": "Three-quarter full-body poised guard stance angled forward, hooked crystalline polearm raised defensively and free hand weaving cyan wards.",
+      "swarm": false
+    },
+    "risen-runelord-karzoug": {
+      "name": "Risen Runelord Karzoug",
+      "visual": "A Medium tall, bald male dream-forged Thassilonian runelord with a sharp goatee and glowing golden eyes, clad in opulent crimson, obsidian, and heavy gold-plated robes encrusted with jeweled greed sigils. A shimmering prismatic halo circles his shoulders as he wields a massive, gilded burning glaive polearm.",
+      "pose": "Three-quarter full-body imperious forward stride, burning gilded glaive swept diagonally and jeweled hand raised amid prismatic light.",
+      "swarm": false
+    },
+    "risen-runelord-of-envy-prison": {
+      "name": "Risen Runelord of Envy (Prison)",
+      "visual": "A Medium intense female dream-forged Thassilonian runelord clad in weathered jade-green and dark iron-trimmed layered robes bound with trailing spectral bronze chains and glowing envy sigils. She grips a jagged, emerald-glowing Thassilonian halberd radiating arcs of shimmering abjuration light.",
+      "pose": "Three-quarter full-body tense combat stance braced low, spectral chains trailing and jagged emerald halberd poised to strike.",
+      "swarm": false
+    },
+    "risen-runelord-xirie": {
+      "name": "Risen Runelord Xirie",
+      "visual": "A Medium poised female dream-forged Thassilonian runelord dressed in ornate deep-violet and burnished-copper layered robes adorned with sharp filigree collars and luminous dream-runes. Translucent silver mist trails from her wide sleeves as she wields a radiant, leaf-bladed Thassilonian polearm.",
+      "pose": "Three-quarter full-body sweeping stride leaning forward, leaf-bladed radiant polearm extended and silver dream-mist swirling from her hand.",
+      "swarm": false
+    },
+    "runelord-xanderghul": {
+      "name": "Runelord Xanderghul",
+      "visual": "A Medium toweringly regal Thassilonian human archmage with immaculate features, a towering gilded sunburst-and-peacock crown, and extravagant layered robes of royal teal, gold, and iridescent peacock-plume silk. He wields a gleaming golden-and-turquoise bec de corbin polearm while luminous illusory sigils and spectral peacock feathers shimmer around his floating form.",
+      "pose": "Three-quarter full-body levitating sovereign stance angled forward, ornate polearm held aloft and free hand weaving shimmering prismatic illusions.",
+      "swarm": false
+    },
+    "runic-warmaw": {
+      "name": "Runic Warmaw",
+      "visual": "A Huge elephant-sized, muscular hound-like beast with dense pitch-black fur covered in shifting, incandescent crimson Thassilonian runes. Its elongated, horse-like head splits into massive toothy jaws glowing with fiery embers from within, atop heavy clawed paws.",
+      "pose": "Three-quarter full-body bounding predatory lunge, massive clawed paws braced forward and ember-lit jaws gaping wide.",
+      "swarm": false
+    },
+    "silent-devotee": {
+      "name": "Silent Devotee",
+      "visual": "A Medium timeless humanoid martial spellcaster with smooth pallid-green skin, a shaved head, and faceted glowing emeralds set directly into its eye sockets, wearing layered dark-emerald and bronze-plated monastic robes with a high cloth scarf covering its lower face. It carries a finely forged, rune-etched steel longsword humming with muted silver light.",
+      "pose": "Three-quarter full-body disciplined sword stance stepped forward, glowing steel longsword held in a high guard and scarf-draped head angled keenly.",
+      "swarm": false
+    },
+    "the-ashen-man": {
+      "name": "The Ashen Man",
+      "visual": "A Large towering, faceless temporal aberration cloaked in heavily charred, tattered robes of pale ash and soot-black cloth that continuously shed drifting gray cinders. One elongated dark-clawed hand is raised while the other holds an ornate, cracked obsidian-and-gold scepter pulsing with collapsing temporal light.",
+      "pose": "Three-quarter full-body floating stance sweeping forward, tattered ashen robes billowing, pulsing scepter raised high and dark claws outstretched.",
+      "swarm": false
+    },
+    "tormented-hero": {
+      "name": "Tormented Hero",
+      "visual": "A Medium floating, gaunt undead figure clad in shattered, rusted remnants of heroic steel armor and tattered battle-worn cloaks bound by heavy phantom iron chains. Its weathered, pale spectral face is frozen in anguish beneath glowing hollow violet eyes, with elongated dark-clawed hands crackling with ghostly energy.",
+      "pose": "Three-quarter full-body levitating lunge tilted forward, spectral chains dragging behind and crackling clawed hands reaching out.",
+      "swarm": false
+    },
+    "vogorond": {
+      "name": "Vogorond",
+      "visual": "A Huge levitating stone monument-construct shaped like a cracked, weathered marble statue of a crowned ancient monarch, fractured into floating geometric sections held together by luminous golden-white light. A swirling halo of jagged masonry rubble, shattered stone pillars, and glowing dust orbits its hovering torso.",
+      "pose": "Three-quarter full-body hovering stance angled forward, fractured marble limbs poised aloft amid a whirling storm of suspended stone rubble.",
+      "swarm": false
+    },
+    "watcher": {
+      "name": "Watcher",
+      "visual": "A Gargantuan, thirty-foot-tall alien monitor entity with a sleek, towering carapace of obsidian-violet chitin studded with dozens of luminous pale-amber eyes providing all-around vision. Six long, slick insectile legs ending in sharp articulated talons—concealing fine silver prehensile filaments—support its hovering, silent silhouette.",
+      "pose": "Three-quarter full-body hovering descent angled forward, six sleek insectile legs poised to strike with fine silver filaments extending from its talons.",
+      "swarm": false
+    }
+  },
+  "pf2e.season-of-ghosts-bestiary": {
+    "akashti": {
+      "name": "Akashti",
+      "visual": "A Medium gaunt, skeletal fiend draped in tattered charcoal-and-ivory mourning robes, with taut parchment-pale features, elongated black-taloned fingers, and dark crimson tear-streaks beneath hollow lidless eyes. The top of its cranium opens like a weathered bone bowl brimming with fluttering scarlet butterflies trailing faint wisps of smoke.",
+      "pose": "Three-quarter full-body stalking stance leaning forward, taloned hands raised as crimson butterflies swirl from its open crown.",
+      "swarm": false
+    },
+    "algriever": {
+      "name": "Algriever",
+      "visual": "A Medium arachnid spirit with a sleek, translucent obsidian-and-jade carapace patterned with faint sacred calligraphy and draped in silken prayer-ribbon strands. Eight slender, tapered legs support a rounded abdomen spun with luminous pale webbing, while clusters of solemn glowing amber eyes frame sharp venomous fangs.",
+      "pose": "Three-quarter full-body crouched guard stance on splayed legs, forelegs braced and luminous silk strands trailing from its fangs.",
+      "swarm": false
+    },
+    "animated-axe": {
+      "name": "Animated Axe",
+      "visual": "A Tiny levitating battle axe forged of weathered dark iron with a broad, notched crescent blade etched with faint geometric motifs. Its turned hardwood haft is wrapped in worn leather grip-straps and shimmers with a subtle arcane glint along the beveled steel edge.",
+      "pose": "Three-quarter full-body hovering profile angled forward in mid-swing, crescent blade poised to cleave.",
+      "swarm": false
+    },
+    "argyrzei": {
+      "name": "Argyrzei",
+      "visual": "A Medium headless humanoid fiend clad in layered, frayed indigo-and-ash silk robes, with unnaturally backward-facing feet and gaunt, long-fingered hands gripping a jagged, tarnished silver blade. A crimson-glowing collar erupts with a bristling fan of protruding silver knives, daggers, and gleaming metal shards orbited by scarlet butterflies.",
+      "pose": "Three-quarter full-body advancing stride on reversed feet, brandishing its tarnished silver blade forward in a slashing arc.",
+      "swarm": false
+    },
+    "bakeneko": {
+      "name": "Bakeneko",
+      "visual": "A Small oversized, sleek-furred bipedal cat with lustrous midnight-black coat, golden slit-pupiled eyes, and a long, sinuous tail flickering with wisps of pale blue flame. It wears a knotted red silk cord collar with a tarnished brass bell, its dexterous paws tipped with sharp curved claws.",
+      "pose": "Three-quarter full-body playful upright prance, one clawed paw lifted in rhythm and flaming tail curling high.",
+      "swarm": false
+    },
+    "corpse-sugi": {
+      "name": "Corpse Sugi",
+      "visual": "A Huge blighted cedar-like undead tree with a thick, gnarled trunk of split charcoal-gray bark, writhing exposed root-tendrils, and drooping skeletal boughs hung with ragged moss. Clusters of swollen, glossy crimson fruit dangle from its dead branches alongside pale fungal ridges and faint ghostly wisps.",
+      "pose": "Three-quarter full-body rearing stance on grasping roots, gnarled branches swept outward and heavy crimson fruit swaying.",
+      "swarm": false
+    },
+    "dalgyal-gwishin": {
+      "name": "Dalgyal Gwishin",
+      "visual": "A Medium incorporeal spirit formed of billowing pale gray mist and trailing ghostly funeral shrouds that taper into wispy vapor below the waist. Where a head should be floats a solid, smooth, completely featureless oval mask of pale weathered stone cracked with hairline fissures.",
+      "pose": "Three-quarter full-body hovering glide leaning forward, misty shrouds streaming behind its blank stone visage.",
+      "swarm": false
+    },
+    "exorcist": {
+      "name": "Exorcist",
+      "visual": "A Medium stern Tian human priest clad in layered cream-and-vermilion ceremonial vestments, a sash hung with calligraphy paper talismans, and lacquer-reinforced forearm bracers. One hand wields a long-shafted steel naginata while the other holds aloft a brass-bound wooden torch burning with bright purifying flames.",
+      "pose": "Three-quarter full-body martial stance grounded wide, naginata leveled forward and blazing torch raised high.",
+      "swarm": false
+    },
+    "false-governor": {
+      "name": "False Governor",
+      "visual": "A Medium skeletal-gaunt fiend clad in opulent yet frayed Tian magistrate robes of deep crimson and gold-embroidered brocade, complete with a jade-buckled belt and displaced official cap. Beneath its peeling courtly finery gleam taut pale contours, black-taloned hands, and a bowl-like open cranium teeming with scarlet butterflies.",
+      "pose": "Three-quarter full-body imperious stride, one taloned hand extended in command as crimson butterflies rise from its crown.",
+      "swarm": false
+    },
+    "familiar-shadow": {
+      "name": "Familiar Shadow",
+      "visual": "A Medium incorporeal silhouette woven from dense, pitch-black smoke and curling ribbons of living darkness with a faintly humanoid outline. Two dim, cold violet pinpricks gleam within its featureless hood-like crest as elongated, smoky clawed hands stretch from its ragged mantle.",
+      "pose": "Three-quarter full-body gliding crouch, shadowy cloak billowing and elongated dark hands reaching forward.",
+      "swarm": false
+    },
+    "ghost": {
+      "name": "Ghost",
+      "visual": "A Medium translucent humanoid apparition rendered in pale blue-white spectral mist, wearing the tattered, drifting linen tunic and trousers of an ordinary Tian villager. Its sorrowful face and hollow, glowing eyes are framed by wind-tossed ghostly hair, its form dissolving into vapor at the ankles.",
+      "pose": "Three-quarter full-body floating stance drifting forward, translucent hands outstretched and tattered garments trailing.",
+      "swarm": false
+    },
+    "gray-butcher": {
+      "name": "Gray Butcher",
+      "visual": "A Medium airborne strip of long, tattered gray-white woven cotton cloth roughly twelve feet in length, heavily mottled with dark crimson dye-stains and charcoal soot. Its frayed edges ripple like a spectral banner, folding into menacing serpentine loops with a subtle slit-like crease near its leading tip.",
+      "pose": "Three-quarter full-body swooping aerial S-curve, frayed cloth ends coiling outward to envelop prey.",
+      "swarm": false
+    },
+    "guhdggi": {
+      "name": "Guhdggi",
+      "visual": "A Large bloated, mottled gray-green amphibian fiend with bulbous milky eyes and long, gaunt humanoid arms in place of forelegs, strapping a bulky wicker cage to its hunched back and broken tools across its belly. Its wide frog-like maw parts to reveal a pale human visage nested in scarlet butterflies, with long whips of dark hair spilling over its lower lip as it leans on two shattered wooden spears.",
+      "pose": "Three-quarter full-body lurching hop propped on twin broken spears, wide mouth ajar and dark hair tendrils lashing forward.",
+      "swarm": false
+    },
+    "gurglegut": {
+      "name": "Gurglegut",
+      "visual": "A Medium wiry, olive-skinned male buso humanoid with a single large, fierce yellow eye centered on his furrowed brow, sharp pointed ears, and a toothy grimace beneath wild mossy-black hair. He wears a ragged woven-bark tunic, leather straps adorned with dried roots and gourd charms, and grips a heavy curved iron kukri.",
+      "pose": "Three-quarter full-body prowling crouch, curved kukri held low and ready to slash.",
+      "swarm": false
+    },
+    "gurglegut-level-12": {
+      "name": "Gurglegut (Level 12)",
+      "visual": "A Large hulking, broad-shouldered male buso humanoid with bark-scarred olive skin, a single blazing amber cyclopean eye, and an imposing frame draped in layered dark hides, iron-studded leather armor, and braided vine trophies. He carries a heavy dark-wood crossbow slung at his hip and brandishes a notched, oversized iron kukri while faint embers curl from his jaw.",
+      "pose": "Three-quarter full-body dominant battle stance, oversized kukri raised wide and heavy crossbow braced at the ready.",
+      "swarm": false
+    },
+    "heart-eating-vulture": {
+      "name": "Heart-Eating Vulture",
+      "visual": "A Large monstrous scavenger raptor with a massive wingspan of ragged, soot-black feathers, a hunched feathered ruff, and a long, wrinkled, featherless slate-red neck. Its heavy hooked ivory beak and wicked curved black talons are stained with dark grime, framed by beady, malevolent yellow eyes.",
+      "pose": "Three-quarter full-body hunched landing stance, broad black wings half-spread and hooked beak thrust forward.",
+      "swarm": false
+    },
+    "heh-shan-bao": {
+      "name": "Heh Shan-Bao",
+      "visual": "A Medium dignified Tian human governor in his middle years with a neat beard, sharp calculating eyes, and hair bound in an ornate bronze-pinned topknot. He wears richly embroidered deep navy and gold silk official robes with a jade-inlaid sash stuffed with parchment scrolls, gripping an engraved steel longsword.",
+      "pose": "Three-quarter full-body poised stance, longsword held angled at his side and one hand unfurling an esoteric scroll.",
+      "swarm": false
+    },
+    "heh-shan-bao-level-13": {
+      "name": "Heh Shan-Bao (Level 13)",
+      "visual": "A Large towering, nightmarish illusory fiend resembling a distorted, colossal magistrate wrapped in billowing phantom robes of ink-black and deep crimson mist. Its elongated shadow-woven hands end in razor-sharp illusory claws, while its exaggerated, scowling visage shimmers with swirling violet-red psychic haze and glowing eyes.",
+      "pose": "Three-quarter full-body hovering loom, massive illusory claws spread wide and phantom robes flaring.",
+      "swarm": false
+    },
+    "hong-meigui": {
+      "name": "Hong Meigui",
+      "visual": "A Medium rigid, pale-skinned female jiang-shi vampire with long black hair and sunken, shadowed eyes, dressed in ornate yet dust-stained crimson and gold-trimmed Tian noble funerary robes. A yellowed calligraphy paper fulu hangs over her forehead from an embroidered headdress, while her stiff, clawed hands brandish a coiled ribbon-blade urumi.",
+      "pose": "Three-quarter full-body stiff-limbed leaping stance, arms thrust forward and flexible urumi blade whipping outward.",
+      "swarm": false
+    },
+    "ijda": {
+      "name": "Ijda",
+      "visual": "A Large towering humanoid fiend clad in a ragged cloak and tunic of damp, mold-speckled woven straw, with unnaturally elongated, multi-jointed arms that bend like rigid coils. In place of a head sits a cylindrical woven wicker cage teeming with crimson butterflies, while its clawed hands grip a shattered katana whose fractured steel segments float in alignment.",
+      "pose": "Three-quarter full-body sweeping martial stance, crooked arms extended and floating broken katana arcing forward.",
+      "swarm": false
+    },
+    "imprecasia": {
+      "name": "Imprecasia",
+      "visual": "A Medium emaciated, eerie fey humanoid draped in gossamer charcoal rags, featuring a narrow chitinous insectile head crowned with delicate feathery antennae and dark compound eyes. Expansive, translucent shadowy moth-like wings unfurl from its narrow back, while elongated, spindly hands end in needle-sharp black claws.",
+      "pose": "Three-quarter full-body hovering crouch, shadowy wings spread wide and slender clawed hands poised to rake.",
+      "swarm": false
+    },
+    "iogaka": {
+      "name": "Iogaka",
+      "visual": "A Medium gaunt, fierce storm hag with weathered deep-indigo skin, wildly whipping snow-white hair, and eyes blazing with stark electric blue light. Draped in wind-tattered slate-gray silk robes bound with knotted rope and storm-bleached bone charms, her gnarled fingers end in jagged dark claws crackling with pale lightning.",
+      "pose": "Three-quarter full-body levitating stance amidst swirling wind-wisps, clawed hands raised to summon a gale.",
+      "swarm": false
+    },
+    "kagekuma": {
+      "name": "Kagekuma",
+      "visual": "A Medium hunched, shadowy humanoid fiend wrapped in dark tattered laborer's cloth, bearing an oversized, tightly bound bundle of straw, coarse rope, and tangled hair strapped across its stooped shoulders. Its elongated, craned neck juts forward with a wide fanged jaw, while scarlet butterflies flutter around the rusted kusarigama chain-sickle in its gaunt hands.",
+      "pose": "Three-quarter full-body low prowling crouch beneath its heavy bundle, whirling its weighted kusarigama forward.",
+      "swarm": false
+    },
+    "kalen-bray": {
+      "name": "Kalen Bray",
+      "visual": "A Medium shambling undead human figure with sunken, ashen-gray skin, milky staring eyes, and tattered, mud-caked traveler's tunic and worn leather boots. Its slack jaw reveals yellowed teeth, and its stiff, weathered hands hang heavy with dirt-stained, blunt nails.",
+      "pose": "Three-quarter full-body lumbering stride leaning off-balance, stiff arms reaching out to grab.",
+      "swarm": false
+    },
+    "kugaptee-s-centipede": {
+      "name": "Kugaptee's Centipede",
+      "visual": "A Gargantuan armored fiendish centipede with dozens of overlapping obsidian-and-crimson chitinous segments studded with jagged spines and dozens of hooked dark legs. Twin massive, venomous curved mandibles frame its horned head, while drifting clouds of scarlet butterflies and pale violet void-mist curl along its colossal undulating spine.",
+      "pose": "Three-quarter full-body rearing serpentine coil, armored fore-segments lifted high and mandibles snapped open.",
+      "swarm": false
+    },
+    "kugaptee-s-drakauthix": {
+      "name": "Kugaptee's Drakauthix",
+      "visual": "A Huge floating fungal fiend with a bloated, ribbed dark-violet and ash-gray mushroom cap ringed by pulsing air-bladders venting pale clouds of toxic spores. Beneath its veined cap dangle a tangle of long, muscular tendrils tipped with curved bone-like hooks, accented by fluttering crimson butterflies.",
+      "pose": "Three-quarter full-body drifting aerial hover, hooked spore-tendrils sweeping outward in a grasping spiral.",
+      "swarm": false
+    },
+    "mago-kai": {
+      "name": "Mago Kai",
+      "visual": "A Medium stocky, battle-hardened Tian human warrior with a broad jaw, short-cropped dark hair, and weathered lacquer-and-iron lamellar armor worn over a dark quilted tunic. He carries a heavy steel battle axe in his primary grip, a compact throwing hatchet tucked at his belt, and braided protective charms bound to his bracers.",
+      "pose": "Three-quarter full-body grounded fighting stance, battle axe angled forward and free hand reaching for his belt hatchet.",
+      "swarm": false
+    },
+    "meokdan": {
+      "name": "Meokdan",
+      "visual": "A Medium painfully emaciated humanoid fiend with weathered, ash-gray skin and tattered loincloth wraps, its entire head and face shrouded in thick, matted black hair parting only around a wide, jagged mouth. Unnaturally long, crooked arms end in ragged-nailed fingers clutching a jagged splintered bone club as scarlet butterflies orbit its gaunt frame.",
+      "pose": "Three-quarter full-body hunched, ravenous lunge forward, gripping its jagged bone club in one elongated arm.",
+      "swarm": false
+    },
+    "mercenary-enforcer": {
+      "name": "Mercenary Enforcer",
+      "visual": "A Medium rugged Tian human sellsword dressed in practical dark-dyed scale mail, reinforced leather pauldrons, and a weathered travel cloak over padded boots. They hold a steel longsword and a round iron-rimmed wooden shield, with a composite longbow and quiver of fletched arrows slung across their back.",
+      "pose": "Three-quarter full-body guarded battle stance behind their raised shield, longsword leveled to strike.",
+      "swarm": false
+    },
+    "mo-douqiu-the-hedonist": {
+      "name": "Mo Douqiu the Hedonist",
+      "visual": "A Medium gaunt, disheveled Tian male humanoid wearing loosely draped, wine-stained silk lounging robes of faded plum and gold, with unkempt dark hair and feverish eyes. His neck stretches to an unnaturally long, sinuous length coiled like a pale serpent, ending in a grinning, fanged jaw while his slender fingers taper into sharp claws.",
+      "pose": "Three-quarter full-body swaying stance, impossibly elongated neck lunging forward in an S-curve with clawed hands raised.",
+      "swarm": false
+    },
+    "monk-of-kugaptee": {
+      "name": "Monk of Kugaptee",
+      "visual": "A Medium gaunt, mummified undead ascetic clad in tattered, charcoal-gray monastic robes bound with frayed hemp rope and a string of weathered bone prayer beads. Its sunken, pale gray face holds hollow glowing red eyes beneath a shaved skull, while its wrapped, wiry limbs coil in rigid martial discipline.",
+      "pose": "Three-quarter full-body low martial arts stance, bandaged fists poised for a rapid flurry of strikes.",
+      "swarm": false
+    },
+    "noppera-bo-impersonator-arcane": {
+      "name": "Noppera-Bo Impersonator (Arcane)",
+      "visual": "A Medium humanoid aberration with a completely smooth, blank, featureless pale oval face framed by neatly styled dark hair, wearing layered arcane scholar robes of deep indigo and silver trim. Subtle illusory distortion flickers along the frayed hems of its garments and the shimmering, semi-real rune-carved staff clutched in its hand.",
+      "pose": "Three-quarter full-body poised caster stance, blank visage turned forward and shimmering illusory staff raised.",
+      "swarm": false
+    },
+    "noppera-bo-impersonator-divine": {
+      "name": "Noppera-Bo Impersonator (Divine)",
+      "visual": "A Medium humanoid aberration with a completely smooth, blank, featureless pale oval face beneath a tilted ceremonial hood, dressed in layered ivory-and-gold clerical vestments and braided prayer cords. Faint phantasmal seams ripple across its robes and the illusory gilded mace held upright in its hand.",
+      "pose": "Three-quarter full-body solemn advancing stance, blank face leveled forward and illusory mace brandished.",
+      "swarm": false
+    },
+    "noppera-bo-impersonator-martial": {
+      "name": "Noppera-Bo Impersonator (Martial)",
+      "visual": "A Medium broad-shouldered humanoid aberration with a completely smooth, blank, featureless pale oval face framed by a lacquered helm-crest, clad in dark lamellar armor and layered battle skirts. Faint ghostly fraying shimmers along its armor plates and the illusory curved steel polearm gripped in both gauntleted hands.",
+      "pose": "Three-quarter full-body braced warrior stance, illusory polearm leveled diagonally across its torso.",
+      "swarm": false
+    },
+    "noppera-bo-impersonator-occult": {
+      "name": "Noppera-Bo Impersonator (Occult)",
+      "visual": "A Medium slender humanoid aberration with a completely smooth, blank, featureless pale oval face and long dark hair, draped in flowing violet-and-black mystic robes hung with fluttering paper talismans. Swirling illusory distortion ripples along its sleeves and the shadowy ritual dagger poised in its slender fingers.",
+      "pose": "Three-quarter full-body eerie gliding stance, one hand weaving sigils and the other holding its illusory dagger.",
+      "swarm": false
+    },
+    "noppera-bo-impersonator-primal": {
+      "name": "Noppera-Bo Impersonator (Primal)",
+      "visual": "A Medium lithe humanoid aberration with a completely smooth, blank, featureless pale oval face framed by tousled dark hair, clad in layered forest-green woven tunics, fur-trimmed leather mantle, and carved wooden charms. Faint phantasmal edges shimmer along its cloak and the illusory curved wooden sickle in its hand.",
+      "pose": "Three-quarter full-body crouched wilderness stance, blank head tilted and illusory sickle swept outward.",
+      "swarm": false
+    },
+    "noppera-bo-impersonator-skilled": {
+      "name": "Noppera-Bo Impersonator (Skilled)",
+      "visual": "A Medium agile humanoid aberration with a completely smooth, blank, featureless pale oval face beneath a wide straw traveler's hat, dressed in fitted dark slate tunic, leather utility belt, and strapped pouches. Subtle illusory flickering distorts its layered wraps and the twin phantasmal short blades held in its hands.",
+      "pose": "Three-quarter full-body nimble crouched stance, twin illusory blades crossed low and ready to dart.",
+      "swarm": false
+    },
+    "path-maiden": {
+      "name": "Path Maiden",
+      "visual": "A Medium incorporeal feminine spirit draped in long, tattered funerary robes of deep navy, charcoal, and faded silver embroidered with broken spiral motifs. Her pale, sorrowful ghostly face glows with cold cyan light beneath streaming ink-black hair, while long billowing spectral shroud-ribbons whip around her floating form.",
+      "pose": "Three-quarter full-body hovering stance drifting forward, tattered spectral shrouds lashing outward like tendrils.",
+      "swarm": false
+    },
+    "path-maiden-spring-s-path": {
+      "name": "Path Maiden (Spring's Path)",
+      "visual": "A Medium incorporeal feminine spirit clad in frayed, mist-woven ceremonial vestments of pale celadon, tarnished silver, and ash-gray adorned with withered willow-blossom embroidery. Cold pale-violet light radiates from her hollow eyes and trailing spirit-shrouds as ghostly petals and mist curl around her floating sleeves.",
+      "pose": "Three-quarter full-body levitating stance with arms swept wide, billowing spirit-shrouds curling forward.",
+      "swarm": false
+    },
+    "ren-mei-li": {
+      "name": "Ren Mei Li",
+      "visual": "A Medium poised, aristocratic Tian woman with porcelain skin, sharp amber eyes, and elaborate black hair pinned with silver combs, clad in luxurious layered silk kimono robes of crimson, obsidian, and gold brocade. Six long, segmented, glossy black arachnid legs sprout symmetrically from her back, while her slender fingers end in dark claws.",
+      "pose": "Three-quarter full-body elevated stance poised on her spider legs, silk sleeves parted and clawed hands gesturing.",
+      "swarm": false
+    },
+    "rin": {
+      "name": "Rin",
+      "visual": "A Small translucent, youthful female kitsune ghost shimmering in pale icy-blue mist, with pointed fox ears, a flowing spectral fox tail, and delicate features framed by drifting hair. Clad in a translucent, tattered Tian child's tunic and sash, her slender hands flicker with wisps of eerie pale-blue foxfire.",
+      "pose": "Three-quarter full-body light floating stance leaning forward, fox tail curled and foxfire-lit hand extended.",
+      "swarm": false
+    },
+    "shimmerthief": {
+      "name": "Shimmerthief",
+      "visual": "A Medium lithe, blind subterranean reptilian beast with smooth, slate-black iridescent scales that absorb surrounding light, an eyeless wedge-shaped snout, and sensitive ridged ear-frills. Its hunched quadruped frame rests on long, splayed clawed feet, with a wide jagged jaw and a sinuous ridged tail trailing wisps of dark shadow.",
+      "pose": "Three-quarter full-body low stalking crouch, eyeless snout lifted to sense vibration and claws braced to pounce.",
+      "swarm": false
+    },
+    "shisagishin": {
+      "name": "Shisagishin",
+      "visual": "A Medium grotesque, many-limbed humanoid fiend with four elongated, multi-jointed clawed arms sprouting from its gaunt torso, wrapped in tattered dark burial cloths and withered moss. Its hollow, carved-out head glows from within like a pale amber paper lantern, while crimson butterflies flutter from the crevices of its weathered frame.",
+      "pose": "Three-quarter full-body lunging stance, all four elongated clawed arms splayed wide and glowing hollow head tilted.",
+      "swarm": false
+    },
+    "shrine-caretaker": {
+      "name": "Shrine Caretaker",
+      "visual": "A Medium charred, ash-blackened undead humanoid wrapped in smoldering tattered shrine-keeper vestments and a scorched woven sash. Roaring tongues of orange-gold fire and curls of dense black smoke erupt continuously from its hollow eye sockets, cracked ribs, and glowing ember-wreathed fists.",
+      "pose": "Three-quarter full-body agonized surging stride, blazing fists raised and embers streaming off its burning robes.",
+      "swarm": false
+    },
+    "shrine-maiden": {
+      "name": "Shrine Maiden",
+      "visual": "A Medium composed Tian human spiritualist dressed in crisp white-and-scarlet layered shrine garments, pleated hakama trousers, and a braided silk waist cord hung with small brass bells. She carries a finely crafted composite shortbow in hand with a quiver of talisman-wrapped arrows and a spiked iron morningstar slung at her hip.",
+      "pose": "Three-quarter full-body poised archer's stance drawing a glowing spiritual arrow along her shortbow.",
+      "swarm": false
+    },
+    "silkwasp-bandit": {
+      "name": "Silkwasp Bandit",
+      "visual": "A Medium rugged Tian human hunter clad in layered dark-brown leather armor, woven straw rain-cape shoulders, and a weathered wide-brimmed conical hat. They wield a heavy broad-bladed greataxe with iron-banded grip, while a composite longbow and fletched quiver rest strapped across their back.",
+      "pose": "Three-quarter full-body charging martial stance, heavy greataxe swept back for a powerful cleaving swing.",
+      "swarm": false
+    },
+    "silsyche": {
+      "name": "Silsyche",
+      "visual": "A Small slender, childlike incorporeal kami spirit formed of warm, translucent amber-and-ivory mist wearing softly drifting traditional home-garments. Crowning its head is an intricate, glowing miniature architectural headdress shaped like a tiled Tian wooden house complete with tiny lanterns and overhanging eaves.",
+      "pose": "Three-quarter full-body gentle floating stance with arms outstretched welcomingly, glowing house-crown upright.",
+      "swarm": false
+    },
+    "sojiruh": {
+      "name": "Sojiruh",
+      "visual": "A Medium gaunt, angular humanoid fiend draped in tattered monastic wraps and cracked lacquered armor fragments, with its pale lips stitched shut by taut strands of its own black hair. Its exposed, weathered ribcage shelters a dense cluster of fluttering crimson butterflies, while its elongated, crooked arms wield a floating shattered shortsword.",
+      "pose": "Three-quarter full-body tense advancing stance, fractured shortsword angled forward as butterflies stir in its ribs.",
+      "swarm": false
+    },
+    "stingy": {
+      "name": "Stingy",
+      "visual": "A Medium giant forest scorpion with gleaming dark-mahogany and mottled moss-brown chitinous armor plates, eight jointed legs, and two heavy, serrated crushing pincers. Its segmented tail arches high over its carapace, terminating in a bulbous, curved obsidian-black venomous stinger.",
+      "pose": "Three-quarter full-body defensive crouch, heavy pincers snapped wide and arched stinger poised to strike.",
+      "swarm": false
+    },
+    "taunting-monk-s-skull": {
+      "name": "Taunting Monk's Skull",
+      "visual": "A Tiny disembodied floating human skull of weathered, yellowed bone marked across the brow with faded crimson monastic calligraphy. Pale green ectoplasmic mist curls from its empty eye sockets and chattering jaw, trailing wisps of spectral vapor as it hovers.",
+      "pose": "Three-quarter full-body hovering tilt angled forward, jaw wide in a mocking sneer with ghostly mist trailing.",
+      "swarm": false
+    },
+    "the-chewer": {
+      "name": "The Chewer",
+      "visual": "A Medium gaunt, desiccated male undead monk clad in frayed dark-ochre and ash-gray ascetic robes, weathered prayer beads, and tight cloth hand-wraps. His sunken, grimacing face features prominent yellowed teeth and hollow ember-lit eyes, gripping a heavy curved steel temple sword alongside a coiled martial fist.",
+      "pose": "Three-quarter full-body predatory martial lunge, curved temple sword swept wide and free fist cocked to strike.",
+      "swarm": false
+    },
+    "variant-dread-wraith": {
+      "name": "Variant Dread Wraith",
+      "visual": "A Medium menacing incorporeal specter forged of billowing pitch-black shadow and tattered spectral warlord vestments, crowned with a jagged silhouette of ghostly iron horns. Two piercing crimson eyes burn beneath its deep shadowy cowl as long, mist-trailing clawed hands reach from its floating mantle.",
+      "pose": "Three-quarter full-body towering hover leaning forward, shadowy robes flaring and spectral clawed hands reaching.",
+      "swarm": false
+    },
+    "warty": {
+      "name": "Warty",
+      "visual": "A Large hefty, squat giant toad with mottled olive-brown and dull ochre bumpy skin covered in glossy, swollen toxic warts and prominent poison glands behind its golden eyes. Its wide, cavernous mouth conceals a thick, coiled pinkish tongue, while heavy webbed hind legs support its broad, rotund belly.",
+      "pose": "Three-quarter full-body heavy crouched stance, mouth gaping wide and long sticky tongue snapping forward.",
+      "swarm": false
+    },
+    "willowshore-waldgeist": {
+      "name": "Willowshore Waldgeist",
+      "visual": "A Large towering incorporeal nature spirit woven from swirling spectral willow-wood grain, ghostly dark-green mist, and a vortex of fluttering yellowed parchment sheets. Its gaunt, bark-textured humanoid torso bears gnarled antler-like branch crests and elongated lignified hands trailing whirling strips of paper and leaves.",
+      "pose": "Three-quarter full-body sweeping aerial loom, gnarled wooden hands raised amidst a swirling storm of paper.",
+      "swarm": false
+    },
+    "xin-yue": {
+      "name": "Xin Yue",
+      "visual": "A Medium pale, stern female undead acolyte with long dark hair and cold violet-glowing eyes, wearing layered charcoal-and-crimson cultist vestments stitched with broken-cycle sigils. Weathered bronze talismans hang from her waist sash, and she wields a clean, unadorned steel shortsword in her gaunt hand.",
+      "pose": "Three-quarter full-body composed martial stance, shortsword held diagonally forward and free hand raised in invocation.",
+      "swarm": false
+    },
+    "yuni": {
+      "name": "Yuni",
+      "visual": "A Medium translucent female Tian human ghost composed of shimmering pale-cyan and silver mist, dressed in a flowing, tattered silk tunic and sash with wind-swept ghostly hair. Her fierce, sorrowful expression is framed by faint spectral tiger-stripe wisps curling around her outstretched translucent hands.",
+      "pose": "Three-quarter full-body surging floating stance, clawed spectral hands raking forward with ghostly energy.",
+      "swarm": false
+    },
+    "zhi-hui": {
+      "name": "Zhi Hui",
+      "visual": "A Medium serene, luminous incorporeal Tian spirit formed of soft pale-gold and silver mist, clad in neat, flowing scholarly robes with wide sleeves and a braided waist cord. Calm, radiant eyes shine from a composed ghostly visage as delicate wisps of light curl around its floating silhouette.",
+      "pose": "Three-quarter full-body dignified hovering stance, sleeves draped gracefully and one glowing hand extended.",
+      "swarm": false
+    }
   }
 }

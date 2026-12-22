@@ -35320,5 +35320,1329 @@
         }
       }
     }
+  },
+  "pf2e.revenge-of-the-runelords-bestiary": {
+    "PfLXgBatvTJlrOfk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/abysium-sentinel.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/abysium-sentinel.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/abysium-sentinel.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "AKJ3ZHpR5i7dOmKy": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/adamantine-sentinel.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/adamantine-sentinel.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/adamantine-sentinel.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "GUxewaLEqttNr7Hg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/aethusa.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/aethusa.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/aethusa.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "rvkUJfaGLaMxdP4i": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/ancient-one.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/ancient-one.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/ancient-one.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "1o0nvZRwGkqxP1D9": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/ancient-one-the-ashen-man-s-anger.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/ancient-one-the-ashen-man-s-anger.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/ancient-one-the-ashen-man-s-anger.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "AJ5x96JQzEL1kxPc": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/animate-nightmare-disaster.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/animate-nightmare-disaster.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/animate-nightmare-disaster.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MVvscUip8Qu7AgWl": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/animate-nightmare-disorder.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/animate-nightmare-disorder.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/animate-nightmare-disorder.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "9m1zbd4EyWSYHOB3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/animate-nightmare-famine.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/animate-nightmare-famine.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/animate-nightmare-famine.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "3yq9O31OreSgxhux": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/animate-nightmare-plague.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/animate-nightmare-plague.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/animate-nightmare-plague.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "igeNfVBZBcIkCzcZ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/areelu-vorlesh.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/areelu-vorlesh.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/areelu-vorlesh.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "VwXQStpbtRju6TRg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/baolen.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/baolen.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/baolen.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "w0tzpjuIi18Q2I0K": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/belimarius.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/belimarius.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/belimarius.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "QpqjeI8noCOqDlPJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/bittersweet-sister.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/bittersweet-sister.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/bittersweet-sister.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "5vuhv7BQ7AsNCLXu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/clockwork-whale.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/clockwork-whale.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/clockwork-whale.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7bMz3ppqOSnp4iMo": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/commander-yrasthura.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/commander-yrasthura.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/commander-yrasthura.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MSMKOjqW07pyCvxJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/czaresia.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/czaresia.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/czaresia.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "uv0pb5o8phryeL4z": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/dream-aethusa.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/dream-aethusa.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/dream-aethusa.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4ybD5OG5HGvhEIfK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/elder-shantak.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/elder-shantak.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/elder-shantak.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "DroW3AHUW6eXRspK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/elemental-tsunami.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/elemental-tsunami.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/elemental-tsunami.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "j4hKLFhLQrvC96EN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/erzgeist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/erzgeist.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/erzgeist.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "1zkyfGLVOn3D1kBv": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/goldgorger.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/goldgorger.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/goldgorger.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "U8Yep31RWGzEJrxZ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/insatiable-bore-worm-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/insatiable-bore-worm-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/insatiable-bore-worm-swarm.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "aLAvOKIN2zRaJRFe": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/jandelay-tolokand.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/jandelay-tolokand.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/jandelay-tolokand.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "TZcpflDA27pF7S8b": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/javownir.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/javownir.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/javownir.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "bwpKnfGrRdLrSEyJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/knight-of-malice.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/knight-of-malice.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/knight-of-malice.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "lY8sJYRA3P6Honx4": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/kraken-caller.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/kraken-caller.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/kraken-caller.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "UPvIOjp41CCwoz3Z": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/liralarue.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/liralarue.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/liralarue.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "bWqwwzOECcOmXLQD": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/lograsi.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/lograsi.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/lograsi.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "jcWh8ro0ZSDmVw3N": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/lythazossa.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/lythazossa.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/lythazossa.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "s8avDK6SPRvsY9eI": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/maddenmist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/maddenmist.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/maddenmist.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "2Trva9wzJsfYgUbI": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/maze-weaver.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/maze-weaver.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/maze-weaver.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "15TO8VpSxDgs10fh": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/peacock-phoenix.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/peacock-phoenix.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/peacock-phoenix.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "AfmWLF5xxPJtrmua": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/phantom-of-desire.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/phantom-of-desire.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/phantom-of-desire.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "EIExtvIGAnR420JB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/quoroc.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/quoroc.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/quoroc.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "VT3IYCG7bdDgZG3U": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/ravenous-crypt.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/ravenous-crypt.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/ravenous-crypt.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "tPakDjrVu0H8MF9K": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-envy.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-envy.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-envy.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "XvtYOHs2ICT8jPCU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-gluttony.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-gluttony.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-gluttony.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "O7X3Qg3HSfdHCSdB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-lust.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-lust.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-lust.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "KSxYIYQdeMj4f8Vd": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-pride.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-pride.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-pride.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "D6LQmc3jwvoLf7gc": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-aethusa-ii.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-aethusa-ii.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-aethusa-ii.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "VzbJJXwyySpyPD2p": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-alaznist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-alaznist.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-alaznist.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Hv6AOuRRRA2arzEt": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-haphrama.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-haphrama.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-haphrama.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "tctIDvrYBryBhgxX": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-jurah.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-jurah.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-jurah.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "sd6fJzg7eHYv5p4v": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-kaliphesta.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-kaliphesta.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-kaliphesta.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "fJM5suUaAEe000s2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-karzoug.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-karzoug.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-karzoug.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "TCnACzhKgO1NB0Zv": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-of-envy-prison.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-of-envy-prison.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-of-envy-prison.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "UEOWzm594hZ33Eqj": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-xirie.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-xirie.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/risen-runelord-xirie.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "dQCxG9v2LE0niYEp": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/runelord-xanderghul.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/runelord-xanderghul.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/runelord-xanderghul.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "rELMTgvh9e5GHVDL": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/runic-warmaw.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/runic-warmaw.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/runic-warmaw.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "E3MQAayLHyz1Cgm9": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/silent-devotee.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/silent-devotee.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/silent-devotee.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "U32Vush39MP50jhu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/the-ashen-man.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/the-ashen-man.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/the-ashen-man.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "2Sk4mzY8RSgOytMT": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/tormented-hero.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/tormented-hero.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/tormented-hero.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "sUGjEmOq1cW5hK4D": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/vogorond.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/vogorond.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/vogorond.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "lATJpd52KTOa4QTe": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/revenge-of-the-runelords-bestiary/watcher.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/watcher.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/revenge-of-the-runelords-bestiary/watcher.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
+  },
+  "pf2e.season-of-ghosts-bestiary": {
+    "ozi0MnBHVjQQbfNJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/season-of-ghosts-bestiary/akashti.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/akashti.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/season-of-ghosts-bestiary/akashti.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
   }
 }

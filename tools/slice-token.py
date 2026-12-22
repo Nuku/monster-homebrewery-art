@@ -242,9 +242,8 @@ def build_dynamic_ring_subject(
     r_token = r_half / max(1.0, subject_scale)
     r_inner = r_token * (2.0 / 3.0)
 
-    # Compute upper-torso opaque pixel centroid (10%..55% height) so asymmetric wings/weapons
+    # Compute upper-torso opaque pixel centroid (8%..55% height) so asymmetric wings/weapons
     # never pull the creature's head & chest sideways into the ring wall.
-    focus_h = max(1, int(round(ch * max(0.35, min(1.0, crop_fraction)))))
     alpha_ch = cutout.getchannel("A")
     apx = alpha_ch.load()
     y_band_top = int(ch * 0.08)
@@ -260,107 +259,229 @@ def build_dynamic_ring_subject(
                 sum_w += a
     u_mid_x = (sum_x / sum_w) if sum_w > 0 else (cw / 2.0)
 
-    # Target the creature's head/chest to fill the inner ring comfortably while keeping
-    # the entire wingspan/silhouette inside the 1024x1024 scaled canvas with ~3% safety margin.
-    nominal_h = (r_token * 1.05 + r_inner * 1.02) * zoom
-    scale_by_focus = nominal_h / max(1, focus_h)
+    # Estimate which horizontal side ('left' or 'right') holds the creature's head/face
+    # using high-frequency edge detail in the upper 72% of the silhouette.
+    def _detect_head_side() -> str:
+        small = cutout.resize((128, max(32, int(round(128 * ch / max(1, cw))))), Image.Resampling.BILINEAR)
+        sw, sh = small.size
+        edges = small.convert("L").filter(ImageFilter.FIND_EDGES).load()
+        sapx = small.getchannel("A").load()
+        l_score = 0.0
+        r_score = 0.0
+        y_max = int(sh * 0.72)
+        mid_x = sw / 2.0
+        for yy in range(0, y_max):
+            yw = 1.3 if yy < sh * 0.45 else 1.0
+            for xx in range(sw):
+                if sapx[xx, yy] > 80:
+                    e = edges[xx, yy]
+                    val = (e * e / 255.0) * yw
+                    if xx < mid_x:
+                        l_score += val
+                    else:
+                        r_score += val
+        return "left" if l_score >= r_score else "right"
 
-    max_canvas_w = size * 0.94
-    max_canvas_top_room = r_half * 0.94 + r_inner * 1.02
-    scale = min(scale_by_focus, max_canvas_w / max(1, cw), max_canvas_top_room / max(1, focus_h))
-
-    fw = max(1, int(round(cw * scale)))
-    fh = max(1, int(round(ch * scale)))
-    scaled_full = cutout.resize((fw, fh), Image.Resampling.LANCZOS)
-
-    margin = int(round(size * 0.03))
-    paste_x = int(round(r_half - (u_mid_x * scale) + x_shift * r_token))
-    if fw <= size - 2 * margin:
-        paste_x = max(margin, min(size - margin - fw, paste_x))
-
-    paste_y = int(round((r_half + r_inner * 1.02) - (focus_h * scale) + y_shift * r_token))
-    paste_y = max(margin, paste_y)
-
-    canvas = Image.new("RGBA", (size, size), (0, 0, 0, 0))
-    canvas.paste(scaled_full, (paste_x, paste_y), scaled_full)
-
-    # Connected-component analysis on a 4x downsampled exterior mask (256x256) for speed (~15ms).
-    # Every pixel strictly inside R_inner is ALWAYS kept.
-    # Every connected component outside R_inner is either kept 100% intact (clean pop-out)
-    # or clipped cleanly to R_inner (bottom/legs/incompatible side).
-    cx = r_half
-    cy = r_half
     ds = 4
     gw = size // ds
     gh = size // ds
-    small_a = canvas.getchannel("A").resize((gw, gh), Image.Resampling.BILINEAR)
-    spx = small_a.load()
-
-    gcx = cx / ds
-    gcy = cy / ds
+    gcx = r_half / ds
+    gcy = r_half / ds
     gr_inner = r_inner / ds
-
-    # Build exterior binary grid (opaque pixels outside R_inner)
-    ext = bytearray(gw * gh)
-    for gy in range(gh):
-        dy = gy + 0.5 - gcy
-        row = gy * gw
-        for gx in range(gw):
-            if spx[gx, gy] > 16:
-                dx = gx + 0.5 - gcx
-                if math.hypot(dx, dy) > gr_inner - 0.5:
-                    ext[row + gx] = 1
-
-    # Label connected components in exterior grid
-    visited = bytearray(gw * gh)
-    keep_ext = bytearray(gw * gh)
-
-    # Bottom-center exit zone: pixels here belong to the lower torso/legs exiting the bottom of the ring
-    bot_exit_y = gcy + gr_inner * 0.50
-    bot_exit_x_half = gr_inner * 0.88
     max_hang_y = gcy + gr_inner * 1.35
 
-    for gy0 in range(gh):
-        row0 = gy0 * gw
-        for gx0 in range(gw):
-            idx0 = row0 + gx0
-            if not ext[idx0] or visited[idx0]:
-                continue
-            comp = []
-            q = deque([(gx0, gy0)])
-            visited[idx0] = 1
-            touches_bot_exit = False
-            touches_top_or_upper_side = False
-            min_y = gy0
-            max_y = gy0
-            while q:
-                x, y = q.popleft()
-                cidx = y * gw + x
-                comp.append((x, y, cidx))
-                if y < min_y:
-                    min_y = y
-                if y > max_y:
-                    max_y = y
-                if y >= bot_exit_y and abs((x + 0.5) - gcx) <= bot_exit_x_half:
-                    touches_bot_exit = True
-                if y < gcy - gr_inner * 0.15:
-                    touches_top_or_upper_side = True
-                for nx, ny in ((x - 1, y), (x + 1, y), (x, y - 1), (x, y + 1)):
-                    if 0 <= nx < gw and 0 <= ny < gh:
-                        nidx = ny * gw + nx
-                        if ext[nidx] and not visited[nidx]:
-                            visited[nidx] = 1
-                            q.append((nx, ny))
+    def _eval_placement(
+        pass_crop_frac: float,
+        pass_zoom: float,
+        pass_xs: float,
+        pass_ys: float,
+        bot_y_frac: float = 0.50,
+        bot_x_frac: float = 0.88,
+        rear_side: str | None = None,
+    ):
+        focus_h = max(1, int(round(ch * max(0.35, min(1.0, pass_crop_frac)))))
+        nominal_h = (r_token * 1.05 + r_inner * 1.02) * pass_zoom
+        scale_by_focus = nominal_h / max(1, focus_h)
+        max_canvas_w = size * 0.94
+        max_canvas_top_room = r_half * 0.94 + r_inner * 1.02
+        scale = min(scale_by_focus, max_canvas_w / max(1, cw), max_canvas_top_room / max(1, focus_h))
 
-            # Keep component completely intact if:
-            # - It does NOT exit through the bottom-center torso/legs base, AND
-            # - It originates/reaches into the upper region (or is a compact upper/side pop-out
-            #   that doesn't hang way down past the bottom of the token square).
-            if not touches_bot_exit and (touches_top_or_upper_side or max_y <= max_hang_y):
-                for _, _, cidx in comp:
-                    keep_ext[cidx] = 1
+        fw = max(1, int(round(cw * scale)))
+        fh = max(1, int(round(ch * scale)))
+
+        margin = int(round(size * 0.03))
+        paste_x = int(round(r_half - (u_mid_x * scale) + pass_xs * r_token))
+        if fw <= size - 2 * margin:
+            paste_x = max(margin, min(size - margin - fw, paste_x))
+        paste_y = int(round((r_half + r_inner * 1.02) - (focus_h * scale) + pass_ys * r_token))
+        paste_y = max(margin, paste_y)
+
+        # Fast 256x256 exterior connected-component analysis
+        gfw = max(1, int(round(fw / ds)))
+        gfh = max(1, int(round(fh / ds)))
+        gpx = int(round(paste_x / ds))
+        gpy = int(round(paste_y / ds))
+        small_cut = alpha_ch.resize((gfw, gfh), Image.Resampling.BILINEAR)
+        small_a = Image.new("L", (gw, gh), 0)
+        small_a.paste(small_cut, (gpx, gpy))
+        spx = small_a.load()
+
+        ext = bytearray(gw * gh)
+        inside_cells = 0
+        for gy in range(gh):
+            dy = gy + 0.5 - gcy
+            row = gy * gw
+            for gx in range(gw):
+                if spx[gx, gy] > 16:
+                    dx = gx + 0.5 - gcx
+                    if math.hypot(dx, dy) > gr_inner - 0.5:
+                        ext[row + gx] = 1
+                    else:
+                        inside_cells += 1
+
+        visited = bytearray(gw * gh)
+        keep_ext = bytearray(gw * gh)
+        bot_exit_y = gcy + gr_inner * bot_y_frac
+        bot_exit_x_half = gr_inner * bot_x_frac
+
+        kept_cells = 0
+        clipped_cells = 0
+        kept_head_cells = 0
+        clipped_rear_cells = 0
+
+        for gy0 in range(gh):
+            row0 = gy0 * gw
+            for gx0 in range(gw):
+                idx0 = row0 + gx0
+                if not ext[idx0] or visited[idx0]:
+                    continue
+                comp = []
+                q = deque([(gx0, gy0)])
+                visited[idx0] = 1
+                touches_bot_exit = False
+                touches_top_or_upper_side = False
+                touches_rear_mid = False
+                max_y = gy0
+                sum_cx = 0.0
+                while q:
+                    x, y = q.popleft()
+                    cidx = y * gw + x
+                    comp.append((x, y, cidx))
+                    sum_cx += x
+                    if y > max_y:
+                        max_y = y
+                    if y >= bot_exit_y and abs((x + 0.5) - gcx) <= bot_exit_x_half:
+                        touches_bot_exit = True
+                    if y < gcy - gr_inner * 0.15:
+                        touches_top_or_upper_side = True
+                    if rear_side == "left" and (x + 0.5) < gcx - gr_inner * 0.65 and y > gcy - gr_inner * 0.10:
+                        touches_rear_mid = True
+                    elif rear_side == "right" and (x + 0.5) > gcx + gr_inner * 0.65 and y > gcy - gr_inner * 0.10:
+                        touches_rear_mid = True
+                    for nx, ny in ((x - 1, y), (x + 1, y), (x, y - 1), (x, y + 1)):
+                        if 0 <= nx < gw and 0 <= ny < gh:
+                            nidx = ny * gw + nx
+                            if ext[nidx] and not visited[nidx]:
+                                visited[nidx] = 1
+                                q.append((nx, ny))
+
+                # Ignore tiny stray speckles outside the ring
+                if len(comp) < 6:
+                    continue
+
+                comp_mean_x = sum_cx / len(comp)
+                is_rear_comp = (
+                    (rear_side == "left" and comp_mean_x < gcx - gr_inner * 0.35)
+                    or (rear_side == "right" and comp_mean_x > gcx + gr_inner * 0.35)
+                )
+
+                if not touches_bot_exit and not (is_rear_comp and touches_rear_mid) and (touches_top_or_upper_side or max_y <= max_hang_y):
+                    for cx0, cy0, cidx in comp:
+                        keep_ext[cidx] = 1
+                        if rear_side == "left" and cx0 >= gcx - gr_inner * 0.2:
+                            kept_head_cells += 1
+                        elif rear_side == "right" and cx0 <= gcx + gr_inner * 0.2:
+                            kept_head_cells += 1
+                        elif rear_side is None and cy0 < gcy:
+                            kept_head_cells += 1
+                    kept_cells += len(comp)
+                else:
+                    clipped_cells += len(comp)
+                    if is_rear_comp or touches_rear_mid:
+                        clipped_rear_cells += len(comp)
+
+        return {
+            "fw": fw,
+            "fh": fh,
+            "paste_x": paste_x,
+            "paste_y": paste_y,
+            "keep_ext": keep_ext,
+            "kept_cells": kept_cells,
+            "clipped_cells": clipped_cells,
+            "kept_head_cells": kept_head_cells,
+            "clipped_rear_cells": clipped_rear_cells,
+            "inside_cells": inside_cells,
+        }
+
+    # Pass 1: standard placement
+    best = _eval_placement(crop_fraction, zoom, x_shift, y_shift)
+
+    # Pass 2: if the creature wrapped around the lower ring (zero/tiny pop-out) or had nothing
+    # tucked behind the ring, detect which side the head is on and search nearby placements
+    # that tuck the bottom & rear side BEHIND the ring while letting the head side emerge OUT!
+    if (best["kept_cells"] < 55 or best["clipped_cells"] < 30) and x_shift == 0.0 and y_shift == 0.0:
+        head_side = _detect_head_side()
+        rear_side = "right" if head_side == "left" else "left"
+        xs_list = (0.0, 0.14, 0.26, -0.10) if head_side == "right" else (0.0, -0.14, -0.26, 0.10)
+
+        best_score = -1e9
+        found = None
+        ring_area = math.pi * gr_inner * gr_inner
+        for cf in (crop_fraction, 0.80, 0.90):
+            for z in (zoom, zoom * 0.90, zoom * 0.80):
+                for ys in (0.06, 0.14, 0.22, 0.30, -0.04):
+                    for xs in xs_list:
+                        cand = _eval_placement(cf, z, xs, ys, bot_y_frac=0.45, bot_x_frac=1.05, rear_side=rear_side)
+                        if cand["kept_head_cells"] < 80 or cand["clipped_cells"] < 350:
+                            continue
+                        fill_ratio = cand["inside_cells"] / ring_area
+                        if fill_ratio < 0.45:
+                            continue
+                        score = (
+                            min(cand["kept_head_cells"], 1800) * 1.2
+                            + min(cand["clipped_cells"], 2500) * 0.65
+                            + min(cand["clipped_rear_cells"], 1500) * 0.5
+                            + fill_ratio * 600.0
+                            + z * 350.0
+                            + (1.0 - cf) * 700.0
+                            - abs(xs) * 150.0
+                            - abs(ys) * 80.0
+                        )
+                        if score > best_score:
+                            best_score = score
+                            found = cand
+        if found is None:
+            # Relaxed fallback for very compact/round creatures
+            for cf in (0.80, 0.92):
+                for z in (zoom, zoom * 0.85, zoom * 0.72):
+                    for ys in (0.10, 0.22, 0.34):
+                        for xs in xs_list:
+                            cand = _eval_placement(cf, z, xs, ys, bot_y_frac=0.45, bot_x_frac=1.05, rear_side=rear_side)
+                            if cand["kept_cells"] < 55 or cand["clipped_cells"] < 50:
+                                continue
+                            score = min(cand["kept_cells"], 1200) + min(cand["clipped_cells"], 1200) + z * 300.0
+                            if score > best_score:
+                                best_score = score
+                                found = cand
+        if found is not None:
+            best = found
+
+    scaled_full = cutout.resize((best["fw"], best["fh"]), Image.Resampling.LANCZOS)
+    canvas = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+    canvas.paste(scaled_full, (best["paste_x"], best["paste_y"]), scaled_full)
 
     # Dilate keep_ext by 1 grid cell (4px) so full-res soft edges of kept pop-outs are never nicked
+    keep_ext = best["keep_ext"]
     keep_dilated = bytearray(keep_ext)
     for gy in range(gh):
         row = gy * gw
@@ -374,6 +495,7 @@ def build_dynamic_ring_subject(
     # Apply final mask:
     # - Inside R_inner: always keep
     # - Outside R_inner: keep if in keep_dilated, otherwise cleanly anti-alias clip to R_inner
+    cx = cy = r_half
     feather = 2.0
     px = canvas.load()
     for y in range(size):
