@@ -45967,6 +45967,78 @@
           }
         }
       }
+    },
+    "wBWh3kFEDBTeqSVu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/ilgrunthin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/ilgrunthin.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/ilgrunthin.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "V90ggUnKvweg3G0q": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/irrokcis-arudora.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/irrokcis-arudora.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/irrokcis-arudora.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ZaC0d2uDojDe1x49": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/bastion-of-blasphemies-bestiary/jazlin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/jazlin.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/bastion-of-blasphemies-bestiary/jazlin.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
     }
   }
 }
