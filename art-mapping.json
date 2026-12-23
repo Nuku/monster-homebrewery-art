@@ -50438,6 +50438,30 @@
         }
       }
     },
+    "BdvjgMl2q7FcLpv0": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/bagman.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/bagman.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/bagman.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "k8oxp2Qnyz9kX0zi": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/bannik.webp",
       "token": {
@@ -50606,6 +50630,30 @@
         }
       }
     },
+    "hWbHU0IoBEfR7B6S": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/choxani.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/choxani.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/choxani.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "N8ekzW9snBA2YAKv": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/cu-sith.webp",
       "token": {
@@ -50619,6 +50667,54 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/cu-sith.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "OAgluC3XpGlOXUqi": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/dream-builder.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/dream-builder.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/dream-builder.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "FWhZaWdZ3E6lnoPc": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/escorite.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/escorite.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/escorite.webp",
             "scale": 2
           }
         },
@@ -50678,6 +50774,222 @@
         }
       }
     },
+    "Kwa53iv2F3jAK2QQ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/fear-eater.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/fear-eater.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/fear-eater.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "U1M2zBQDdujMnLaj": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/frog-prince.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/frog-prince.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/frog-prince.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "CSPuBqtPITQt43Md": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/gathlain-wanderer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/gathlain-wanderer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/gathlain-wanderer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "0ur89TYHDZrUJk7C": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/gerbie.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/gerbie.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/gerbie.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "yFPohHNGVucwfBjP": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/goodfellow.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/goodfellow.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/goodfellow.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "0CfWLOgjxmhxdHCP": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/green-knight.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/green-knight.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/green-knight.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "24AVYYqxzBre2kvt": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/gremlin-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/gremlin-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/gremlin-swarm.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6GMXocJzgUD2sOH7": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/grit-flinger.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/grit-flinger.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/grit-flinger.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Pnw71fJ41j6Wx62M": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/harmona.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/harmona.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/harmona.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "oA0TvZTBykRH4I81": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/hobkins.webp",
       "token": {
@@ -50702,6 +51014,126 @@
         }
       }
     },
+    "ZecMj0c4rsGE4Sgg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/house-spirit-mob.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/house-spirit-mob.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/house-spirit-mob.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "sp0CZ8B2IPw3bBVi": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/huldra.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/huldra.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/huldra.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "yRav7UU6EWIa5ify": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/hungersome-wolf.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/hungersome-wolf.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/hungersome-wolf.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "OUMXUPBgW4Um4kWE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/jack-o-lantern.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/jack-o-lantern.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/jack-o-lantern.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7e4o1BIC0ghLnSvJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/jubjub-bird.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/jubjub-bird.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/jubjub-bird.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "MwoG5pI76PtRHxdt": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/kaztili.webp",
       "token": {
@@ -50715,6 +51147,150 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/kaztili.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "L00dnI4OEcv9eNnK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/kikimora.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/kikimora.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/kikimora.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "qtnivtaTix3i26AA": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/kirakor.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/kirakor.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/kirakor.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "dtkq45qf18bENXBd": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/kishi.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/kishi.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/kishi.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "jPaj112bxeLz09IG": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/laluxi.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/laluxi.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/laluxi.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "73qJxJK8ES4Tbp2k": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/lurker-in-light.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/lurker-in-light.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/lurker-in-light.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "CHLE0BV8wQJY4ksk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/mari-lwyd.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/mari-lwyd.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/mari-lwyd.webp",
             "scale": 2
           }
         },
@@ -50811,6 +51387,30 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/murxie.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "zsITxVss3vTQHISh": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/nornhound.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/nornhound.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/nornhound.webp",
             "scale": 2
           }
         },
@@ -50942,6 +51542,54 @@
         }
       }
     },
+    "V4LgaSGz7HxJOqNL": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/pech.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/pech.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/pech.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "DYEYJ6EgPBdbQBgb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/poludnica.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/poludnica.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/poludnica.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "JqyXxOsihGPVXUGp": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/puka.webp",
       "token": {
@@ -50955,6 +51603,102 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/puka.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "mPkL7Lf5pWLDx0EC": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/puntzelken.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/puntzelken.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/puntzelken.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "avBb4LvR3TsYpXma": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/queen-sluagh.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/queen-sluagh.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/queen-sluagh.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7XDFMHgHblF9VmKq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/remacera.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/remacera.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/remacera.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "B1sTJ8lGRAKrlSsE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/sangoi.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/sangoi.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/sangoi.webp",
             "scale": 2
           }
         },
@@ -50990,6 +51734,30 @@
         }
       }
     },
+    "55RG6fwfmI6a3dsl": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/selkie.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/selkie.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/selkie.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "60jcsO7Y560sdQXQ": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/shadow-collector.webp",
       "token": {
@@ -51004,6 +51772,174 @@
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/shadow-collector.webp",
             "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "uURI8Netd0ytD9vc": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/sluagh-reaper.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/sluagh-reaper.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/sluagh-reaper.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "v8SxM19Ut7FIoPkb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/sorrow-stitcher.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/sorrow-stitcher.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/sorrow-stitcher.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "brcIp8Wzt79vd4zd": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/sporgout.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/sporgout.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/sporgout.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "gdBGnxYMTBzDo2tS": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/spriggan-stooge.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/spriggan-stooge.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/spriggan-stooge.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "CZTA1vVH32rEzm0e": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/sprilbrahn.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/sprilbrahn.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/sprilbrahn.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "EXyfhhX9GLOnK1uZ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/spring-heeled-jack.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/spring-heeled-jack.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/spring-heeled-jack.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "jg3zwRzVRodwUrk0": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/sprite-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/sprite-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/sprite-swarm.webp",
+            "scale": 1.75
           }
         },
         "flags": {
@@ -51051,6 +51987,2072 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/summer-hora-queen.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "tO8gPTjYTHpFR9DL": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/svartalfar-first-blade.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/svartalfar-first-blade.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/svartalfar-first-blade.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ai7Q9vBHHAGj7uFE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/svartalfar-killer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/svartalfar-killer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/svartalfar-killer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "csOeQV91z6nVpNNG": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/svartalfar-shadowskein.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/svartalfar-shadowskein.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/svartalfar-shadowskein.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "luPebMfNmwtOZcWR": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/thrasfyr.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/thrasfyr.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/thrasfyr.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4yGwWSm3druh1lBJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/ujdavipr.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/ujdavipr.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/ujdavipr.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "qewQzwPpjFJj6srK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/veredram.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/veredram.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/veredram.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "BbIyNJDPkGKLK0Rt": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/vexgit.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/vexgit.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/vexgit.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ZYowX0im0QPWPmk3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/feybound-bestiary/wild-hunt-huntsmaster.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/wild-hunt-huntsmaster.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/feybound-bestiary/wild-hunt-huntsmaster.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
+  },
+  "pf2e.vaultlines-bestiary": {
+    "OWhKBvbdw48vr14d": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/aapoph-sovereign-guard.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/aapoph-sovereign-guard.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/aapoph-sovereign-guard.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "bYisi5jONRSvoVn0": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/aksayla.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/aksayla.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/aksayla.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "xfcFXLbadD3KdlHW": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/ancient-lerritan.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/ancient-lerritan.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/ancient-lerritan.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "nAMAiOCZluFXmDk3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/apokira.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/apokira.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/apokira.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Fi8TWhB3HnrOnDEp": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/avatar-of-yig.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/avatar-of-yig.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/avatar-of-yig.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JE5YbjQhHhplMCMv": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/ayindilar-occultist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/ayindilar-occultist.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/ayindilar-occultist.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "8UKq8LMCdQC9e9A9": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/ayindilar-wanderer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/ayindilar-wanderer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/ayindilar-wanderer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "1BegFoLz2oEj9Xwa": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/ayindilar-warden.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/ayindilar-warden.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/ayindilar-warden.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "1Pwd196thsS5GJBT": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/azotixo.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/azotixo.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/azotixo.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "aSklrL75r03WPttz": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/balance.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/balance.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/balance.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "a4UPfHUnMJ0hx8eS": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/baulrica.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/baulrica.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/baulrica.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4ISm82EYQeOndynw": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/bristle-spider.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/bristle-spider.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/bristle-spider.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6EFOGhVuzXRPTCq7": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/bristle-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/bristle-swarm.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/bristle-swarm.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "8VsozioTUTDVDjbk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/cern.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/cern.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/cern.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "eXjb0bH0DuUInEwR": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/clockwork-serpent-mage.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/clockwork-serpent-mage.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/clockwork-serpent-mage.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "c7eIYYuSJBxPKPZX": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/corundumite.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/corundumite.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/corundumite.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "LBQ6HA172kqS6aLp": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/daehalyan-mahethara.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/daehalyan-mahethara.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/daehalyan-mahethara.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "dXZgWKqeOITEB4L2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/death.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/death.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/death.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "DBTbqI9QQRtlJwWh": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/deathless-smith.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/deathless-smith.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/deathless-smith.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JvTQ0dXILTeHhnvj": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/doomcrier.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/doomcrier.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/doomcrier.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "asZ1RV9vO5HrVwH9": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/dragonfire-fly.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/dragonfire-fly.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/dragonfire-fly.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MKK1SVHr691Lptrr": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/echo-of-phreygia.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/echo-of-phreygia.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/echo-of-phreygia.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "fEvbge1I9eDCQ4Mt": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/eroded-vault-lifter.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/eroded-vault-lifter.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/eroded-vault-lifter.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "GBBVBEAsznP8A5gv": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/etumult.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/etumult.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/etumult.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "wnLNQTNlr5vF9TAc": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/facetal-branch.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/facetal-branch.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/facetal-branch.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4Tay9TOeLxDgyNlk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/facetal-node.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/facetal-node.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/facetal-node.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "vyIivVjYSc5MqpKU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/general-vesperix.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/general-vesperix.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/general-vesperix.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "KE5B8VaNDmtVUQDM": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/geomantic-incant.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/geomantic-incant.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/geomantic-incant.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "nQMyNbz4dNTN6Ij6": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/ghost-mold-zombie.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/ghost-mold-zombie.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/ghost-mold-zombie.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "P5SllHH1OmFDMOyk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/jotzi.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/jotzi.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/jotzi.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "oQhitWccXERg6Lfz": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/kajasiel-mahethara.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/kajasiel-mahethara.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/kajasiel-mahethara.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RRR7fbzzRSkMhdfS": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/knucklehead.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/knucklehead.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/knucklehead.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "2wgdPtpDGMX8xX02": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/lich-ritual-runes.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/lich-ritual-runes.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/lich-ritual-runes.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "oxG6lUvCTbOZw3eB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/life.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/life.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/life.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "qStWCL0wtOuQlqVy": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/mavanagiti.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/mavanagiti.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/mavanagiti.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "PtOucL1sONZbPicN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/monofilamental.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/monofilamental.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/monofilamental.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "vJ8g9vmnF0rAd0Ku": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/naptha-asavarre.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/naptha-asavarre.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/naptha-asavarre.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "jmd4E2VTi49monk2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/nowirvu.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/nowirvu.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/nowirvu.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Wv1Y7Vd7XWy42Akm": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/nuzial.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/nuzial.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/nuzial.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "koVSrlWmYpRe1Nwl": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/nyssaveth-she-who-hungers-in-gloom.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/nyssaveth-she-who-hungers-in-gloom.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/nyssaveth-she-who-hungers-in-gloom.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "trStjkh65uH0PQrW": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/palace-fleshwarper.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/palace-fleshwarper.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/palace-fleshwarper.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "mu3hGjDHB4ztcU9Y": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/primordial-echo.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/primordial-echo.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/primordial-echo.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "jePoe1TQgY52l689": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/radlight-cap.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/radlight-cap.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/radlight-cap.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "lelcAEPz7TWgSZBN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/risen-ydrei.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/risen-ydrei.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/risen-ydrei.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "iuDx6ENtP38Hly2W": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/sciardav.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/sciardav.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/sciardav.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Qhv1o0Ca8Ngqidq6": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/sciardav-hive-mother.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/sciardav-hive-mother.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/sciardav-hive-mother.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "02LnpU7UxBZhlORY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/sekmin-mummy.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/sekmin-mummy.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/sekmin-mummy.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "mIQZN2Evae5L10YX": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/shivver.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/shivver.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/shivver.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "IRwTMBMW1nQ69FGD": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/sicklight-wisp.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/sicklight-wisp.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/sicklight-wisp.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "k1JfPqmv1M8pJFD9": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/skeletal-guardian.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/skeletal-guardian.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/skeletal-guardian.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JzzGOet0bLWyDDcx": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/skeletal-thruneosaurus-rex.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/skeletal-thruneosaurus-rex.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/skeletal-thruneosaurus-rex.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "YO3aTYRNGXWiSRal": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/sorcerous-skull-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/sorcerous-skull-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/sorcerous-skull-swarm.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "nswnF0JlS00nmSGV": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/sourpuss.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/sourpuss.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/sourpuss.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4ybs36CLnaVub3lZ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/strangleroot.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/strangleroot.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/strangleroot.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "SlabO2qbzHYS3kA6": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/tajatizt.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/tajatizt.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/tajatizt.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "oxkRnBtH7K18WbVx": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/tenazki.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/tenazki.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/tenazki.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "OdMc4OvpnskAQ1xx": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/thash.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/thash.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/thash.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "v0YygDzZp5ruYnR3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/the-antediluvian.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/the-antediluvian.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/the-antediluvian.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "OGlPBAYK9bXOQSMo": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/tormented-lost-in-a-maze.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/tormented-lost-in-a-maze.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/tormented-lost-in-a-maze.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "sTV3pH4KWYceRElx": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/triaza.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/triaza.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/triaza.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "hoGpsBvp3AtFWDZb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/ukara-battlebite.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/ukara-battlebite.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/ukara-battlebite.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "GpkvCYGu1F9GWGTU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/vat-needler.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/vat-needler.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/vat-needler.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ih5lhthi562agQ6Q": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/vault-lifter.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/vault-lifter.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/vault-lifter.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "KV5JbNrtH19b8xdF": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/vemerak.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/vemerak.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/vemerak.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "K7v1B9PG2wag1Diz": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/warpigrade.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/warpigrade.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/warpigrade.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "aAdyHhE1GZgq3zfl": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/xiomorn-comm-trooper.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/xiomorn-comm-trooper.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/xiomorn-comm-trooper.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "gXmXSHG7IHbSYXs1": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/xiomorn-mag-trooper.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/xiomorn-mag-trooper.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/xiomorn-mag-trooper.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "1qRP8O4LLV3oQ4vQ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/xiomorn-rad-trooper.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/xiomorn-rad-trooper.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/xiomorn-rad-trooper.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "p0FegKDJwRnAG28H": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/xiomorn-scout-trooper.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/xiomorn-scout-trooper.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/xiomorn-scout-trooper.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "M0XGih5ZuzCQMth0": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/xiomorn-shock-trooper.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/xiomorn-shock-trooper.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/xiomorn-shock-trooper.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "oNbW2dfhdJK561SA": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/xiomorn-trooper.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/xiomorn-trooper.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/xiomorn-trooper.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "NdFz4aq7Dmfn62aw": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/xiomorn-vessel.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/xiomorn-vessel.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/xiomorn-vessel.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "W969KdxT9bFVxMJD": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/yig.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/yig.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/yig.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "DeHq6FQO3ESrLvsP": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/yig-s-faithful.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/yig-s-faithful.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/yig-s-faithful.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "npVtMi7oVCCyn98J": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/yiggite-serpentsworn.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/yiggite-serpentsworn.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/yiggite-serpentsworn.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "oSB9zE2VILq8rtA2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/yintro.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/yintro.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/yintro.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "L4B4RjVZLHnJAR6X": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/zyphaniss.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/zyphaniss.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/zyphaniss.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "a2SH3QsONU3f0BZ5": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/vaultlines-bestiary/zyss-assassin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/zyss-assassin.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/vaultlines-bestiary/zyss-assassin.webp",
             "scale": 2
           }
         },
