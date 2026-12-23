@@ -54064,5 +54064,2649 @@
         }
       }
     }
+  },
+  "pf2e.outlaws-of-alkenstar-bestiary": {
+    "eBM6yUAHDyEp8Ewi": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/lucky-lanks.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/lucky-lanks.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/lucky-lanks.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "zLy98F3VPHwJPgih": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/akrida.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/akrida.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/akrida.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "KCnloN7xxY0UOhML": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/alethsia.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/alethsia.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/alethsia.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Wr08A69Iu5pXNWXj": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/ambrost-mugland.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/ambrost-mugland.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/ambrost-mugland.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4tXjSKUChH1W9I6P": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/anjelique-loveless.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/anjelique-loveless.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/anjelique-loveless.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "c1v4Xb3x6nvpFmth": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/atticus.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/atticus.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/atticus.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "8jYqoyei7X2Bikb0": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/brighite-herexen.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/brighite-herexen.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/brighite-herexen.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "9Fmj4LRJ40803rEK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/bristlebane.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/bristlebane.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/bristlebane.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "5GgDdZKPHB0uJYEu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/broken-centurion.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/broken-centurion.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/broken-centurion.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "kJNnY2a4bu0Q7hnl": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/captured-dezullon.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/captured-dezullon.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/captured-dezullon.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "TLF3QsSKubSBsSOG": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/chemical-zombie.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/chemical-zombie.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/chemical-zombie.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "wHbf1jbqcHFY6rnj": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/chimeric-manticore.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/chimeric-manticore.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/chimeric-manticore.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "NR74QIX0qE7AeZmg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/clearwater-cleaner.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clearwater-cleaner.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clearwater-cleaner.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Lck0FIlp4kLFeLfg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/clockwork-brewer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clockwork-brewer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clockwork-brewer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "oriWalYkx3CUSPdN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/clockwork-buccaneer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clockwork-buccaneer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clockwork-buccaneer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RqV8n5CxdDQ6ZahH": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/clockwork-disposer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clockwork-disposer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clockwork-disposer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "661SdyR6HhzsmYJN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/clockwork-door-warden.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clockwork-door-warden.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clockwork-door-warden.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "e2YnAE6qJUkGRS6p": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/clockwork-fabricator.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clockwork-fabricator.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clockwork-fabricator.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "o2nLVCZVOacqkWus": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/clockwork-gunner.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clockwork-gunner.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clockwork-gunner.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "BbTS7MMkz0Ob7qAF": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/clockwork-handler.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clockwork-handler.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clockwork-handler.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RNvLscZ5sMpYzExB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/clockwork-hunter.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clockwork-hunter.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clockwork-hunter.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "dPVX37fMzAzb3mkv": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/clockwork-puppeteer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clockwork-puppeteer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clockwork-puppeteer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "V3la31QNaidyHUnU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/clockwork-shambler.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clockwork-shambler.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clockwork-shambler.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "WwDdD9FI3ololycu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/clockwork-shambler-horde.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clockwork-shambler-horde.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clockwork-shambler-horde.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "lM7vowMNtvLnz8Q6": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/clockwork-sphinx.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clockwork-sphinx.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/clockwork-sphinx.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "jaJxIGaNxmcLZ0jK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/compromised-door-warden.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/compromised-door-warden.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/compromised-door-warden.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "CNFAfmVoVebnj7bY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/corrupt-shieldmarshal-clan-pistol.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/corrupt-shieldmarshal-clan-pistol.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/corrupt-shieldmarshal-clan-pistol.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RpGReUxsaT8wCz2u": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/corrupt-shieldmarshal-jezail.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/corrupt-shieldmarshal-jezail.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/corrupt-shieldmarshal-jezail.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "irkdc3CACxbhd2MN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/cranium-preserver.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/cranium-preserver.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/cranium-preserver.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "zUHMrJZKcKIv6IpM": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/daelum.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/daelum.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/daelum.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "IX2EDNagTD0YEfS5": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/dewey-daystar.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/dewey-daystar.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/dewey-daystar.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "pgYXyo7Qs9b84bQh": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/disgorged-zombie.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/disgorged-zombie.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/disgorged-zombie.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "WtpeHbOQdK5CiaLf": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/drela.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/drela.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/drela.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "0hy54Fyobwdb7AGN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/follower-of-shumfallow.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/follower-of-shumfallow.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/follower-of-shumfallow.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "2IjwfgmGutHhpg7B": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/gilded-gunner-assassin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/gilded-gunner-assassin.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/gilded-gunner-assassin.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "aJCzNXYDKsTGyaaN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/gilded-gunner-goon.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/gilded-gunner-goon.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/gilded-gunner-goon.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "TDLiOXhnBxC0n3jr": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/gilded-gunner-safecracker.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/gilded-gunner-safecracker.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/gilded-gunner-safecracker.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "omcS9Zvq7ZDd35A2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/glass-buccaneer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/glass-buccaneer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/glass-buccaneer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "t60zBqM2apOZtOaC": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/glass-elephant.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/glass-elephant.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/glass-elephant.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RgGijwS8Z9fNFFO3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/glass-sentry.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/glass-sentry.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/glass-sentry.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ktnfNng6W5Welsn3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/glaz-nixbrix.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/glaz-nixbrix.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/glaz-nixbrix.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "3SvdfSjrr5jXMrjF": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/gold-tank-broker.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/gold-tank-broker.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/gold-tank-broker.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "vnZFO1jNZSJieqpo": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/gold-tank-investor.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/gold-tank-investor.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/gold-tank-investor.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "EjQYuMP3t0J4OI3I": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/gunmarshal.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/gunmarshal.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/gunmarshal.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "rN4Q66R0601txrHg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/hansin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/hansin.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/hansin.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "hm6S6xdvn0pL2t3D": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/headless-rustler.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/headless-rustler.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/headless-rustler.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "YsSpSUB1jeLSifFg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/i.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/i.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/i.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ChBr4WYIeCnRUbHL": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/ibrium.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/ibrium.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/ibrium.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "FMnoyAlVppHvcu8I": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/ioton-f6.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/ioton-f6.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/ioton-f6.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "GyrL5Q66shXthhZL": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/irkem-dresh.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/irkem-dresh.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/irkem-dresh.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "8KUB92Ljms7hS7vq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/kreeth-ni.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/kreeth-ni.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/kreeth-ni.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "zNlQRFJcijptkQQ4": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/leadsmith.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/leadsmith.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/leadsmith.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "T9vLIrNIbcNkYx1M": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/masu.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/masu.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/masu.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "2o6t3FioEbPT3M6U": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/mutant-bat.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/mutant-bat.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/mutant-bat.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ceKqkc0c86gh6cI1": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/mutant-desert-drake.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/mutant-desert-drake.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/mutant-desert-drake.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "BO72SUjG83p8p9UU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/mutant-giant-toad.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/mutant-giant-toad.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/mutant-giant-toad.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "5jRhf7NP9thQtYCe": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/ogre-slug.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/ogre-slug.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/ogre-slug.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JuN7m62ohqdb4mL5": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/palzu.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/palzu.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/palzu.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "GmK9VzDtB1i7pmGI": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/parsus.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/parsus.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/parsus.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "3dL5oBOLaFaAmDR4": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/powderkeg-punk-bombardier.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/powderkeg-punk-bombardier.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/powderkeg-punk-bombardier.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7qaFFvXAYHp2G0CX": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/powderkeg-punk-gunner.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/powderkeg-punk-gunner.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/powderkeg-punk-gunner.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "34HKPYSau0ugfMTv": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/prairie-drake.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/prairie-drake.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/prairie-drake.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "aT6c5oEPV8U5zfRD": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/pyronite-ooze.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/pyronite-ooze.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/pyronite-ooze.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "R9DlBcLJ5YbrXSuQ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/roxy.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/roxy.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/roxy.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "X4tOSkr3WLvh0NIN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/rust-ooze.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/rust-ooze.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/rust-ooze.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "TfyWBoNpR1iNBcLV": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/sabora-sharkosa.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/sabora-sharkosa.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/sabora-sharkosa.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "q7bUVljOk9Xy55Bt": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/scarecophagus.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/scarecophagus.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/scarecophagus.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "SuFVqL1LRxsGWB1B": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/shock-zombie.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/shock-zombie.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/shock-zombie.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "5B6jpwqblxrqJHog": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/shoma-lyzerius.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/shoma-lyzerius.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/shoma-lyzerius.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "3BFECcR5ggVH69Gu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/skeletal-crocodile.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/skeletal-crocodile.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/skeletal-crocodile.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "A1o0TVBwnrdFyKBz": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/slick.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/slick.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/slick.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "8zInanrJXHN6zmdq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/sludgespine-killer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/sludgespine-killer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/sludgespine-killer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "AAkT7x3eYV1hn1I6": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/smog-giant.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/smog-giant.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/smog-giant.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "UgaIxXmbPe7qcrNk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/smog-wraith.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/smog-wraith.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/smog-wraith.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "jXiIATJxyBLgjkm7": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/spellscar-sky-marauder.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/spellscar-sky-marauder.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/spellscar-sky-marauder.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "LhjQnXhGFWhWVdmg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/steaming-kingdom-bartender.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/steaming-kingdom-bartender.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/steaming-kingdom-bartender.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "VfFt5YAVe7d9fonE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/swee-pup.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/swee-pup.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/swee-pup.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "3ibFfE1X8thaWb8A": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/the-claws-of-time.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/the-claws-of-time.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/the-claws-of-time.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ENCh6fX1xGwwrjCf": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/trapjaw-tangle.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/trapjaw-tangle.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/trapjaw-tangle.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "UdgI6p5FlE7Xcrl7": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/vewslog.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/vewslog.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/vewslog.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "nFON8nzSt6wTcK9A": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/vivielle-ramslay.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/vivielle-ramslay.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/vivielle-ramslay.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "sUleYLWZG3O9LlKC": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/outlaws-of-alkenstar-bestiary/yeast-ooze.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/yeast-ooze.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/outlaws-of-alkenstar-bestiary/yeast-ooze.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
+  },
+  "pf2e.hells-destiny-bestiary": {
+    "kgycwEZ7ByvNVdMw": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/advodaza.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/advodaza.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/advodaza.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "kgycwEB7ByvNVdMw": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/alcabanoth.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/alcabanoth.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/alcabanoth.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "HvshmY1KE8p6a2ry": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/angelic-host.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/angelic-host.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/angelic-host.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RkRec3jq3kVw3Sbt": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/anguished-hellfire.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/anguished-hellfire.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/anguished-hellfire.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MHEoQsOgWmmEtIer": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/archheathen-s-fool.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/archheathen-s-fool.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/archheathen-s-fool.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "p7FX9rZtabV2TezU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/athervox.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/athervox.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/athervox.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "oMhBS7YPDTSWLSjg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/bdellavritra.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/bdellavritra.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/bdellavritra.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6FW3MILVXOy6mMrY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/crowncrusher-bulwark.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/crowncrusher-bulwark.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/crowncrusher-bulwark.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "cBX661jAttv6WWBL": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/divine-warden-army.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/divine-warden-army.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/divine-warden-army.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "2nNAWLXJC6MklMKD": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/dream-drowner.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/dream-drowner.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/dream-drowner.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "zQraVA7SUjd6qGNh": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/fiendish-mantis.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/fiendish-mantis.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/fiendish-mantis.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7IqiSn10q5ctmzys": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/first-class-cavalry.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/first-class-cavalry.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/first-class-cavalry.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "oRSpgjem7NFCsxPt": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/first-class-vordines.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/first-class-vordines.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/first-class-vordines.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "15TyWlbDQWNjMKeL": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/fog-hound.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/fog-hound.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/fog-hound.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "BlTEvlCUKPOfBYMR": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/gorthoklek.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/gorthoklek.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/gorthoklek.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "U0pKGj1yJemGAXyc": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/greater-hellcat.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/greater-hellcat.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/greater-hellcat.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "TB2tEOhonITJWcM0": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/hellfire-hydra.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/hellfire-hydra.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/hellfire-hydra.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "k8WIz2ewPr5c4ufQ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/hellknight-amalgamite.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/hellknight-amalgamite.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/hellknight-amalgamite.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "02AGznZTv5jjcnOg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/hellknight-sea-brigade.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/hellknight-sea-brigade.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/hellknight-sea-brigade.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "TsjXoxA1F21dpVfN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/merztorlegon.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/merztorlegon.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/merztorlegon.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7OHtBOjcVikNSo97": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/murderous-mannequin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/murderous-mannequin.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/murderous-mannequin.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "nIs0ovRqqu91DVWC": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/oath-howler.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/oath-howler.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/oath-howler.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "VfGqVfBayJxFMT41": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/page-and-chapter.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/page-and-chapter.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/page-and-chapter.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "G5OY8UMEOrbycZZc": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/quelaunt.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/quelaunt.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/quelaunt.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "PUPnGG406PanzIvL": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/stygian-serpent.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/stygian-serpent.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/stygian-serpent.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "gl2s2vXwFLBPgNCg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/talmandor.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/talmandor.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/talmandor.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "NR6G3uioSuMeR3IP": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/threshold-kerulkagon.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/threshold-kerulkagon.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/threshold-kerulkagon.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "GuiX0E1byR2pt7K4": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/vicious-levaloch-squad.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/vicious-levaloch-squad.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/vicious-levaloch-squad.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
   }
 }

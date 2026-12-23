@@ -10054,5 +10054,347 @@
       "visual": "A lean, intense amphibious humanoid man with shimmering blue-green scaled skin, delicate finned ears, and dark, damp flowing hair. Draped in water-stained slate-and-violet occult vestments edged with silver wave embroidery, he carries a wavy-bladed ritual dagger in one webbed hand. A swirling vortex of dark violet psychic energy and levitating water droplets orbits his free hand.",
       "pose": "Poised in a tense three-quarter full-body stance, ritual dagger held low at his side while his outstretched hand channels a spiraling vortex of water and psychic force."
     }
+  },
+  "pf2e.sky-kings-tomb-bestiary": {
+    "alchemist-ivy": {
+      "visual": "A massive tangle of thick, knotted dark-green carnivorous vines coiled into a hulking mound, sprouting broad glossy leaves and clusters of plump blood-red berries. Glowing amber and chartreuse alchemical sap oozes from split stems and coats its thorny tendrils, leaving faint trails of acrid vapor. Pale, sensitive feeder roots writhe beneath the base of the eyeless plant.",
+      "pose": "Three-quarter full-body view, rearing its thick central vines upward with two sap-dripping tendrils lashing forward to snare prey."
+    },
+    "algerschmick": {
+      "visual": "A stocky, small fey yard-spirit resembling a gruff, weathered little man with a tangled mossy-brown beard, bright shrewd eyes, and earth-stained hands. He wears a patched homespun wool tunic, a heavy soot-smudged leather work apron, and sturdy mud-caked boots suited for subterranean stables. A curved iron hoof knife gleams in his grip, and small brass grooming tools hang from his belt.",
+      "pose": "Three-quarter full-body stance, crouched slightly forward with one boot braced and the curved hoof knife held ready in a wary, protective posture."
+    },
+    "alkepsur": {
+      "visual": "A translucent, pale-blue and silver spectral dwarf clad in archaic stone-trimmed ceremonial robes, with a long intricately braided beard drifting like smoke. Faint motes of ancient tomb dust and ethereal mist swirl where the apparition's lower legs fade into air. In one spectral hand gleams an ornate, rune-etched ghostly clan dagger.",
+      "pose": "Three-quarter full-body view, hovering just above the floor while thrusting the ghostly clan dagger forward in an indignant, defensive guard."
+    },
+    "anarchic-living-graffiti": {
+      "visual": "A flat, jagged humanoid figure peeled free from subterranean stonework, composed entirely of wet, layered paint splatters in defiant crimson, ochre, teal, and charcoal black. Dripping brushstrokes form wild angular limbs, a grinning stenciled face, and rebellious dwarven glyphs etched across its torso. Fresh droplets of bright pigment fling off its rough, textured edges.",
+      "pose": "Three-quarter full-body stance, lunging sideways with one paint-splattered fist cocked back and the other slinging a wild arc of wet pigment."
+    },
+    "ancestor-statue": {
+      "visual": "A heavy, life-sized dwarven guardian sculpted from weathered dark granite and aged bronze-inlaid stone, depicting a stern elder with a broad geometric braided beard. Deep-carved ceremonial plate armor and ancestral runes cover its rigid torso, marked by hairline fractures from centuries in a crypt. Its massive stone fists are chipped and worn from crushing intruders.",
+      "pose": "Three-quarter full-body stance, striding heavily forward with one granite foot planted and a colossal stone fist raised to smash downward."
+    },
+    "ancestral-echo": {
+      "visual": "A luminous, semi-transparent silver-white spirit of an ancient dwarf dressed in traditional braided locks, heavy carved-pattern woolens, and a modest stone-clasped cloak. The apparition's stern face radiates quiet solemnity, its eyes glowing with soft pale-blue light. Wisps of cold mist and drifting memory-sparks trail from its fading lower body.",
+      "pose": "Three-quarter full-body view, floating serenely upright with one hand raised in a solemn warning gesture as spectral robes billow around it."
+    },
+    "ashrin": {
+      "visual": "A slender, chalk-white subterranean humanoid alchemist with snow-white hair, light-sensitive dark violet eyes, and subtle blackened demonic veins tracing her pale forearms and temples. She wears a soot-stained charcoal leather coat crisscrossed with heavy bandoliers of glowing yellow sulfur bombs and fiery crimson glass flasks. A curved dark-steel dagger rests in her off-hand alongside smoking alchemical vials.",
+      "pose": "Three-quarter full-body stance, pivoting swiftly with a glowing sulfur bomb raised to hurl and her dagger held low at the ready."
+    },
+    "blacknoon-apprentice": {
+      "visual": "A compact, grim-faced dwarf rogue clad in matte charcoal-gray studded leather armor and a dark hooded cloak designed to vanish in cavern shadows. Their dark braided beard is tucked tight beneath a cloth cowl, and green-tinted poison glistens along the edge of their shortsword. A compact composite shortbow and a quiver of dark-fletched arrows are strapped securely across their back.",
+      "pose": "Three-quarter full-body stance, crouching low in a nimble stalk with the poisoned shortsword angled forward for a sudden strike."
+    },
+    "bloodseeker-swarm": {
+      "visual": "A dense, churning cloud of dozens of plump, bloated crimson-and-ochre vampiric insects resembling oversized mosquitoes. Each creature sports four hooked barbed legs, buzzing veined translucent wings, and a gleaming needle-like proboscis slick with dark blood. Together they form a frantic, swarming mass of chitin and darting silhouettes.",
+      "pose": "Three-quarter full-body view of the swarming mass banking sharply forward in a tight, aggressive descending cloud."
+    },
+    "bronwyl-holloward": {
+      "visual": "A burly, hard-eyed dwarf clad in blackened steel-studded leather, riveted dark-iron pauldrons, and a grim charcoal tabard dusted with cavern grit. A heavy scar crosses his brow above a thick iron-gray beard bound with plain metal rings. He grips a brutal, soot-darkened forged iron light hammer built for interrogation and breaking bone.",
+      "pose": "Three-quarter full-body stance, leaning forward with shoulders squared and the iron light hammer hefted menacingly at chest height."
+    },
+    "caligni-assassin": {
+      "visual": "A gaunt, ash-pale subterranean humanoid wrapped in tattered layers of ink-black and charcoal cloth that fray into curling tendrils of living shadow. Half-masked and light-averse, the edges of their limbs subtly warp and blur with dark umbral distortion. One hand wears a blackened spiked gauntlet while the other grips a slender dark-steel throwing knife.",
+      "pose": "Three-quarter full-body stance, lunging low out of a swirl of shadow with the throwing knife poised to flick and the spiked gauntlet raised."
+    },
+    "corrupted-blade-spirit": {
+      "visual": "A wrathful, incorporeal phantom formed of churning violet-black smoke and crackling arcs of pale lightning coalescing around a pristine, rune-etched dwarven clan dagger. Hollow, burning white eyes glare from a jagged spectral cowl, and long wispy claws reach out from the billowing darkness. The floating relic dagger gleams with unnatural perfection at the heart of the haunt.",
+      "pose": "Three-quarter full-body view, surging upward around the levitating clan dagger with spectral claws outstretched and arcs of lightning snapping from its fingertips."
+    },
+    "crimson-worm-statue": {
+      "visual": "A massive, carved red-basalt and burnished crimson-stone construct shaped like a segmented subterranean cave worm. Its gaping circular stone maw bristles with jagged mineral fangs, and dark fissures along its armored stone throat ooze smaller writhing stony worm-shapes. Thick carved carapace rings taper down into a heavy, sweeping stone tail.",
+      "pose": "Three-quarter full-body view, coiling its heavy segmented stone body upward with jaws thrown wide and its massive tail poised to thrash."
+    },
+    "cultist-troop": {
+      "visual": "A sprawling, chaotic mob of wild-eyed subterranean fey cultists draped in ragged dark-dyed cloaks, bone trinkets, and twisted cavern-root crowns. Sharp-featured, horned, and gaunt, the frenzied crowd brandishes jagged iron knives, gnarled clubs, and rusted sickles. Flickering pale subterranean fungi and smeared dark paint mark their frenzied ranks.",
+      "pose": "Three-quarter full-body view of the unruly mob surging forward together in a jagged, snarling wave of raised weapons."
+    },
+    "dwarven-monster-hunter": {
+      "visual": "A broad-shouldered, battle-scarred dwarf mercenary wearing patched iron scale mail layered with tough subterranean beast pelts and trophy fangs. A thick, iron-ringed beard frames a fierce weathered face, and a heavy notched greataxe rests in both calloused hands. A strung composite longbow, quiver, and coils of climbing rope hang strapped across their back.",
+      "pose": "Three-quarter full-body stance, charging forward with knees bent and the heavy greataxe swung back over one shoulder for a cleaving blow."
+    },
+    "enraged-dream": {
+      "visual": "A violently churning, semi-translucent humanoid nightmare woven from bruised crimson, deep violet, and ash-black mist. Its distorted, howling visage shifts with furious phantom features, while extra twisted shadowy limbs and snapping nightmare tendrils lash from its torso. Jagged sparks of raw psychic static flare along its incorporeal edges.",
+      "pose": "Three-quarter full-body view, hovering aggressively forward with head thrown back in a silent roar and multiple shadowy tendrils whipping outward."
+    },
+    "ether-sprite-swarm": {
+      "visual": "A dazzling, chaotic flock of tiny, wickedly grinning subterranean fey with iridescent gossamer wings and bioluminescent cyan, violet, and magenta skin. Each minuscule sprite wears scraps of dark cavern silk, carries stolen glittering gemstones or trinkets at its waist, and brandishes gleaming needle-like blades. Trails of glowing luminous dust sparkle in their wake.",
+      "pose": "Three-quarter full-body view of the glittering swarm spiraling downward in a tight, dive-bombing flurry of tiny needles and glowing sparks."
+    },
+    "fazil": {
+      "visual": "A lithe, small reptilian subterranean scout with dusty slate-and-ochre scales, small swept-back horns, and sharp amber eyes. He wears a practical patched leather scout harness with pouches of caltrops and trap-wire, and a notched shortsword hangs at his hip. In his clawed hands he cradles a well-maintained light crossbow loaded with a dark-tipped bolt.",
+      "pose": "Three-quarter full-body stance, crouched low on clawed feet while aiming the loaded crossbow forward with a wary, ready posture."
+    },
+    "ferghaz": {
+      "visual": "A stern, translucent pale-jade spectral dwarf elder wearing an archaic forge-master's leather apron and heavy stone-patterned tunic. His long, meticulously braided ghostly beard flows over his chest, and his glowing eyes narrow in sharp disapproval. One spectral hand grips a softly luminous ghostly warhammer.",
+      "pose": "Three-quarter full-body view, floating upright with one finger raised in a stern scolding gesture while the other hand hefts the ghostly hammer."
+    },
+    "flames-of-taargick": {
+      "visual": "A towering, roaring elemental inferno shaped as a fierce column of blinding incandescent blue-and-white flame laced with molten gold embers. Whipping tendrils of superheated fire lash out from its blazing torso, while a crown of jagged blue fire-horns flickers atop its vague, furious visage. Intense shimmering heat waves and swirling ash-sparks radiate all around it.",
+      "pose": "Three-quarter full-body view, surging upward in a blistering leap with blazing blue tendrils sweeping outward and fiery motes trailing behind."
+    },
+    "four-tooth": {
+      "visual": "A gnarled, brutal dwarf wearing scarred dark-iron plates lashed over stained hide armor, with a wild matted beard and a snarling mouth reduced to four jagged fangs. Heavy iron shackles and sharp hooks dangle from his belt alongside worn subterranean trophies. In both scarred hands he wields a long, heavy spiked steel chain glistening with dark grime.",
+      "pose": "Three-quarter full-body stance, planted wide while whipping the barbed spiked chain in a wide, lethal arc across his body."
+    },
+    "giant-bloodseeker": {
+      "visual": "A hound-sized, grotesque flying vampiric insect with a mottled rust-red and dark-brown chitinous thorax and bloated abdomen. Four long barbed legs dangle beneath buzzing veined translucent wings, and a rigid, blood-stained proboscis juts from its bulbous-eyed head. A fitted dark-leather cavalry saddle with tiny iron stirrups is strapped tightly to its back.",
+      "pose": "Three-quarter full-body view, hovering low in mid-flight with translucent wings blurred, barbed legs splayed to grab, and proboscis aimed forward."
+    },
+    "giant-leech": {
+      "visual": "A five-foot-long amphibious bloodsucking annelid with a glistening, slate-black and dark-olive segmented body coated in wet cave slime. Its muscular, tapered form ripples with dark ridges and pale underside markings. At its front gapes a wide circular sucker-maw lined with concentric rings of hooked ivory teeth.",
+      "pose": "Three-quarter full-body view, rearing its slimy front third upward from a damp crouch with its toothed circular maw stretched wide to strike."
+    },
+    "glacial-worm": {
+      "visual": "A colossal, blind subterranean worm plated in jagged, frosted pale-blue and snow-white chitin encrusted with sharp icicles and rime. Its enormous circular maw bristles with rows of translucent, ice-hard triangular teeth, while its massive segmented body tapers without a stinger. Thick billows of freezing white mist pour from the seams of its frozen carapace.",
+      "pose": "Three-quarter full-body view, bursting upward in a towering S-curve with its frosted jaws gaping wide to swallow prey whole."
+    },
+    "gray-worm": {
+      "visual": "A gargantuan, death-warped subterranean cave worm armored in pitted ash-gray and pallid bone-colored carapace plates scarred by necrotic fissures. Its immense, eyeless head splits into a gaping maw of jagged slate-gray fangs, while faint wisps of cold dark vapor seep from its joints. Its thick segmented tail terminates in a wickedly curved venomous stinger dripping black ichor.",
+      "pose": "Three-quarter full-body view, rearing its massive ash-gray body forward with jaws snapped open and its venomous tail stinger arched overhead."
+    },
+    "hagegraf-royal-guard": {
+      "visual": "A heavily built, ash-skinned subterranean dwarf soldier with a stark white beard and angular, unadorned dark-steel plate armor forged for pure utilitarian strength. A stern helmet shades light-sensitive pale eyes, and a plain iron light hammer hangs at the waist. Both armored gauntlets grip a long-hafted heavy steel guisarme with a hooked blade.",
+      "pose": "Three-quarter full-body stance, braced firmly in a disciplined guard with the heavy guisarme angled forward to hook and topple a foe."
+    },
+    "heartbroken-dream": {
+      "visual": "A sorrowful, distorted humanoid silhouette coalesced from swirling indigo, pale silver, and bruised violet nightmare mist. Hollow, tear-streaked eyes weep dark ethereal wisps above a fractured, glowing rift pulsing where its heart should be. Elongated, grasping shadowy tendrils trail from its hunched shoulders and arms.",
+      "pose": "Three-quarter full-body view, drifting mournfully forward with head tilted in anguish and elongated nightmare tendrils reaching outward to ensnare."
+    },
+    "heldin-ulgincamp": {
+      "visual": "A sturdy, weathered dwarf clad in bronze-trimmed steel mail over dark slate-blue wool robes, with a neatly braided chestnut beard and resolute eyes. A carved stone ward-talisman hangs from a heavy iron chain across his chest. He wields a well-balanced forged steel warhammer etched with crisp dwarven binding runes.",
+      "pose": "Three-quarter full-body stance, standing stalwart with boots set wide and the rune-etched warhammer raised in a steady, defensive strike."
+    },
+    "hhrulkaz": {
+      "visual": "A hunched, muscular subterranean reptilian humanoid with mottled gray-green scaly hide, a jagged dorsal crest, and pale yellow predatory eyes. Draped in tattered dark hides, bone charms, and crude tribal fetishes, he radiates a faint sickly haze. One clawed hand clutches a stolen dwarven clan dagger while his toothy jaws gape in a resonant war-chant.",
+      "pose": "Three-quarter full-body stance, lunging forward with head thrown back in a fierce guttural chant, clan dagger angled low and free claw slashing."
+    },
+    "hrungul-ironeye": {
+      "visual": "A broad-shouldered, iron-gray-bearded dwarf veteran with a deeply scarred face and a burnished iron prosthetic eye gleaming beneath a furrowed brow. He wears heavy riveted dark-steel plate armor built for relentless frontline combat, with a light hammer strapped to his belt. In his hands he bears a broad steel longsword and a heavy, bossed iron tower shield.",
+      "pose": "Three-quarter full-body stance, advancing behind his raised bossed shield with the steel longsword drawn back for a disciplined thrust."
+    },
+    "hryngar-assassin": {
+      "visual": "A compact, slate-skinned subterranean dwarf killer clad in tight matte-black leather and riveted dark-steel gear studded with compact mechanical gadgets and smoked-glass goggles. A stark white beard is cropped short beneath a dark iron-buckled cowl, and a sleek steel dagger is strapped to the forearm. Both hands cradle a sophisticated dark-iron repeating heavy crossbow.",
+      "pose": "Three-quarter full-body stance, crouched agilely on the balls of the feet while leveling the repeating heavy crossbow for a lethal ambush shot."
+    },
+    "hryngar-battlepriest": {
+      "visual": "A stocky, ash-gray subterranean dwarf war-cleric clad in soot-blackened banded iron armor over charcoal vestments embossed with a stark dark-furnace emblem. Cold, fanatical eyes glare from beneath an angular iron helm, and heavy iron chains drape from his pauldrons. He wields a utilitarian forged iron light hammer faintly glowing with ember-orange runes.",
+      "pose": "Three-quarter full-body stance, striding relentlessly forward with the ember-lit hammer raised high to rally and command troops."
+    },
+    "hryngar-breccia-squad": {
+      "visual": "A tight, disciplined military phalanx of ash-skinned subterranean dwarf soldiers clad in matching unadorned gunmetal-gray scale armor and angular iron helms. Their stark white beards jut beneath lowered visors as they lock heavy rectangular steel shields into a wall of iron. Warhammers, picks, and loaded crossbows bristle from between their fortified ranks.",
+      "pose": "Three-quarter full-body view of the armored squad advancing in locked shield-wall formation with hammers and crossbows leveled forward."
+    },
+    "hryngar-forgepriest": {
+      "visual": "A grim, gray-skinned subterranean dwarf cleric wearing a heavy blackened leather forge apron over dark iron-ringed robes, with soot smudged across his brow and white beard. Heavy iron manacles and a stylized dark-furnace iron medallion hang at his belt. He grips a heavy, utilitarian forged iron light hammer radiating dull forge-heat.",
+      "pose": "Three-quarter full-body stance, stepping forward with one hand extended in a stern decree and the iron light hammer raised to strike."
+    },
+    "hryngar-king-s-agent": {
+      "visual": "A lean, pale-gray subterranean dwarf secret operative dressed in an unadorned dark slate coat over fitted charcoal leather and iron-knuckled gloves. Sharp, calculating eyes peer beneath a low dark brim, with a sleek hand crossbow and concealed dagger holstered neatly at the waist. Coiled iron-weighted bolas rest ready in one hand.",
+      "pose": "Three-quarter full-body stance, poised lightly on one foot while spinning the iron-weighted bolas with one hand and drawing the hand crossbow with the other."
+    },
+    "hryngar-officer": {
+      "visual": "A commanding, ash-skinned subterranean dwarf captain clad in heavy angular gunmetal plate armor and a stark, iron-clasped dark crimson cloak. A stern white-bearded face shows weathered authority beneath an open-faced steel helm, with a loaded crossbow slung across the back. One hand grips a utilitarian broad steel longsword while the other bears a reinforced iron shield.",
+      "pose": "Three-quarter full-body stance, striding forward behind a raised iron shield while pointing the steel longsword ahead in a sharp tactical command."
+    },
+    "hryngar-rager": {
+      "visual": "A heavily muscled, gray-skinned subterranean dwarf berserker with a wild white-streaked beard and scarred arms beneath brutal dark-iron studded hide armor. Fierce, pale eyes burn with relentless fury, and a heavy composite longbow with quiver is strapped across the back. Both massive hands grip a notched, utilitarian dark-steel greataxe.",
+      "pose": "Three-quarter full-body stance, surging forward in a furious charge with the heavy greataxe swung wide for a devastating cleave."
+    },
+    "hryngar-skull-collector": {
+      "visual": "A grim, ash-gray subterranean dwarf executioner wearing a dark iron-riveted hood and heavy blackened leather coat draped with a macabre belt of small bleached trophy skulls. Cold, pitiless eyes peer through the hood's shadow above a braided gray beard. Both gauntleted hands heft a massive, broad-bladed dark-steel executioner's greataxe.",
+      "pose": "Three-quarter full-body stance, planted solidly with the huge executioner's greataxe hoisted high across one shoulder, ready to deliver a beheading blow."
+    },
+    "hryngar-veteran": {
+      "visual": "A wiry, battle-scarred gray-skinned subterranean dwarf gang leader in worn dark leather armor, riveted bracers, and a weathered hooded cloak. Shrewd, light-sensitive eyes glint beneath a scarred brow, with a braided leather sling and pouch of lead bullets tucked at the hip. A keen, utilitarian dark-steel shortsword rests low in a practiced grip.",
+      "pose": "Three-quarter full-body stance, shifting weight low and nimble with the shortsword angled forward and the free hand poised to draw."
+    },
+    "hyphae-tyrant": {
+      "visual": "A sinister, small fungal plant-spirit shaped like a hunched humanoid made of bruised purple and sickly cream mushrooms. A jagged, dark-capped toadstool crowns its head above glowing pale-amber eyes, while fibrous white mycelial tendrils trail from its gnarled limbs. Swollen, pulsing spore pods cluster along its shoulders and clutching hands.",
+      "pose": "Three-quarter full-body stance, hunched forward menacingly with one fungal hand extended to hurl a pulsing spore pod as tendrils writhe around its feet."
+    },
+    "jinkin": {
+      "visual": "A gaunt, foot-tall hairless gray-skinned subterranean gremlin with oversized tattered bat-like ears, hunched bony shoulders, and a cruel needle-toothed grin. Clad only in a ragged soot-stained loincloth and a twine belt of stolen trinkets, its pale skin is streaked with cavern dust. One wiry hand clutches a tiny jagged shortsword while the other holds sharp scraps of twisted metal.",
+      "pose": "Three-quarter full-body stance, crouched low like a skittering pest with the tiny shortsword poised to jab and jagged metal scrap raised to throw."
+    },
+    "juvenile-cave-worm-azure": {
+      "visual": "A large, aggressive subterranean worm plated in glossy deep-cobalt and sapphire-blue segmented carapace lined with slick, fin-like aquatic ridges. Its eyeless head ends in a gaping circular maw ringed with sharp ivory teeth, glistening with cavern water. Powerful undulating body segments taper into a heavy muscular tail built for swimming and burrowing.",
+      "pose": "Three-quarter full-body view, surging upward in a sinuous coil with water-slicked cobalt plates gleaming and toothed jaws snapped wide."
+    },
+    "juvenile-cave-worm-crimson": {
+      "visual": "A large, ferocious subterranean worm armored in jagged, volcanic scarlet-and-obsidian carapace plates faintly glowing orange along the segmented seams. Heat ripples subtly off its scorched hide as its circular, eyeless maw opens to reveal rows of dark charcoal-tipped fangs. Thick, heavy armored rings ripple with muscular power.",
+      "pose": "Three-quarter full-body view, rearing its scorched crimson body high in an aggressive lunge with jaws gaping wide to clamp onto prey."
+    },
+    "juvenile-cave-worm-glacial": {
+      "visual": "A large, ravenous subterranean worm encased in frosted pale-blue and snow-white chitinous rings dusted with sharp rime and tiny icicles. Its eyeless front splits into a circular maw of translucent, ice-sharp teeth, exhaling wisps of chill white vapor. Cold, jagged ridges run along its powerful undulating segments.",
+      "pose": "Three-quarter full-body view, lunging forward in a tight frozen coil with frost-rimmed jaws stretched open to bite and swallow."
+    },
+    "juvenile-cave-worm-gray": {
+      "visual": "A large, unnatural subterranean worm armored in pitted ash-gray and pallid bone-colored carapace plates veined with faint dark necrotic fissures. Its blind circular maw bristles with discolored jagged teeth, and a chill wisp of graveyard mist clings to its segmented hide. Lean and relentlessly aggressive, its heavy rings flex with eerie vigor.",
+      "pose": "Three-quarter full-body view, coiling low and striking forward with ash-gray plates bristling and its gaping jaws snapping outward."
+    },
+    "juvenile-cave-worm-rock": {
+      "visual": "A large, rugged subterranean worm encased in thick, mottled slate-brown and granite-gray carapace rings that closely resemble rough cavern stone. Dust and gravel cling to its armored segments, and its massive circular maw is lined with blunt, rock-crushing ivory teeth. Built for boring through solid earth, its body is dense and heavily muscled.",
+      "pose": "Three-quarter full-body view, bursting forward with stone-like segments arched high and its massive rock-grinding jaws thrown wide."
+    },
+    "krohan-possessed": {
+      "visual": "A sturdy, bearded dwarf cavern guide in worn brown leather travel gear whose eyes burn with eerie, luminous pale-cyan spectral light. Translucent wisps of restless ghostly energy curl around his shoulders and braided reddish-brown beard as spirits channel through him. In his hands shimmer a translucent phantom mining pick and a glowing ethereal hand crossbow.",
+      "pose": "Three-quarter full-body stance, braced rigidly forward with the glowing phantom pick raised and the ethereal hand crossbow leveled in a spirit-driven strike."
+    },
+    "krohan-veldollow": {
+      "visual": "A rugged, friendly-faced dwarf explorer dressed in patched dark-brown leather travel armor, sturdy iron-toed boots, and a weathered slate-gray cavern cloak. His thick reddish-brown beard is neatly braided with brass clasps, and a composite shortbow with a leather quiver hangs across his back. He grips a practical, well-used steel mining pick.",
+      "pose": "Three-quarter full-body stance, standing alert with weight balanced forward, holding the steel pick ready while glancing keenly ahead."
+    },
+    "lady-shimmersnip": {
+      "visual": "An enormous, large subterranean crab with an iridescent pearl, opalescent pink, and pale-blue mottled carapace that shimmers dimly in cavern light. Massive serrated pincers and eight jointed dark-blue legs support her broad shell, topped by dark stalked eyes. Several glistening, dark-olive parasitic leeches cling visibly along the edges of her lower carapace.",
+      "pose": "Three-quarter full-body view, scuttling sideways with both massive opalescent pincers raised high and snapped open in a territorial threat."
+    },
+    "larval-cave-worm-brood-azure": {
+      "visual": "A huge, writhing swarm of hundreds of foot-long, translucent pale-blue larval cave worms with soft, pallid glossy carapaces glistening with wet cavern sheen. Tiny circular tooth-lined maws snap ceaselessly from every squirming, semi-transparent body. Together they form a surging, ravenous carpet of pale sapphire-tinted grubs.",
+      "pose": "Three-quarter full-body view of the teeming translucent blue swarm surging forward in a churning, gnawing wave."
+    },
+    "larval-cave-worm-brood-crimson": {
+      "visual": "A huge, writhing swarm of hundreds of foot-long, translucent pale-pink and faint ember-tinted larval cave worms with soft pallid carapaces. Faint warm reddish organs glow dimly through their semi-transparent skins as tiny circular maws snap ravenously. The dense mass undulates like a living tide of heated larvae.",
+      "pose": "Three-quarter full-body view of the swarming ember-tinted larvae spilling forward in a frantic, gnawing torrent."
+    },
+    "larval-cave-worm-brood-glacial": {
+      "visual": "A huge, writhing swarm of hundreds of foot-long, translucent frost-white and pale icy-blue larval cave worms with delicate pallid carapaces dusted in cold rime. Tiny tooth-ringed maws snap endlessly as chilly wisps of vapor rise from the squirming heap. The dense brood moves as a relentless, pale frozen tide.",
+      "pose": "Three-quarter full-body view of the frosted translucent swarm rolling forward in a dense, snapping carpet."
+    },
+    "larval-cave-worm-brood-grey": {
+      "visual": "A huge, writhing swarm of hundreds of foot-long, translucent ash-gray and sickly bone-pale larval cave worms with soft pallid carapaces. Faint dark veins pulse beneath their semi-transparent hides while hundreds of tiny circular maws snap hungrily. A bleak, dusty pall clings to the churning mass of larvae.",
+      "pose": "Three-quarter full-body view of the ash-pale larval swarm surging relentlessly forward in a thrashing, gnawing mass."
+    },
+    "larval-cave-worm-brood-rock": {
+      "visual": "A huge, writhing swarm of hundreds of foot-long, translucent dusty-beige and pallid stone-tinted larval cave worms with soft hardening carapaces. Grit and cave dust coat their semi-transparent segments as tiny circular maws snap at anything moving. Together they form a massive, undulating carpet of ravenous subterranean grubs.",
+      "pose": "Three-quarter full-body view of the teeming earthen-pale swarm churning forward in a relentless, thrashing wave."
+    },
+    "mumkuh": {
+      "visual": "A decaying yet fiercely cunning female undead zombie lord with taut, mottled gray-green skin, sunken glowing yellow eyes, and matted dark hair. She wears tattered subterranean scale armor, corroded bronze bangles, and shredded dark burial wrappings. In one gnarled, rotting hand she grips a heavy iron-banded wooden club.",
+      "pose": "Three-quarter full-body stance, striding imperiously forward with one rotting hand raised to command lesser undead and the heavy club hefted to strike."
+    },
+    "narseigus-wormcaller": {
+      "visual": "An ash-skinned subterranean dwarf mystic draped in heavy dark robes layered with overlapping chitin plates resembling a cave worm's carapace. His stark white beard frames cold, fanatical eyes, and a thick, grotesque segmented worm-like tail coils out from beneath his tattered hem. One hand grips a gnarled bone-and-obsidian staff crowned with curved worm fangs.",
+      "pose": "Three-quarter full-body stance, leaning forward with the fang-topped staff raised to channel dark magic as his thick segmented tail lashes behind him."
+    },
+    "plague-zombie": {
+      "visual": "A shambling, bloated subterranean corpse with mottled gray-green rotting flesh split by weeping pustules and clusters of pale shelf-fungi erupting from its shoulders and jaw. Tattered, dirt-caked cavern rags hang from its hunched frame, and blackened fingernails tip its grasping hands. Sickly spore dust and foul mist drift from its gaping, broken-toothed mouth.",
+      "pose": "Three-quarter full-body stance, lurching heavily forward with arms outstretched to grab and fungal-crusted jaws snapping open."
+    },
+    "redcap-cavalry": {
+      "visual": "A wiry, wizened small fey rider with sharp cruel features, wild gray-streaked hair, and a pointed wool cap drenched in fresh dripping crimson blood. He wears a patched dark-leather riding harness, thick iron-shod boots with spurs, and ragged crimson-stained breeches. In both gnarled hands he grips a wicked, curved steel scythe.",
+      "pose": "Three-quarter full-body stance, crouched aggressively in a swift forward lunge with the curved scythe swept wide and an iron-shod boot braced."
+    },
+    "skibrellon": {
+      "visual": "A wicked, small fungal plant-spirit leader formed of dark-violet mottled mushrooms and twisted pale mycelium, crowned with a broad jagged toadstool cap. Glowing pale-green eyes peer from beneath its gill-lined brow, while parasitic cordyceps tendrils trail from its shoulders. It clutches a gnarled fungal shepherd's staff topped with glowing, pulsing spore sacs.",
+      "pose": "Three-quarter full-body stance, planting its spore-topped shepherd's staff firmly while thrusting its free hand forward to unleash a burst of spores."
+    },
+    "slime-puppeteer": {
+      "visual": "A grotesque, glistening aberration composed of translucent violet-and-amber gelatinous ooze shaped into a winged, tailed horror. Wide membranous slime wings flare from its back above a long, whipping gelatinous tail, while fine wiry nerve-tendrils dangle beneath its torso. Half-formed, unsettling humanoid facial contours ripple faintly across its slick surface.",
+      "pose": "Three-quarter full-body view, hovering menacingly with glistening slime wings spread wide, nerve-tendrils reaching downward, and its gelatinous tail coiled to strike."
+    },
+    "soulbound-doll-sky-king-s-tomb": {
+      "visual": "An eerie, foot-tall porcelain-and-wood mannequin doll styled as a miniature dwarven noble in faded dark velvet and tarnished gold braid. Hairline cracks spiderweb across its painted pale face around unsettlingly lifelike, cold glass eyes. Embedded prominently in its chest or throat sits a faintly glowing dark violet soul-focus gem.",
+      "pose": "Three-quarter full-body stance, stepping stiffly forward with head tilted unnaturally and small porcelain fists clenched to strike."
+    },
+    "soulbound-mauler-chaotic-evil": {
+      "visual": "A human-sized, heavily built articulated mannequin carved from jagged, splintered dark wood reinforced with rusted iron bands and cruel scratch-marks. Its carved face is twisted into a manic, sadistic leer, and its oversized jointed fists are scarred from violent brawling. Inside an exposed, ribbed chest cavity hangs a pulsing blood-crimson soul gem tethered by taut, crackling bands of pale ectoplasm.",
+      "pose": "Three-quarter full-body stance, lunging erratically forward with massive wooden fists raised to rend and crush."
+    },
+    "soulbound-mauler-chaotic-good": {
+      "visual": "A human-sized, sturdy articulated mannequin crafted from weathered warm-toned wood painted with faded bright folk-art patterns and trailing asymmetrical cloth ribbons. Its carved face wears an eager, wide-eyed expression of childlike curiosity, with stout copper-jointed fists. Within its open, exposed chest chamber floats a bright amber-gold soul gem suspended by shimmering ectoplasmic strands.",
+      "pose": "Three-quarter full-body stance, bounding briskly forward with one heavy wooden fist cocked and the other reaching out dynamically."
+    },
+    "soulbound-mauler-chaotic-neutral": {
+      "visual": "A human-sized, lopsided articulated mannequin assembled from mismatched panels of pale oak, dark walnut, and tarnished brass plates. Its blankly carved head tilts at an unpredictable angle above heavy, unevenly sized jointed fists. Suspended inside its open chest cavity by erratic wisps of ectoplasm gleams a shifting violet-and-teal soul gem.",
+      "pose": "Three-quarter full-body stance, pivoting unpredictably mid-stride with heavy mismatched fists swinging wide."
+    },
+    "soulbound-mauler-lawful-evil": {
+      "visual": "A human-sized, imposing articulated mannequin fashioned from stark polished ebony wood and sharp-edged blackened iron trim. Its severe, angular carved mask stares coldly ahead, and its heavy iron-plated fists are built for ruthless discipline. Inside its barred, open chest cavity hangs a cold dark-red soul gem bound by rigid, symmetrical bands of ectoplasm.",
+      "pose": "Three-quarter full-body stance, marching rigidly forward with squared shoulders and one iron-bound fist raised for a crushing blow."
+    },
+    "soulbound-mauler-lawful-good": {
+      "visual": "A human-sized, noble articulated mannequin carved from ivory-painted oak inlaid with clean brass filigree and tidy leather straps. Its serene, solemn carved face watches steadily above heavy, cleanly jointed wooden fists. Within its exposed chest chamber floats a radiant pale-gold soul gem held steady by luminous strands of ectoplasm.",
+      "pose": "Three-quarter full-body stance, planted firmly in a protective guard with both sturdy fists raised defensively."
+    },
+    "soulbound-mauler-lawful-neutral": {
+      "visual": "A human-sized, perfectly symmetrical articulated mannequin crafted from burnished ash wood with precision steel hinges and rivets. Its expressionless, stoic carved face is completely unadorned, matching its plain heavy jointed fists. Inside its open geometric chest cavity hangs a steady silver-white soul gem suspended by taut ectoplasmic bands.",
+      "pose": "Three-quarter full-body stance, advancing with measured, mechanical precision and one heavy fist drawn back to strike."
+    },
+    "soulbound-mauler-neutral-evil": {
+      "visual": "A human-sized, grim articulated mannequin built from soot-stained dark timber and corroded iron rivets, with heavy, club-like jointed fists. Its hollow-eyed carved visage wears a sullen, selfish scowl scarred by old burns. Inside its exposed, shadowed chest cavity pulses a sickly green soul gem tethered by smoky bands of ectoplasm.",
+      "pose": "Three-quarter full-body stance, hunching forward aggressively with heavy soot-stained fists swinging low to grab and batter."
+    },
+    "soulbound-mauler-neutral-good": {
+      "visual": "A human-sized, solid articulated mannequin carved from warm natural cedar wood accented with hammered copper joints and simple carved leaf motifs. Its gentle, earnest carved face looks outward above sturdy wooden fists. Within its open chest cavity glows a soft emerald-teal soul gem suspended by calm, flowing bands of ectoplasm.",
+      "pose": "Three-quarter full-body stance, stepping nimbly forward with knees bent and heavy cedar fists raised in a ready, resolute posture."
+    },
+    "soulbound-mauler-neutral": {
+      "visual": "A human-sized, unadorned articulated mannequin made of smooth-sanded pale birch wood joined by plain iron hinges and pegs. Its simple, blankly carved wooden face shows neither malice nor mercy, and its stout fists hang heavy at its sides. Inside its exposed chest chamber floats a pale opalescent soul gem tethered by faint translucent ectoplasm.",
+      "pose": "Three-quarter full-body stance, striding steadily forward with heavy wooden arms raised in a balanced, ready fighting posture."
+    },
+    "sporeborn-myceloid": {
+      "visual": "A medium-sized humanoid mushroom-creature overtaken by invasive parasitic fungi, its rubbery pale-purple hide split open by thick ropes of white fibrous mycelium. Clusters of swollen, rancid magenta spore pods erupt across its cap, shoulders, and fists, leaking a faint haze of violet spores. Its hollow eyes stare blankly under the control of the mycelial network.",
+      "pose": "Three-quarter full-body stance, lumbering forward stiffly with one spore-crusted fist raised to slam as clouds of purple dust drift from its shoulders."
+    },
+    "sporeborn-sheep": {
+      "visual": "A grotesque, shambling subterranean sheep carcass completely missing its head, its ragged gray-brown wool choked with creeping white mycelium, damp moss, and shelf fungi. Pulsing fungal tendrils and pale spore sacs sprout from the severed neck stump, exhaling a sickly yellow-green wheezing haze. Rot-darkened hooves and stiff, fungus-bound legs carry its bloated frame.",
+      "pose": "Three-quarter full-body stance, lunging awkwardly forward on stiff legs with fungal neck-tendrils writhing and spore-mist billowing ahead."
+    },
+    "sporeborn-skull": {
+      "visual": "A tiny, severed humanoid skull heavily encrusted with damp cavern moss, pale creeping mycelium, and clusters of tiny glowing yellow-green mushrooms. Luminous fungal spores swirl inside its hollow eye sockets and fractured jaw. Thin white mycelial wisps and a drifting cloud of toxic spore dust trail behind it as it hovers.",
+      "pose": "Three-quarter full-body view, bobbing fiercely forward through the air with jaw snapped open to spit a stream of glowing spores."
+    },
+    "stonemaker": {
+      "visual": "A low-slung, heavy-bodied subterranean reptile stretching thirteen feet long on eight thick, clawed legs. Rough slate-gray and stony-brown armored scales cover its back alongside a ridge of jagged mineral spines, giving it the look of living bedrock. Beneath a heavy brow, its eerie eyes burn with a bright, petrifying pale-green glare.",
+      "pose": "Three-quarter full-body stance, planted heavily on all eight clawed legs with its stony head lowered, jaws parted, and glowing green gaze locked forward."
+    },
+    "stoneriver": {
+      "visual": "A colossal, gargantuan celestial pangolin armored in overlapping plates of burnished brass and golden-bronze scales etched with glowing dwarven runes. Luminous sapphire-blue eyes shine with ancient wisdom above a tapered armored snout, massive earth-rending digging claws, and a long, heavily plated tail. Warm forge-fire light shimmers softly along the edges of its sacred metallic scales.",
+      "pose": "Three-quarter full-body stance, rearing slightly on powerful hind legs with rune-etched brass scales gleaming, massive claws spread, and its armored tail sweeping wide."
+    },
+    "toilforged-sentinel": {
+      "visual": "A towering, huge iron-and-steel war machine rolling on twin heavy spiked metal treads, forged with brutal utilitarian rivets and dark-furnace iconography. Its central barred iron cage roars with trapped orange-and-violet soul flames, venting acrid smoke from iron stacks on its back. Three heavy appendages protrude from its hull: a massive crushing iron hammer, a smoking flame-cannon, and a jagged mechanical grasping claw.",
+      "pose": "Three-quarter full-body view, rumbling relentlessly forward on twin iron treads with its flame-cannon leveled, crushing hammer raised, and grasping claw reaching out to snatch prey."
+    },
+    "tuom-molgrade": {
+      "visual": "A stocky, hard-eyed dwarf clad in soot-darkened chainmail beneath a heavy scarred leather apron, with a thick braided dark-brown beard streaked with gray. Stern, uncompromising features mark a seasoned subterranean taskmaster. In his right hand he grips a heavy forged steel warhammer, while his left holds a keen iron hatchet.",
+      "pose": "Three-quarter full-body stance, striding steadily forward with the steel warhammer cocked to swing and the iron hatchet held ready for a follow-up strike."
+    },
+    "ulat-kini-initiate": {
+      "visual": "A lean, slick-skinned amphibious subterranean fish-folk martial artist with mottled blue-green scales, bulbous pale-yellow eyes, and gill slits along the neck. Finned forearms and webbed feet end in long, razor-sharp ivory claws, while needle-like fangs line a wide mouth. Simple wrapped belts of woven dark cave-kelp and cured hide adorn their athletic frame.",
+      "pose": "Three-quarter full-body stance, poised in a fluid martial arts crouch with finned arms swept wide in a flowing, claw-first strike."
+    },
+    "ulat-kini-mindreaver": {
+      "visual": "A slender, pale teal-scaled amphibious subterranean fish-folk psychic with elongated cranial fins and eyes glowing with intense violet telepathic light. Draped in tattered dark-silk subterranean robes hung with carved coral and pale bone talismans, their slick hide shimmers faintly with psychic ripples. Sharp claws and needle-like fangs glint beneath their serene, alien visage.",
+      "pose": "Three-quarter full-body stance, gliding forward with one clawed hand raised near their glowing temple and the other projecting a rippling wave of violet psychic force."
+    },
+    "ulki": {
+      "visual": "A fierce, translucent silver-blue spectral dwarf warrior dressed in archaic ghostly chainmail and fur-trimmed spectral pauldrons. A broad, flowing ghostly beard frames a stern battle-ready visage lit by pale luminous eyes. Both spectral hands grip a massive, glowing ghostly greataxe trailing wisps of cold ectoplasm.",
+      "pose": "Three-quarter full-body view, hovering aggressively forward with the massive ghostly greataxe swept back for a sweeping ancestral cleave."
+    },
+    "unfeeling-empath": {
+      "visual": "A gaunt, small undead gnome with pale ash-gray dead skin, hollow tear-stained dark eyes, and wild hair faded to washed-out lavender and gray. Tattered, dirt-smudged traveler's clothes hang loosely from its thin frame, while faint multicolored wisps of stolen emotional energy swirl erratically around its trembling hands. Its mouth twists between a desperate grimace and a manic shriek.",
+      "pose": "Three-quarter full-body stance, leaning urgently forward with thin clawed hands reaching outward as swirling wisps of stolen aura flare around its head."
+    },
+    "veavieve": {
+      "visual": "A wicked, lithe small subterranean fey with pale-lavender skin, long pointed ears, and wild dark hair braided with thorny cave-roots and tiny pale mushrooms. She wears ragged layers of dark-moss and shadow-colored silks draped with bone beads and tarnished silver charms. In her slender hands she hefts a heavy, gnarled ironwood shillelagh club pulsing faintly with primal magic.",
+      "pose": "Three-quarter full-body stance, darting forward on light feet with the gnarled shillelagh swung high in a mischievous, vicious arc."
+    },
+    "voxnia": {
+      "visual": "A large, sinuous dark naga with a massive serpentine body covered in glossy midnight-black and deep-indigo scales. Her eerie, regal human-like female face is pale and cruel, framed by dark flowing hair, ornate gold-and-obsidian jewelry, and cold glowing golden eyes. Glistening venomous fangs peek from a haughty sneer as subtle arcane energy shimmers around her coils.",
+      "pose": "Three-quarter full-body view, rearing her glossy black coils upright with her jeweled head angled imperiously and fangs bared to strike."
+    },
+    "xulgath-ravening": {
+      "visual": "A gargantuan, frenzied mob of hunched subterranean reptilian humanoids with mottled gray-green scaly hides, jagged dorsal crests, and snarling fang-filled maws. Clad in ragged cavern pelts and smeared tribal paint, the chaotic crowd brandishes crude stone knives, bone clubs, and jagged claws while snapping wildly at each other and their foes. A faint sickly stench-haze hangs over their surging ranks.",
+      "pose": "Three-quarter full-body view of the snarling reptilian mob stampeding forward in a chaotic, fang-and-claw frenzy."
+    },
+    "zivzeb": {
+      "visual": "A nightmarish medium-sized shapeshifting aberration half-transformed from an ornate iron-bound dwarven stone-and-wood chest into a glistening, dark-violet fleshy mass. Dozens of glossy amber eyes blink erratically across its warped wooden and iron-banded surface above a jagged, splinter-toothed maw. Thick, adhesive purple pseudopods slick with clear slime lash out from its splitting seams.",
+      "pose": "Three-quarter full-body view, lurching open from its disguised chest form with toothed lid gaping wide and sticky pseudopods whipping forward to snare prey."
+    }
   }
 }
