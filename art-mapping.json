@@ -56132,6 +56132,30 @@
         }
       }
     },
+    "rEjKVZqLfEC5jdVV": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/aquatic-viper-vine.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/aquatic-viper-vine.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/aquatic-viper-vine.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "MHEoQsOgWmmEtIer": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/archheathen-s-fool.webp",
       "token": {
@@ -56145,6 +56169,30 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/archheathen-s-fool.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ZW8HmGzshP1wA1xJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/aspexia-rugatonn.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/aspexia-rugatonn.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/aspexia-rugatonn.webp",
             "scale": 2
           }
         },
@@ -56204,6 +56252,54 @@
         }
       }
     },
+    "7IqiSn10q9ctmzys": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/brimstone-corps.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/brimstone-corps.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/brimstone-corps.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "NZOqqzi4ThvJfpm8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/champion-of-asmodeus.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/champion-of-asmodeus.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/champion-of-asmodeus.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "6FW3MILVXOy6mMrY": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/crowncrusher-bulwark.webp",
       "token": {
@@ -56217,6 +56313,102 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/crowncrusher-bulwark.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "tNayeQ1obcNXoLNj": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/cultist-of-torment.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/cultist-of-torment.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/cultist-of-torment.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "IbvbPibwyao7gYLh": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/daidian-ruel.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/daidian-ruel.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/daidian-ruel.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "yixNj7rlxuH6L3bg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/deific-vessel-of-asmodeus.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/deific-vessel-of-asmodeus.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/deific-vessel-of-asmodeus.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "bf1gVRrQkDfKU2On": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/disciple-of-the-thread.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/disciple-of-the-thread.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/disciple-of-the-thread.webp",
             "scale": 2
           }
         },
@@ -56252,6 +56444,30 @@
         }
       }
     },
+    "RwK0eh7c0FZGHAh8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/dottari-excruciator-division.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/dottari-excruciator-division.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/dottari-excruciator-division.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "2nNAWLXJC6MklMKD": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/dream-drowner.webp",
       "token": {
@@ -56265,6 +56481,54 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/dream-drowner.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "zrzoj0L0ZwfCbHXr": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/elder-sweet-hag.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/elder-sweet-hag.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/elder-sweet-hag.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "0AW7BbU0geVPnCfO": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/elven-waverider-troop.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/elven-waverider-troop.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/elven-waverider-troop.webp",
             "scale": 2
           }
         },
@@ -56372,6 +56636,54 @@
         }
       }
     },
+    "ly9eBN3NVYuQfn8T": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/glittercrag-strix.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/glittercrag-strix.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/glittercrag-strix.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "rDPyK576gsRLZFeL": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/golden-fiend-sister.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/golden-fiend-sister.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/golden-fiend-sister.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "BlTEvlCUKPOfBYMR": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/gorthoklek.webp",
       "token": {
@@ -56385,6 +56697,30 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/gorthoklek.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "LcBtbiGZf9d6R2k9": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/grachius-alazario.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/grachius-alazario.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/grachius-alazario.webp",
             "scale": 2
           }
         },
@@ -56468,6 +56804,78 @@
         }
       }
     },
+    "zBLBcf920EzpZve3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/hellknight-dragoon-squad.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/hellknight-dragoon-squad.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/hellknight-dragoon-squad.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "kyfHWoDxuOkJfGEj": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/hellknight-hunter-squad.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/hellknight-hunter-squad.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/hellknight-hunter-squad.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "uXidfspAKUhZUmdd": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/hellknight-paralictor.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/hellknight-paralictor.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/hellknight-paralictor.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "02AGznZTv5jjcnOg": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/hellknight-sea-brigade.webp",
       "token": {
@@ -56481,6 +56889,222 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/hellknight-sea-brigade.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "TW3yT4azbVM6GV18": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/house-thrune-elite-infantry.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/house-thrune-elite-infantry.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/house-thrune-elite-infantry.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RHgSOud92ADrlg04": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/ignaro-vollai.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/ignaro-vollai.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/ignaro-vollai.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "lTXJpFCZDZTtVY3R": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/infernal-tide.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/infernal-tide.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/infernal-tide.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "xLxmvzs3cirsybw3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/kaisentia.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/kaisentia.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/kaisentia.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "UxXIgjkispdVsCox": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/liabriz-corborra.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/liabriz-corborra.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/liabriz-corborra.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "0Hng8SRW8VZVmZ67": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/majordomo-cizoboseth.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/majordomo-cizoboseth.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/majordomo-cizoboseth.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "xUcXP3LZPFwYQwR1": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/marala.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/marala.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/marala.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "1wH5Zqnq5SuSMtQw": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/mareshiah.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/mareshiah.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/mareshiah.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "kgLbyWMp0hiXkPfu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/meliar-aructus.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/meliar-aructus.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/meliar-aructus.webp",
             "scale": 2
           }
         },
@@ -56540,6 +57164,54 @@
         }
       }
     },
+    "gRy6Ci6zb1s4Nvy5": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/nemyra.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/nemyra.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/nemyra.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "P8Rd7OxbsyH9GmNM": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/nyvorlas-yandor.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/nyvorlas-yandor.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/nyvorlas-yandor.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "nIs0ovRqqu91DVWC": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/oath-howler.webp",
       "token": {
@@ -56553,6 +57225,78 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/oath-howler.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Xd3vwXHxGYrFB43X": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/obrimar.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/obrimar.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/obrimar.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JOYXVke4ESgbB9Bq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/ochiastis.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/ochiastis.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/ochiastis.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "O5v3PGh70M7nGTpm": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/oourax.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/oourax.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/oourax.webp",
             "scale": 2
           }
         },
@@ -56588,6 +57332,54 @@
         }
       }
     },
+    "GDjw3SstcYGdLzjz": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/palace-guard.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/palace-guard.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/palace-guard.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6P4BDBCf2590YTrQ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/pure-legion-squad.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/pure-legion-squad.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/pure-legion-squad.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "G5OY8UMEOrbycZZc": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/quelaunt.webp",
       "token": {
@@ -56601,6 +57393,150 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/quelaunt.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "uFM9iFdJCHFFlKeg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/racid-illito.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/racid-illito.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/racid-illito.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "5C7hkEe0ieCbGkVZ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/rayhnne.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/rayhnne.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/rayhnne.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "qsS9EAPMfav5mmzK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/reynard-hawk.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/reynard-hawk.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/reynard-hawk.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "mqDLr6NgxTwkGIhg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/rotrovio.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/rotrovio.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/rotrovio.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "5VwNNFHv7o3vFBbK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/sedacthy-warband.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/sedacthy-warband.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/sedacthy-warband.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Ma74LwDVshp1RZ1y": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/special-forces-unit.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/special-forces-unit.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/special-forces-unit.webp",
             "scale": 2
           }
         },
@@ -56660,6 +57596,78 @@
         }
       }
     },
+    "4iIpjKl1KThYRTgK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/tareth-ivici.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/tareth-ivici.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/tareth-ivici.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "s1n8ODrha9Dnr2e3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/the-foresworn.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/the-foresworn.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/the-foresworn.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6mdq7UV9gFXAEOpJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/thephrol.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/thephrol.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/thephrol.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "NR6G3uioSuMeR3IP": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/threshold-kerulkagon.webp",
       "token": {
@@ -56684,6 +57692,198 @@
         }
       }
     },
+    "efy0n774Fkc2UHE5": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/thrune-agent.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/thrune-agent.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/thrune-agent.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "jOASgCgSyk3enLfP": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/thrune-assassin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/thrune-assassin.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/thrune-assassin.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6OtvMTyXhxUdZI44": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/torment-binder.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/torment-binder.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/torment-binder.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "nN1fOQT8FDgbmQdx": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/ulat-kini-kidnappers.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/ulat-kini-kidnappers.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/ulat-kini-kidnappers.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JAwScVNFA5P8ttAg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/ulat-kini-scout.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/ulat-kini-scout.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/ulat-kini-scout.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "R34RybN7nVDrGkgz": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/urdun-gravelhands.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/urdun-gravelhands.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/urdun-gravelhands.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Gl5VnhnelHLLaYlg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/uro-adom.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/uro-adom.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/uro-adom.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "1y6sYotLFK9UxFAo": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/vanda-spitelash.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/vanda-spitelash.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/vanda-spitelash.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "GuiX0E1byR2pt7K4": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/vicious-levaloch-squad.webp",
       "token": {
@@ -56697,6 +57897,1088 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/vicious-levaloch-squad.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "U8sn8DRSb8bENEn6": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/vinculatti.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/vinculatti.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/vinculatti.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "GCaffz5WyKsrVPpo": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/vorrea-talminari.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/vorrea-talminari.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/vorrea-talminari.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "EQEkptGB09lv92mI": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/voulgarghas.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/voulgarghas.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/voulgarghas.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "uEyZiYMHXsmZT5P1": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/wretched-diabolist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/wretched-diabolist.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/wretched-diabolist.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JDkeGtpP71D8yvCE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/hells-destiny-bestiary/xoxren-killiani.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/xoxren-killiani.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/hells-destiny-bestiary/xoxren-killiani.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
+  },
+  "pf2e.sky-kings-tomb-bestiary": {
+    "F3l4OxG2u3z7G41E": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/algerschmick.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/algerschmick.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/algerschmick.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "cz1RF98nyHhEj3MN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/anarchic-living-graffiti.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/anarchic-living-graffiti.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/anarchic-living-graffiti.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "igzgRlwFmL8LnO4x": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/ancestor-statue.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/ancestor-statue.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/ancestor-statue.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MKMVa2UeDQOBu49a": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/bloodseeker-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/bloodseeker-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/bloodseeker-swarm.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "FQwprKNkOjmqYQCO": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/crimson-worm-statue.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/crimson-worm-statue.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/crimson-worm-statue.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Ss0SKInl10zbVV1Q": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/cultist-troop.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/cultist-troop.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/cultist-troop.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "U2UxLnrZ7wbtOftk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/ether-sprite-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/ether-sprite-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/ether-sprite-swarm.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "xbaQfH3eVSR1rGNd": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/flames-of-taargick.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/flames-of-taargick.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/flames-of-taargick.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "z6ppbqLxzV2yoVV8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/giant-bloodseeker.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/giant-bloodseeker.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/giant-bloodseeker.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "8mPOfXAKoc5FcPVI": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/giant-leech.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/giant-leech.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/giant-leech.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "rlIjgTlvztbgQwXw": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/glacial-worm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/glacial-worm.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/glacial-worm.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "lZQuFJzcKp6xXWm1": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/gray-worm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/gray-worm.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/gray-worm.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "cl4km3px8OJAniju": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/juvenile-cave-worm-azure.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/juvenile-cave-worm-azure.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/juvenile-cave-worm-azure.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "C12Xc3oWuku0aBKx": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/juvenile-cave-worm-crimson.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/juvenile-cave-worm-crimson.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/juvenile-cave-worm-crimson.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "eGNnA8XCvSgEsrkp": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/juvenile-cave-worm-glacial.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/juvenile-cave-worm-glacial.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/juvenile-cave-worm-glacial.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RVdRHveFJmeCscI6": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/juvenile-cave-worm-gray.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/juvenile-cave-worm-gray.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/juvenile-cave-worm-gray.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "K3ntlNb93mpukeZJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/juvenile-cave-worm-rock.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/juvenile-cave-worm-rock.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/juvenile-cave-worm-rock.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "0VMod1UuV6GIQozy": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/lady-shimmersnip.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/lady-shimmersnip.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/lady-shimmersnip.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "xkuTFMU6zN35gsae": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/larval-cave-worm-brood-azure.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/larval-cave-worm-brood-azure.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/larval-cave-worm-brood-azure.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "yy9hvwzwFsz7gxA2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/larval-cave-worm-brood-crimson.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/larval-cave-worm-brood-crimson.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/larval-cave-worm-brood-crimson.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "AzNWXvFzhPDpSyYL": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/larval-cave-worm-brood-glacial.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/larval-cave-worm-brood-glacial.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/larval-cave-worm-brood-glacial.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "pC2J4dh8hyuJSg1X": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/larval-cave-worm-brood-grey.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/larval-cave-worm-brood-grey.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/larval-cave-worm-brood-grey.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "fNmv72cAmZxc6HvN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/larval-cave-worm-brood-rock.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/larval-cave-worm-brood-rock.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/larval-cave-worm-brood-rock.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "rV042V7gXV9vzlXx": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/redcap-cavalry.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/redcap-cavalry.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/redcap-cavalry.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "KR4E8k1kmBKVRDyV": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/slime-puppeteer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/slime-puppeteer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/slime-puppeteer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "S8Y8Wj9EPYcFacI2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/soulbound-doll-sky-king-s-tomb.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/soulbound-doll-sky-king-s-tomb.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/soulbound-doll-sky-king-s-tomb.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "sRo7iGYaeXlvrYaf": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-chaotic-evil.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-chaotic-evil.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-chaotic-evil.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "pgmACk7oSLLzcKFk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-chaotic-good.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-chaotic-good.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-chaotic-good.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "F6bKfTVlILogO1FT": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-chaotic-neutral.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-chaotic-neutral.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-chaotic-neutral.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MkruJ1HB32levPMm": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-lawful-evil.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-lawful-evil.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-lawful-evil.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "NxheQz4Kx8NJMARD": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-lawful-good.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-lawful-good.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-lawful-good.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "WLrvwmPwZ21Upsvk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-lawful-neutral.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-lawful-neutral.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-lawful-neutral.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "cZyEE1iypPSNqVpx": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-neutral-evil.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-neutral-evil.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-neutral-evil.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "AOPgGVm9Az7AdCm8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-neutral-good.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-neutral-good.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-neutral-good.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "TpyiGFLgdJkl2aos": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-neutral.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-neutral.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/soulbound-mauler-neutral.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "zWtfGN6uugDaRtcS": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/stonemaker.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/stonemaker.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/stonemaker.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "f9LUTY5IXXZorYZG": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/stoneriver.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/stoneriver.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/stoneriver.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "fDHdZFb8u3beJixJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/toilforged-sentinel.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/toilforged-sentinel.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/toilforged-sentinel.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4xXCpXL4ChSGykq0": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/voxnia.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/voxnia.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/voxnia.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "wakAqAhokUT6qYxR": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/sky-kings-tomb-bestiary/zivzeb.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/zivzeb.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/sky-kings-tomb-bestiary/zivzeb.webp",
             "scale": 2
           }
         },
