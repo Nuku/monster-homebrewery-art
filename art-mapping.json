@@ -73832,6 +73832,54 @@
         }
       }
     },
+    "mcoOsewoxkLKY5vD": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/sun-warrior-brigade.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/sun-warrior-brigade.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/sun-warrior-brigade.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "EyRDvDy5hWX7fUFR": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/sunburst-corpse.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/sunburst-corpse.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/sunburst-corpse.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "T4e7jLh98B40c55m": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/ta-apundo.webp",
       "token": {
@@ -73870,6 +73918,54 @@
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/takulu-ot.webp",
             "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "m842SrbNueOnkFZk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/taon.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/taon.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/taon.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4AQPyk3UaGjqmmXx": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/tatterthread.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/tatterthread.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/tatterthread.webp",
+            "scale": 1.75
           }
         },
         "flags": {
