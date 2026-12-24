@@ -76569,6 +76569,102 @@
           }
         }
       }
+    },
+    "mS4CumAcPpkDdjrO": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-4-bestiary/greater-barghest-pfs-4-07.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-4-bestiary/greater-barghest-pfs-4-07.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-4-bestiary/greater-barghest-pfs-4-07.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "jJwEeklWJu49aXi7": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-4-bestiary/grim-rictus-bridge-guard.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-4-bestiary/grim-rictus-bridge-guard.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-4-bestiary/grim-rictus-bridge-guard.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "r77a464nSqsntQnv": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-4-bestiary/grim-rictus-robber.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-4-bestiary/grim-rictus-robber.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-4-bestiary/grim-rictus-robber.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "aOniinvqGZ6EUbyq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-4-bestiary/growling-shadow-drake.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-4-bestiary/growling-shadow-drake.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-4-bestiary/growling-shadow-drake.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
     }
   }
 }
