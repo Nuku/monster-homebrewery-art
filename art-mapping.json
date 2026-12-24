@@ -71048,6 +71048,510 @@
         }
       }
     },
+    "eY9eS7CIFXKxyq3q": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/alapolo.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/alapolo.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/alapolo.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ju9lwJqoqLLPJswc": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/alate-ant.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/alate-ant.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/alate-ant.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "0Gnj7jlSf4WLY0lA": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/anadi-fateweaver.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/anadi-fateweaver.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/anadi-fateweaver.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "no9k3lpGXgF3uzUV": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/anadi-lurker.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/anadi-lurker.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/anadi-lurker.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "zy69GWkQ4xS5y5O3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/anadi-seeker.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/anadi-seeker.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/anadi-seeker.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "OPLok0VMnWsmhF7K": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/ancient-rivener.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/ancient-rivener.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/ancient-rivener.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "vMy0FZGQnFwgHWtd": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/apocalypse-ant-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/apocalypse-ant-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/apocalypse-ant-swarm.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "wz2788pDzWe52BBE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/aspect-of-hunger.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/aspect-of-hunger.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/aspect-of-hunger.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "t5ir38Oait0lziq2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/aspect-of-insects.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/aspect-of-insects.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/aspect-of-insects.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "XsLYAnDjzpPeICkL": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/ba-aupa-mdoudu.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/ba-aupa-mdoudu.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/ba-aupa-mdoudu.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "U6EEfdbaodpYZfU6": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/biloko-reaver.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/biloko-reaver.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/biloko-reaver.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "c3vJuzMqHptfpi1d": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/binji.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/binji.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/binji.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "X1uJ0zSQ8TdHpBS5": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/boggard-hunter.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/boggard-hunter.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/boggard-hunter.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "CXtkMa5cGeAD8uvm": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/cataclysm-beetle.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/cataclysm-beetle.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/cataclysm-beetle.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "eWCArhCIUv1SvIyD": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/chromatic-ooze.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/chromatic-ooze.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/chromatic-ooze.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "3858pExfJPbMo4Vf": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/cookie.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/cookie.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/cookie.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "vTETJgwDLVK6bKQt": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/crawling-slurry.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/crawling-slurry.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/crawling-slurry.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "gegq5VUU7oBwwoWA": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/crimson-acolyte.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/crimson-acolyte.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/crimson-acolyte.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "wemtTy7ikoRXvguh": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/cyclops-bully.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/cyclops-bully.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/cyclops-bully.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "OC9ttUM3xalAJWSM": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/damibwa.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/damibwa.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/damibwa.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Cj0ra2zasTZCBRjJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/dimari-diji.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/dimari-diji.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/dimari-diji.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "bhmO8fRIHvD7b1lk": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/fire-pot-ubanu.webp",
       "token": {
@@ -71062,6 +71566,726 @@
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/fire-pot-ubanu.webp",
             "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "3oxQdcu3bKHKQCDA": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/formian-mageslayer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/formian-mageslayer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/formian-mageslayer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "i3xyq1muByR02dqa": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/formian-queen.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/formian-queen.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/formian-queen.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MtaFBwBwpvoTC1PH": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/formian-worker.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/formian-worker.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/formian-worker.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "lCvJquCqvZJVnafy": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/froglegs.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/froglegs.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/froglegs.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "XqifZ5APrSc8PqhP": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/gambulami.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/gambulami.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/gambulami.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "0Ve1reLmo36JXnCT": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/gbahali.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/gbahali.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/gbahali.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "TQyF26t10xdoqPWp": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/giant-goliath-beetle.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/giant-goliath-beetle.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/giant-goliath-beetle.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "U6LMDSZqlzAap72K": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/giant-mining-bee.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/giant-mining-bee.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/giant-mining-bee.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "z5hb3oj58QKMfGPk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/giant-silverfish.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/giant-silverfish.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/giant-silverfish.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "CUkPnLXw1H0e5NMe": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/giant-tsetse-fly.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/giant-tsetse-fly.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/giant-tsetse-fly.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "pJiD1DAiCFdVvnys": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/giant-worker-bee.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/giant-worker-bee.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/giant-worker-bee.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "1NcuNcLoCg0AaAYO": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/gluttonworm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/gluttonworm.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/gluttonworm.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "u9QNYbml4fF3htyZ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/gnagrif.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/gnagrif.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/gnagrif.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "xJPpzTfTABmT5C4i": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/golgopo.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/golgopo.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/golgopo.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "rJQx7C5BGqslgr4x": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/grave-karina.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/grave-karina.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/grave-karina.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6RJ0yESu2Bp2KDbw": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/great-grodair.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/great-grodair.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/great-grodair.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "M2YAGc36xzy8SAL7": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/grippli-jinxer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/grippli-jinxer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/grippli-jinxer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ErJQcWKeBm1aZ7Np": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/grippli-skirmisher.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/grippli-skirmisher.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/grippli-skirmisher.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "LBIK0gw2TzcLIDaJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/grouloop.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/grouloop.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/grouloop.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "SU6Y9fwxjwGgMuJK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/halbrux-far-sight.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/halbrux-far-sight.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/halbrux-far-sight.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "EYAcaqkQajIbvtLB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/hivebound-arboreal.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/hivebound-arboreal.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/hivebound-arboreal.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "NJclJai0QoEiR8wC": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/iobane-magus.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/iobane-magus.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/iobane-magus.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "q6PegBHxW3orhjyw": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/ironclad-annihilator-beetle.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/ironclad-annihilator-beetle.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/ironclad-annihilator-beetle.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "a7jc4LYwEzgdCP7H": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/ixame.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/ixame.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/ixame.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "OjqCx6nMwDuVLoqA": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/jackal-guard.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/jackal-guard.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/jackal-guard.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "gS4cbmOHsVy4HGzF": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/karumzek.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/karumzek.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/karumzek.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "vaNwzSxJXcIQqOS2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/karumzek-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/karumzek-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/karumzek-swarm.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "eKKp33z9z6U8alo9": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/khefak-scuttler.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/khefak-scuttler.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/khefak-scuttler.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "tvDUeXGTZWKUHr3V": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/kilia-mwibo.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/kilia-mwibo.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/kilia-mwibo.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "waXVDOOvff9GtAbq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/king-of-biting-ants.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/king-of-biting-ants.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/king-of-biting-ants.webp",
+            "scale": 1.75
           }
         },
         "flags": {
@@ -71120,6 +72344,78 @@
         }
       }
     },
+    "rtEPMrf6yPf8lsHp": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/kreekoss.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/kreekoss.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/kreekoss.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "zgd9SvS7CyWTHlBs": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/kurshkin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/kurshkin.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/kurshkin.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "uCmJpDlKY4s9CBiC": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/loakan.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/loakan.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/loakan.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "1EvapUGyK4aG29Co": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/mashkudu-the-bully.webp",
       "token": {
@@ -71133,6 +72429,78 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/mashkudu-the-bully.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "AYHh9p9ZJFM0ELK1": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/mpeshi.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/mpeshi.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/mpeshi.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "LdD9lYH5p8QTpcOV": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/mpondo.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/mpondo.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/mpondo.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "VUad8HXC87nC9OrZ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/mutated-sewer-ooze.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/mutated-sewer-ooze.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/mutated-sewer-ooze.webp",
             "scale": 2
           }
         },
@@ -71216,6 +72584,30 @@
         }
       }
     },
+    "uO8X1xEciIBuiL1C": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/old-thrasher.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/old-thrasher.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/old-thrasher.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "Z6BxAmAcOywNrwPE": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/onyiji.webp",
       "token": {
@@ -71240,6 +72632,342 @@
         }
       }
     },
+    "gOiaU4B29galdmu2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/pugwampi-sot.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/pugwampi-sot.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/pugwampi-sot.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "UOXavVdqiOPyB6xa": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/red-commander-ant.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/red-commander-ant.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/red-commander-ant.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "jDNrRPE2hTOssJcl": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/red-guard-ant.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/red-guard-ant.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/red-guard-ant.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MAy066x8JPjIRWyW": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/red-queen.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/red-queen.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/red-queen.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ooMCMjhvmIsOghH1": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/reth.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/reth.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/reth.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "SvOEczaYVWrASvSm": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/riding-frog.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/riding-frog.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/riding-frog.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "j1UkNX6saQfgGZpf": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/salathiss.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/salathiss.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/salathiss.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "91gGjbogGut3S3pg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/scrit.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/scrit.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/scrit.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "vVjsaFfYREz7bflO": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/serpentfolk-granitescale.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/serpentfolk-granitescale.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/serpentfolk-granitescale.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "WMeRC4WHogtHXnGG": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/serpentfolk-venom-caller.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/serpentfolk-venom-caller.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/serpentfolk-venom-caller.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "BBY1kxjWhzLDtF8c": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/shianshi-waymaker.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/shianshi-waymaker.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/shianshi-waymaker.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "hVBzcyoDCdTCM4E6": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/shobhad-enforcer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/shobhad-enforcer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/shobhad-enforcer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RJKVH3fxPEiTCwt5": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/shobhad-sniper.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/shobhad-sniper.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/shobhad-sniper.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "rSCb5qmvljAHZ65d": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/silverfish-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/silverfish-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/silverfish-swarm.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "ip0htomE6BytVw5h": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/skartitch-chip-tooth.webp",
       "token": {
@@ -71253,6 +72981,102 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/skartitch-chip-tooth.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "GDEJworKvYKhniBU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/sparkeater.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/sparkeater.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/sparkeater.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "KJA0II9Qdgx989MA": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/ssumzili.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/ssumzili.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/ssumzili.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "caOhluoshxMJwGoE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/stone-ghost.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/stone-ghost.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/stone-ghost.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "T4e7jLh98B40c55m": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/ta-apundo.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/ta-apundo.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/ta-apundo.webp",
             "scale": 2
           }
         },
@@ -71288,6 +73112,102 @@
         }
       }
     },
+    "lJUypzAZrt4OQUjv": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/terwa-chosen.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/terwa-chosen.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/terwa-chosen.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "tvgIPWALeCP3DXOb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/terwa-prodigy.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/terwa-prodigy.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/terwa-prodigy.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "np82jquWwQRzRdEp": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/terwa-star-reader.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/terwa-star-reader.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/terwa-star-reader.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "caSI33WvJJlF6qpb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/thasteron-khefak.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/thasteron-khefak.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/thasteron-khefak.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "6W8aW2Pw1j8d0Y4g": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/thiarvo-the-quick.webp",
       "token": {
@@ -71312,6 +73232,270 @@
         }
       }
     },
+    "QkT3Yr6mdnhVNJE8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/umbo.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/umbo.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/umbo.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "yBIeXuLhBROG84Ca": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/unshadowed-anchor-root.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/unshadowed-anchor-root.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/unshadowed-anchor-root.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "BsXzS2fooPorzqsV": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/unshadowed-haibram.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/unshadowed-haibram.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/unshadowed-haibram.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "yqZqz9sMK8LNolIB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/unshadowed-koride.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/unshadowed-koride.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/unshadowed-koride.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "NVeGEMmia7sVq7uj": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/unshadowed-mariama.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/unshadowed-mariama.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/unshadowed-mariama.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "9dsDwOspNTaUGoem": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/unshadowed-okoro.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/unshadowed-okoro.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/unshadowed-okoro.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "FlnxHvFneYttMJ7y": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/urbel.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/urbel.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/urbel.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "NfDN83AupuDwk33L": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/wereant-disciple.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/wereant-disciple.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/wereant-disciple.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "sxOuLaNH5VNsRFZf": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/wereant-poisoner.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/wereant-poisoner.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/wereant-poisoner.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "lcxS04lmWsTMn0Te": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/wereant-sentinel.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/wereant-sentinel.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/wereant-sentinel.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "zfo1oFWRg3A2BxTQ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/worknesh.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/worknesh.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/worknesh.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "lPZiWjIyk2YdhbOF": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/yonsuu.webp",
       "token": {
@@ -71325,6 +73509,30 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/yonsuu.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "pjnTEh0NVd1DB6jI": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/yorulu.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/yorulu.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/yorulu.webp",
             "scale": 2
           }
         },
