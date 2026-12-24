@@ -10778,5 +10778,925 @@
       "visual": "A vigilant human sentinel clad in weathered bronze-scale armor over a crisp indigo sash and practical leather greaves. A curved, heavy-bladed steel kukri rests firmly in one gauntleted hand, while a composite shortbow and full quiver hang slung securely across the back. Alert, steady eyes gaze out from beneath a flared bronze-rimmed helmet.",
       "pose": "Planted firmly in a watchful three-quarter defensive stance, curved kukri held ready across the chest with one knee bent to pivot at a moment's notice."
     }
+  },
+  "pf2e.age-of-ashes-bestiary": {
+    "accursed-forge-spurned": {
+      "visual": "A towering, giant-proportioned undead dwarf swollen with centuries of torment, its blackened iron-hard flesh cracked with glowing fissures of molten orange fire. Tangled white-hot chains wrapped in ghostly embers dangle from its heavy soot-caked blacksmith apron and massive iron gauntlets, while a smoking, skull-embossed warhammer rests in its grip. Its hollow eyes burn like stoked furnace coals beneath a jagged iron brow and a beard of drifting ash.",
+      "pose": "Hunched forward in a heavy three-quarter stance, swinging a blazing soul-bound chain in one hand while hoisting its massive warhammer to strike."
+    },
+    "aiudara-wraith": {
+      "visual": "A translucent, medium-sized spectral figure coalesced from fractured silver-blue starlight and swirling violet mist, its silhouette constantly flickering like a shattered mirror. Wisps of tattered, ghostly robes trail from its floating torso, etched with broken geometric archway runes that pulse with cold ethereal light. Its featureless face splits into hollow, luminous eyes and a silent shriek of anguish as tendrils of stolen soul-energy curl from its clawed hands.",
+      "pose": "Drifting midair in a sweeping three-quarter angle, reaching forward with elongated spectral claws as ribbons of astral mist billow behind it."
+    },
+    "alak-stagram": {
+      "visual": "A resolute young human warrior with short cropped dark hair, squared jaw, and a stern, disciplined gaze. He wears polished blackened-steel breastplate and pauldrons over a dark crimson-trimmed tabard, with leather-wrapped greaves and a bundle of iron-tipped javelins strapped neatly across his back. A heavy, two-handed steel greatsword with a crossguard forged like angular horns rests in his gauntleted hands.",
+      "pose": "Planted firmly in a confident three-quarter martial stance, gripping his greatsword diagonally across his chest as he prepares to advance."
+    },
+    "aluum-enforcer": {
+      "visual": "A fourteen-foot-tall humanoid guardian construct forged from riveted bronze plates, dark carved stone, and intricate brass filigree. A glowing sapphire crystal set deep within its broad chest pulses with bound spectral light, echoing the cold blue radiance shining through the narrow visor slits of its smooth metallic helm. Heavy, piston-like stone-and-metal limbs end in massive block-shaped fists etched with geometric wards.",
+      "pose": "Striding forward in an implacable three-quarter march, one massive brass-bound fist drawn back to deliver a crushing blow."
+    },
+    "animated-dragonstorm": {
+      "visual": "A huge, towering humanoid tempest formed from churning crimson clouds, jagged chunks of scorched basalt, and swirling shards of black volcanic glass. Blazing veins of scarlet lightning arc continuously across its broad torso and crown-like crest of jagged stone, while incandescent draconic fire glows from within its hollow chest. Its colossal fists are dense clusters of levitating, magma-veined rubble crackling with destructive storm energy.",
+      "pose": "Looming at a dynamic three-quarter angle, twisting its massive stormy torso to hurl a lightning-wreathed fist downward."
+    },
+    "barushak-il-varashma": {
+      "visual": "A tall, gaunt human sorcerer with olive skin, sharp predatory features, and a neatly trimmed dark beard framed by a high crimson-and-black desert collar. Flowing charcoal silk robes embroidered with gold chains and fiendish sigils drape over his thin frame, cinched with a brass-studded sash holding a curved ritual dagger. He carries a heavy iron-spiked morningstar while faint curls of acrid brimstone smoke rise from his ringed fingers.",
+      "pose": "Standing in a poised three-quarter stance, raising one hand in a wicked summoning gesture while holding his spiked morningstar at the ready."
+    },
+    "belmazog": {
+      "visual": "A bulky, medium-sized amphibian warlord with mottled dark-green skin overlaid by glossy black dragon scales along its hunched back and shoulders. Swept-back obsidian horns crown its broad, warty frog-like head, where glowing yellow eyes glare above wide fanged jaws dripping thick green acid and a barbed, coiled tongue. Clad in crude bone-and-hide jungle armor, its powerful webbed hands end in razor-sharp draconic claws.",
+      "pose": "Crouching low in a ferocious three-quarter lunge, jaws gaping to unleash an acidic roar with webbed claws outstretched."
+    },
+    "bida": {
+      "visual": "A huge, serpentine black-scaled dragon with an elongated, muscular body resembling an enormous constrictor serpent topped by broad, tattered bat-like wings. Its sleek obsidian scales glisten with an oily sheen beneath a horned, cunning reptilian skull with slitted golden eyes and rows of needle-sharp fangs. Though its four clawed legs are relatively small, its massive undulating coils bristle with dark dorsal ridges.",
+      "pose": "Coiled upward in a menacing three-quarter arc, wings flared wide and fanged head darting forward while its muscular tail prepares to constrict."
+    },
+    "blood-boar": {
+      "visual": "A massive, heavily muscled hunting swine with bristling ash-gray fur, ghastly pale skin showing dark pulsing veins, and glowing blood-red eyes. Unnaturally long, razor-sharp ivory tusks curve upward from its slavering snout, flecked with dried crimson. Heavy iron chains, spiked leather collars, and ragged manacles are strapped tightly across its broad shoulders and thick neck.",
+      "pose": "Charging forward in a furious three-quarter sprint, head lowered to gore with its wicked tusks as its iron chains whip behind it."
+    },
+    "bloody-blade-mercenary": {
+      "visual": "A rugged half-orc sellsword with weathered olive-gray skin, prominent lower tusks, and a jagged scar cutting across one eyebrow. Worn dark-brown studded leather armor stained with dried crimson covers his broad torso, paired with a notched steel longsword at his hip and a quiver of fletched arrows. A sturdy recurve shortbow is gripped tightly in his calloused hands.",
+      "pose": "Braced in a gritty three-quarter ranger's stance, drawing an arrow back on his shortbow with eyes narrowed on his quarry."
+    },
+    "bshez-sand-claws-shak": {
+      "visual": "A wiry, sun-bronzed human desert warrior with wind-whipped dark hair, keen eyes, and scarred forearms wrapped in weathered linen strips. Lightweight ochre lamellar armor and flowing crimson desert sashes cling to his lean frame, with steel-tipped javelins strapped diagonally across his back. Twin curved kukri blades etched with crackling sonic runes gleam in his hands as fine golden sand swirls around his boots.",
+      "pose": "Pivoting in a fluid three-quarter dual-wielding stance, slashing forward with one curved kukri while holding the other poised to parry."
+    },
+    "calmont": {
+      "visual": "A nimble, small-statured halfling rogue with tousled brown hair, sharp darting eyes, and a smirk of nervous cunning. Soot-smudged dark leather armor and a patched charcoal hooded cloak conceal a compact shortbow slung across his shoulder and a belt of lockpicks. He clutches a slender, matte-blackened steel dagger with practiced ease.",
+      "pose": "Hunched in an agile three-quarter crouch, leaning forward on the balls of his feet with his dagger held low and ready to strike."
+    },
+    "candlaron-s-echo": {
+      "visual": "An ethereal, translucent elven apparition composed of shimmering silver-blue mist and faint golden light, retaining the refined features of an ancient scholar-mage. Flowing spectral robes embroidered with luminous archway sigils drift weightlessly around its hovering form, dissolving into wispy trails at the hem. Pale telekinetic sparks orbit its outstretched, translucent hands.",
+      "pose": "Hovering gracefully in a three-quarter profile, one spectral hand raised to hurl telekinetic force while its misty robes billow around it."
+    },
+    "carnivorous-crystal": {
+      "visual": "A bizarre, medium-sized crystalline ooze consisting of translucent, glassy amber-and-indigo gel packed with thousands of shifting, razor-sharp mineral shards. Jagged prismatic crystals jut unevenly from its gelatinous mass, catching light like broken glass as they flex and slide smoothly through the viscous body. Its amorphous form hums faintly with a subsonic vibration that ripples its glistening surface.",
+      "pose": "Surging forward in a menacing three-quarter sprawl, extending a thick glassy pseudopod bristling with jagged crystal blades."
+    },
+    "charau-ka": {
+      "visual": "A small, feral ape-faced jungle warrior with coarse dark-brown fur, an elongated fang-filled muzzle, and bright, wild yellow eyes. Strings of carved bone beads, brightly colored jungle feathers, and crude hide wrappings adorn its wiry, hunched frame. It grips a notched iron sickle in one gnarled hand and a coiled, braided leather whip in the other.",
+      "pose": "Bounding forward in a frenzied three-quarter crouch, brandishing its curved sickle overhead while snapping its leather whip out to the side."
+    },
+    "charau-ka-dragon-priest": {
+      "visual": "A small, fire-touched simian zealot whose singed russet fur is heavily patched with glowing crimson dragon scales across its shoulders, brow, and long spiked reptilian tail. Thin trails of dark smoke curl from its nostrils and fanged jaws beneath fierce amber eyes, while charred hides and obsidian talismans hang from its belt. It wields a soot-blackened steel longsword shimmering with intense heat.",
+      "pose": "Leaping in a wild three-quarter stance, tail whipping behind it as it slashes forward with its flame-heated longsword."
+    },
+    "corrupt-guard": {
+      "visual": "A stocky, broad-shouldered dwarf soldier with a scowling scarred face, heavy brow, and a thick dark beard bound with tarnished iron rings. Dented dark-steel chainmail and a grim slate-gray surcoat cover his burly frame, with a composite shortbow strapped across his back. Both gloved hands grip the long iron-shod haft of a massive steel maul.",
+      "pose": "Planted in an intimidating three-quarter guard stance, swinging his heavy steel maul back over one shoulder ready to smash down."
+    },
+    "crucidaemon": {
+      "visual": "A sinister, medium-sized fiend with a sleek, athletic humanoid silhouette sculpted from cold, mirror-polished dark iron and burnished silver. Its sharp, emotionless metallic face is crowned by swept-back jagged ridges, with merciless pale eyes gleaming above a cruel grin. Heavy iron chains pierce straight through both wrists, tethering a pair of curved, wickedly serrated steel daggers.",
+      "pose": "Gliding forward in a lithe, predatory three-quarter stride, spinning both chained serrated daggers outward in a lethal arc."
+    },
+    "dalos": {
+      "visual": "A huge, twenty-five-foot-tall volcanic fey resembling a living, craggy mountain caldera wrought from jagged black basalt and glowing rivers of molten magma. Plumes of thick gray smoke billow from vents along its hunched, boulder-like shoulders and jagged crown, while fierce incandescent yellow eyes burn beneath a rocky brow. Its massive, lava-dripping stone fists crackle with blistering volcanic heat.",
+      "pose": "Towering in a thunderous three-quarter stance, hoisting a white-hot molten boulder high overhead to hurl at intruders."
+    },
+    "deculi": {
+      "visual": "A large, terrifying bat-like subterranean predator with leathery charcoal-gray wings spanning wide from a lean, sinewy torso. Its pale, completely eyeless skull features deep sensory pits and flared nostrils above a gaping maw of curved, blood-stained fangs. Wisps of living darkness cling to its tattered wing membranes and hooked climbing claws.",
+      "pose": "Swooping downward in a predatory three-quarter dive, shadowed wings flared wide and fanged jaws snapping open."
+    },
+    "dmiri-yoltosha": {
+      "visual": "A lean, disciplined female hobgoblin scout with slate-gray skin, sharp golden eyes, and close-cropped black hair beneath a weathered hood. Fitted dark leather armor and a mottled woodland cloak wrap her agile frame, with a composite shortbow and quiver slung neatly across her back. She holds a slender steel rapier in her right hand and a matching parrying dagger in her left.",
+      "pose": "Balanced in a sharp three-quarter duelist's crouch, extending her rapier forward while holding her parrying dagger close to her guard."
+    },
+    "doorwarden": {
+      "visual": "A large, stately construct sculpted from gleaming silvered steel and engraved iron, wearing an ornate smooth metallic mask and stylized elven-inspired plate armor. In one massive arm it bears an enormous, heavy metal door emblazoned with a circular shield boss as a towering bulwark. Its other gauntleted hand grips a finely forged steel longsword that doubles as a heavy locking bar.",
+      "pose": "Braced solidly in a resolute three-quarter defensive stance, planting its massive steel door-shield forward with its longsword leveled behind it."
+    },
+    "dragonscarred-dead": {
+      "visual": "A grim, medium-sized undead warrior clad in scorched, melted knightly plate armor fused to blackened bone and charred, smoldering flesh. Twin points of furious orange flame burn deep within its hollow eye sockets beneath a cracked, heat-warped visor. Both armored hands clutch a massive, jagged greatsword seared black and glowing along its edge with intense draconic fire.",
+      "pose": "Advancing in a relentless three-quarter battle stance, holding its fire-seared greatsword high in a sweeping two-handed cleave."
+    },
+    "dragonshard-guardian": {
+      "visual": "A large, breathtaking draconic construct sculpted entirely from faceted, luminous golden crystal encased within an intricate filigree frame of gleaming spun gold. Radiant amber light pulses from a brilliant crystalline heart inside its chest, refracting through its sharp faceted jaws, sweeping crystalline crest, and razor-edged claws. Its articulated gilded joints gleam with pristine, arcane craftsmanship.",
+      "pose": "Poised in a regal three-quarter predator's stance, golden crystal jaws parted to unleash a blinding breath of radiant energy."
+    },
+    "dragonstorm-fire-giant": {
+      "visual": "A huge, towering obsidian-skinned giant standing fifteen feet tall, crowned with a wild mane and braided beard of blazing orange-red embers. Scorched blackened-iron plate armor etched with glowing crimson draconic runes covers its immense muscular torso. It hefts a colossal iron greatsword wreathed in roaring fire and crackling scarlet storm lightning, with jagged throwing boulders strapped to its heavy belt.",
+      "pose": "Striding forward in a titanic three-quarter charge, swinging its lightning-wreathed flaming greatsword in a devastating arc."
+    },
+    "duergar-slave-lord": {
+      "visual": "A stocky, grim subterranean dwarf with ashen-gray skin, a bald scarred pate, pale glaring eyes, and a coarse white-streaked beard. Dark riveted iron scale mail draped with clinking steel manacles and chains covers his broad frame. He carries a notched iron hatchet at his hip and draws a heavy steel-tipped arrow on a darkwood composite longbow.",
+      "pose": "Anchored in a cold three-quarter hunter's stance, sighting down his drawn composite longbow with calculating malice."
+    },
+    "ekujae-guardian": {
+      "visual": "A lithe, dark-skinned woodland elf scout with intricate braided hair adorned with carved wooden beads and white geometric markings painted across the cheeks. Dressed in supple leaf-green and ochre jungle leathers draped with woven cloth sashes, the guardian moves with effortless grace. A tall curved wooden longbow is held ready, while twin daggers of gleaming silver and dull cold iron hang sheathed at the belt.",
+      "pose": "Crouched lightly in an alert three-quarter woodland stance, nocking an arrow to the tall longbow with eyes locked ahead."
+    },
+    "emaliza-zandivar": {
+      "visual": "A regal, imposing older human archmage with severe swept-back silver-streaked hair, sharp aristocratic features, and cold, commanding eyes. Opulent layered robes of deep crimson and burnished gold, featuring a high stiff collar and glowing arcane geometry along the trim, billow gracefully around her. She grips an ornate gold-and-crystal spellcaster's staff while hovering effortlessly inches above the ground.",
+      "pose": "Floating serenely in a haughty three-quarter stance, leaning lightly on her ornate staff while raising her free hand wreathed in golden arcane wards."
+    },
+    "emperor-bird": {
+      "visual": "A striking, six-foot-long jungle bird with an arched regal neck, piercing dark eyes, and a razor-sharp curved beak. Brilliant iridescent plumage of emerald, sapphire, crimson, and gold cascades from its tall feathered crest, broad wings, and sweeping fan-like tail. Concealed among the shimmering tail feathers are long, whip-like blades of polished white bone.",
+      "pose": "Strutting aggressively in a vibrant three-quarter display, wings half-spread and dazzling bone-bladed tail fanned high to lash out."
+    },
+    "falrok": {
+      "visual": "An emaciated, medium-sized undead ghoul with taut, corpse-gray skin, sunken glowing yellow eyes, and a wide rictus grin of elongated yellowed fangs. Tattered dark leather armor and a filth-stained hooded cloak hang loosely from its sinewy frame, trailing a faint sickly haze of grave rot. Its unnaturally long fingers end in jagged, blackened claws.",
+      "pose": "Crouching low in a predatory three-quarter stalk, body coiled to leap forward with both clawed hands outstretched."
+    },
+    "gerhard-pendergrast": {
+      "visual": "A swaggering, barrel-chested human explorer with a neatly waxed handlebar mustache, sun-weathered face, and a wide-brimmed colonial expedition hat. He wears a rumpled khaki linen coat over a sturdy brown leather vest, brass-buckled bandoliers, and high dusty riding boots, with a bulky brass-barreled blunderbuss slung across his back and a dagger at his hip. A long, coiled leather bullwhip is gripped confidently in his gloved hand.",
+      "pose": "Standing in a brash three-quarter adventurer's stance, cracking his bullwhip outward while cocking his free fist for a heavy punch."
+    },
+    "ghastly-bear": {
+      "visual": "A hulking, nine-foot-tall undead grizzly bear with patchy, rotting dark-brown fur sloughing off pale, desiccated muscle and exposed yellow ribs. Milky-white eyes glare from its tattered snout above slavering, fanged jaws dripping dark ichor. Massive paws tipped with long, dirt-caked claws tear into the earth beneath its heavy rotting bulk.",
+      "pose": "Rearing up in a horrifying three-quarter lunge, jaws wide in a guttural snarl as its massive clawed forepaws swipe downward."
+    },
+    "grauladon": {
+      "visual": "A sixteen-foot-long amphibious draconic predator with a heavy crocodilian build, thick mud-streaked olive-green scales, and jagged ridges running down its broad back and muscular tail. Its elongated, heavily armored snout bristles with interlocking yellow fangs beneath cold reptilian eyes, while foul greenish mist curls from its nostrils. Thick, stubby legs end in webbed, mud-caked claws.",
+      "pose": "Slithering low in a menacing three-quarter ambush stance, jaws snapping open and heavy spiked tail coiled to slam sideways."
+    },
+    "graveshell": {
+      "visual": "A large, grotesque amphibious beast dominated by a massive, moss-covered turtle-like shell studded with jagged bone spikes upon which a waterlogged skeleton is morbidly impaled. Beneath the rim of the shell, a sagging, pale-fleshed head watches with small, bright yellow eyes above a wide toothy maw twisted into a perpetual eerie grin. Four stubby limbs end in heavy, algae-caked claws.",
+      "pose": "Lumbering forward in a sinister three-quarter crouch, grinning jaws parted and algae-crusted claws raised to snatch unsuspecting prey."
+    },
+    "grippli-archer": {
+      "visual": "A small, agile two-foot-tall frog-like humanoid with vibrant leaf-green skin, oversized glossy red eyes, and long webbed toes built for gripping tree branches. Dressed in lightweight woven bark-cloth, vine wrappings, and a quiver of brightly fletched arrows, the scout blends seamlessly into jungle foliage. A finely crafted wooden shortbow is held at the ready, with a slender shortsword sheathed at the hip.",
+      "pose": "Perched in a nimble three-quarter crouch, drawing its wooden shortbow taut with sharp, patient focus."
+    },
+    "grippli-greenspeaker": {
+      "visual": "A small, gentle frog-like jungle mystic with mottled emerald-and-ochre skin, large expressive amber eyes, and long climbing toes. Woven jungle leaves, dried gourds, glowing moss pouches, and wooden totems drape over its modest woven tunic. It holds a gnarled, vine-wrapped wooden staff crowned with fresh blossoms while keeping slender wooden darts tucked into its sash.",
+      "pose": "Standing in a serene three-quarter stance, planting its flowering staff firmly as soft green natural energy gathers around its webbed hand."
+    },
+    "hellcrown": {
+      "visual": "A tiny, floating undead horror consisting of a battered, spiked blackened-steel knight's helmet with cruel glowing red eyes blazing inside its dark visor slit. Dangling beneath the empty steel rim like a macabre cloak is the ghostly, translucent shadow of a severed human spine. Wicked iron nails and jagged metal spikes bristle around the helm's crown.",
+      "pose": "Hovering menacingly in a tilted three-quarter angle, visor glaring downward as its spectral spine trails behind it like smoke."
+    },
+    "hermean-mutant": {
+      "visual": "A disturbing, medium-sized humanoid aberration with unnaturally sculpted, hyper-muscular proportions and pale, taut translucent skin webbed with pulsing golden veins. Its elongated, distorted arms end in oversized, sinewy grasping hands with knuckles scarred from brutal conditioning. Clad only in clinical, torn white linen wraps, its blank fanatical eyes stare with unnerving lawful precision.",
+      "pose": "Advancing in a rigid, unsettling three-quarter stride, extending both oversized grasping hands forward to seize and crush its target."
+    },
+    "heuberk-thropp": {
+      "visual": "A sharp-featured, middle-aged human operative with slicked-back dark hair, a neatly trimmed goatee, and shrewd, calculating eyes. He wears a well-tailored dark burgundy merchant's doublet over a concealed fine chain shirt, paired with supple leather gloves and polished dark boots. A compact flanged steel mace rests in his primary hand while a sleek dagger is palmed subtly in the other.",
+      "pose": "Standing in a poised, deceptive three-quarter stance, leaning slightly forward with his steel mace raised and hidden dagger poised for an opening."
+    },
+    "hezle": {
+      "visual": "A small, clever female kobold researcher with sleek rust-red scales, swept-back horns, and brass-rimmed spectacles perched precariously on her snout. A scorched leather alchemist's apron covered in soot stains and pouches of volatile clay bombs wraps her lean frame, with a light crossbow and dagger tucked at her waist. She grips a charred, rune-carved wooden staff tipped with a flickering flame.",
+      "pose": "Darting sideways in an energetic three-quarter crouch, thrusting her flame-tipped staff forward while reaching for an explosive pouch."
+    },
+    "ilgreth": {
+      "visual": "A stern, gaunt human archmage with intense pale eyes, sharp hollow cheeks, and severe dark hair streaked with gray. Austere charcoal-and-crimson robes etched with faintly glowing geometric sigils drape cleanly over his tall frame, secured with a black sash holding a slender steel dagger. Raw, shimmering waves of concentrated elemental energy crackle fiercely around his bare, scarred hands.",
+      "pose": "Standing tall in a commanding three-quarter stance, arms spread wide to channel a surging wave of arcane destruction."
+    },
+    "ilssrah-embermead": {
+      "visual": "A formidable, broad-shouldered dwarf woman with fiery braided red-gray hair, a soot-streaked scarred face, and a cruel scowl. Heavy blackened-iron plate armor encrusted with forge ash and rattling steel shackles encases her stout frame. She wields a massive, glowing red-hot branding warhammer in one hand and keeps a forged iron light hammer strapped to her belt.",
+      "pose": "Planted heavily in a brutal three-quarter stance, swinging her glowing red-hot warhammer forward with a shower of sparks."
+    },
+    "immortal-ichor": {
+      "visual": "A horrifying, medium-sized floating mass of glistening, dark crimson divine blood that pulses with malevolent sentience and sickly black-gold veins. Half-formed screaming faces and jagged runes briefly ripple across its slick, glossy surface before dissolving back into the thick swirling fluid. Unholy crimson mist trails continuously beneath its levitating, shifting bulk.",
+      "pose": "Hovering ominously in a three-quarter mass, lashing out with a long, whip-like crimson pseudopod of boiling blood."
+    },
+    "ingnovim-tluss": {
+      "visual": "A gaunt, clinical human alchemist with pale skin, slicked hair, and multi-lensed brass goggles strapped tightly over his eyes. A stained white-and-black leather laboratory coat, heavy rubberized gloves, and crisscrossed bandoliers packed with glowing vials of frost, fire, acid, and lightning cover his frame. He brandishes a gleaming brass-and-glass syringe filled with bubbling emerald mutagen alongside a surgical dagger.",
+      "pose": "Leaning forward in a manic three-quarter stance, holding his loaded mutagenic syringe ready to inject while poised to hurl a volatile flask."
+    },
+    "ingnovim-s-assistant": {
+      "visual": "A muscular, unnaturally vigorous human bodyguard with tight, flushed skin laced with bulging veins pulsing with pale restorative fluid. A blood-speckled white laboratory smock is worn over fitted dark leather armor and heavy utility boots. His intense, unblinking gaze stays fixed ahead as he grips a razor-sharp steel longsword.",
+      "pose": "Lunging forward in an aggressive three-quarter warrior's stance, swinging his steel longsword in a swift horizontal slash."
+    },
+    "inizra-arumelo": {
+      "visual": "A tall, noble human champion woman with composed features, braided dark hair, and steady, unwavering eyes. She is clad in immaculate white-and-gold enameled full plate armor draped with a crisp ivory cloak, gleaming like polished sunlight. In one hand she holds a mirror-polished steel tower shield, and in the other a long, golden-hafted war spear.",
+      "pose": "Braced in a paragon's three-quarter guard stance, mirror shield angled protectively forward with her gleaming spear poised to thrust."
+    },
+    "ishti": {
+      "visual": "A large, sinuous chimeric beast of sleek iridescent dark scales, supple feline-and-serpentine musculature, and broad leathery bat-like wings. Four agile, webbed limbs built equally for climbing, swimming, and stalking end in razor-sharp talons, while slitted golden eyes gleam above a fanged, predatory grin. A curved steel dagger dripping glistening green acid and venom is clutched expertly in one clawed hand.",
+      "pose": "Twisting gracefully in a lethal three-quarter dervish lunge, wings flared wide as she slashes forward with her acid-slick dagger."
+    },
+    "jaggaki": {
+      "visual": "A towering, twelve-foot-tall undead giant whose fossilized slate-gray bones are partially wrapped in tattered burial shrouds and ancient rune-carved stone armor. Sickly violet necromantic light blazes within its hollow eye sockets and leaks from cracks along its petrified ribcage. One massive bony hand clutches a gnarled iron-bound staff while the other hefts a jagged stone boulder.",
+      "pose": "Looming in a dread three-quarter stance, raising its gnarled staff to weave dark magic while poised to hurl its boulder."
+    },
+    "jahsi": {
+      "visual": "A noble, dark-skinned woodland elf hero with braided hair, warm determined eyes, and subtle painted markings across his cheekbones. He wears a flowing emerald-green cloak over finely stitched dark-brown studded leather armor, radiating quiet resilience. A tall curved wooden longbow rests in his grip, accompanied by twin gleaming silver and cold-iron daggers at his waist.",
+      "pose": "Standing firmly in a heroic three-quarter stance, drawing his wooden longbow with calm precision and protective resolve."
+    },
+    "kalavakus": {
+      "visual": "A muscular, medium-sized fiendish brute with taut bronze-red skin, jagged bony ridges along its shoulders, and a horned bestial head crowned by sweeping curved bull-like horns. Heavy iron chains, rusted shackles, and spiked leather loincloths rattle around its massive frame, reflecting its cruel trade as a soul-slaver. Wicked yellowed fangs and thick black claws gleam menacingly as dark smoke curls from its nostrils.",
+      "pose": "Charging forward in a brutal three-quarter stance, horned head lowered to gore while its clawed hands reach out to snare a victim."
+    },
+    "kelda-halrig": {
+      "visual": "A sturdy, broad-shouldered dwarf craftswoman with braided auburn hair tied back with leather cords, keen focused eyes, and strong soot-dusted forearms. A thick, well-worn leather blacksmith's apron with pockets of tools covers her dark wool tunic and heavy work boots. She carries a finely balanced steel warhammer in her right hand and a forged light hammer tucked into her belt.",
+      "pose": "Standing squarely in a grounded three-quarter stance, resting her steel warhammer across one shoulder with steady, unshakable resolve."
+    },
+    "king-harral": {
+      "visual": "A dread undead dwarf monarch with withered, mummified gray skin, hollow eyes burning with cold pale-blue fire, and a brittle white beard braided with tarnished gold wire. Corroded gilded plate armor, a tattered royal crimson mantle, and a jagged blackened-iron crown proclaim his ancient authority. Both gauntleted hands grip a massive, rune-carved steel maul crackling with pale blue lightning.",
+      "pose": "Standing in a regal yet terrifying three-quarter stance, raising his thunder-charged maul high as necrotic frost swirls around his boots."
+    },
+    "kralgurn": {
+      "visual": "A hulking subterranean dwarf taskmaster with scarred ashen-gray skin, a bald head, pale glaring eyes, and a forked beard bound with iron rings. Heavy blackened spiked breastplate and studded leather bracers encase his stocky frame, with a darkwood composite longbow strapped across his back. He grips a wicked barbed leather whip dripping smoking, corrosive green acid.",
+      "pose": "Leaning forward in a menacing three-quarter stance, snapping his acid-slick barbed whip outward in a brutal lash."
+    },
+    "laslunn": {
+      "visual": "A tall, muscular hyena-folk commander with tawny spotted fur, a bristling dark-brown mane, keen amber eyes, and a battle-scarred snout. Burnished brass-and-leather armor draped with a deep crimson commander's sash protects her powerful frame, with a quiver and composite longbow slung across her back. She grips a wickedly curved, notched steel scimitar in her clawed hand.",
+      "pose": "Striding forward in a fierce three-quarter command stance, thrusting her curved scimitar ahead while barking orders through bared fangs."
+    },
+    "lazurite-infused-stone-golem": {
+      "visual": "A hulking, ten-foot-tall humanoid statue chiseled from cracked dark-gray granite shot through with jagged glowing veins of pale-blue necrotic mineral crystal. Hollow carved eye sockets radiate a sickly cyan-violet light, while wisps of pale decaying mist seep from the crystalline seams across its broad chest and shoulders. Its massive, blunt stone fists are crusted with sharp blue crystal shards.",
+      "pose": "Marching forward in an inexorable three-quarter stride, raising one crystal-veined granite fist high to crush anything in its path."
+    },
+    "lesser-manifestation-of-dahak": {
+      "visual": "A gargantuan, terrifying crimson-scaled dragon wreathed in billowing black smoke and incandescent floating embers. Sweeping obsidian horns crown its scarred, ferocious skull above blazing molten-gold eyes, while cracks of glowing orange magma pulse across its broad chest and neck. Immense tattered wings, razor-sharp black talons, and a massive spiked tail complete its destructive silhouette.",
+      "pose": "Rearing up in a cataclysmic three-quarter fury, wings spread wide and smoking fanged jaws gaping to unleash a torrent of fire."
+    },
+    "living-sap": {
+      "visual": "A glistening, medium-sized amorphous ooze of thick, translucent golden-amber tree resin streaked with trapped jungle leaves, twigs, and tiny insects. Sticky, elastic strands stretch and drip continuously from its bulbous, quivering mass as it creeps slowly across the ground. Its glossy honey-colored surface reflects light like liquid amber.",
+      "pose": "Surging forward in a heavy three-quarter ooze, extending a thick, dripping golden pseudopod to ensnare its prey."
+    },
+    "malarunk": {
+      "visual": "A small, fierce ape-faced jungle priest with coarse dark-brown fur, a scarred fanged muzzle, and fanatical glowing red eyes. Draped in charred hides, bone charms, and soot-stained crimson strips, the zealot carries a notched iron hatchet in one hand. Its other hand is encased in a heavy, jagged blackened-iron gauntlet crusted with glowing volcanic embers.",
+      "pose": "Crouching in a wild three-quarter battle stance, thrusting its ember-glowing spiked gauntlet forward while brandishing its iron hatchet."
+    },
+    "manifestation-of-dahak": {
+      "visual": "An apocalyptic, gargantuan multi-horned dragon plated in jagged crimson-and-obsidian scales wrapped in a roaring elemental maelstrom. Blazing fire, jagged violet lightning, freezing frost mist, and corrosive green vapor swirl simultaneously around its colossal wings and iron-hard talons. Molten eyes burn with pure cosmic malice atop a massive spiked neck and cavernous fanged jaws.",
+      "pose": "Hovering in an overwhelming three-quarter tempest, immense wings outstretched and jaws wide as a storm of multicolored elemental fury erupts around it."
+    },
+    "mengkare": {
+      "visual": "A colossal, majestic dragon plated in burnished metallic gold scales that gleam like finely forged ceremonial armor. Sweeping twin curved horns, long metallic whiskers, and a regal spiked frill frame its sharp, imperious skull and piercing amber eyes. Broad golden wings, powerful clawed limbs, and a massive crested tail radiate cold, absolute authority.",
+      "pose": "Crouching imperiously in a commanding three-quarter stance, golden wings arched high and horned head angled downward in stern judgment."
+    },
+    "mercenary-sailor": {
+      "visual": "A weather-beaten human seafarer with sun-darkened skin, braided hair tied beneath a faded red bandana, and a scarred, cynical grin. A salt-stained linen shirt, reinforced brown leather vest, and wide brass-buckled belt with a compact shortbow slung across the back outfit them for deck combat. A well-used curved steel scimitar gleams in their calloused hand.",
+      "pose": "Balanced lightly in an agile three-quarter shipboard stance, knees bent and curved scimitar held out for a swift slash."
+    },
+    "mialari-docur": {
+      "visual": "A sleek, pale-skinned elf woman with long raven hair, sharp almond eyes, and a cool, enigmatic smile. Tailored charcoal-and-indigo silk garments layered over supple dark leather armor allow silent, fluid movement. She carries a silver-filigree steel rapier in her right hand and a compact, loaded hand crossbow in her left.",
+      "pose": "Poised in an elegant three-quarter duelist's stance, aiming her hand crossbow forward while holding her filigree rapier low at her side."
+    },
+    "mud-spider": {
+      "visual": "A large, eight-foot-wide giant tarantula covered in coarse, mud-caked dark-brown bristles and glistening swamp silt. Eight glossy black eyes cluster above heavy, dripping curved fangs, while its bulbous abdomen bristles with sharp, barbed hairs. Thick, jointed legs coated in wet clay allow it to skitter effortlessly over boggy ground.",
+      "pose": "Rearing its front legs in an aggressive three-quarter ambush stance, dripping fangs parted and barbed abdomen angled to strike."
+    },
+    "nketiah": {
+      "visual": "A slender, bronze-skinned half-elf woodland guardian with pointed ears, wild braided hair woven with green vines and blossoms, and calm, luminous eyes. Clad in supple bark-and-leaf patterned jungle leathers, one of their arms is transformed into living gnarled wood sprouting fresh emerald twigs. They hold a verdant leafy staff while carrying a tall wooden longbow slung across their back.",
+      "pose": "Standing in a poised three-quarter stance, planting their verdant staff as living thorny vines lash outward from their wooden arm."
+    },
+    "nolly-peltry": {
+      "visual": "A nimble, sun-freckled halfling woman with tousled chestnut hair, bright determined eyes, and a warm yet fearless expression. She wears a practical forest-green linen tunic, worn brown leather vest, sturdy travel boots, and a hidden dagger at her belt. Both hands grip a sturdy, well-honed iron-bladed garden hoe wielded with the practiced skill of a polearm.",
+      "pose": "Stepping lightly in a spirited three-quarter stance, swinging her iron-bladed hoe diagonally forward ready to trip or strike."
+    },
+    "precentor": {
+      "visual": "A chilling, medium-sized shadow-dwelling fiend with pale, porcelain-like skin interlaced with intricate surgical scars, gleaming silver hooks, and fine iron chains. Draped in austere, flowing black-and-crimson ceremonial vestments trimmed with sharpened metal barbs, its hollow-cheeked face wears a cold, rapturous expression. Elongated, blood-stained metallic claws extend from its slender fingers as it floats slightly above the ground.",
+      "pose": "Hovering gracefully in an eerie three-quarter conductor's pose, clawed hands raised as if directing an unseen choir of agony."
+    },
+    "promise-guard": {
+      "visual": "A disciplined, athletic human elite soldier clad in immaculate white-and-gold enameled plate armor draped with a crisp cobalt-blue cloak. A polished steel kite shield bearing a refined golden geometric emblem protects one arm, while a composite shortbow is strapped neatly across the back. A finely balanced steel longsword is held ready in a white-gauntleted hand.",
+      "pose": "Anchored in a textbook three-quarter shield-wall stance, kite shield angled forward and gleaming longsword poised to counterattack."
+    },
+    "racharak": {
+      "visual": "A fierce, small-statured female simian warrior whose coarse russet fur is heavily mutated with jagged crimson dragon scales along her shoulders, brow, and long spiked reptilian tail. Glowing ember-orange eyes blaze beneath ridged bony brows, and thin trails of smoke curl from her fanged jaws. Her muscular, clawed limbs are adorned with crude bone fetishes and scorched leather straps.",
+      "pose": "Crouching in a savage three-quarter lunge, spiked tail whipping behind her and blazing jaws open in a draconic shriek."
+    },
+    "remnant-of-barzillai": {
+      "visual": "A malevolent, medium-sized incorporeal apparition coalesced from swirling pale ectoplasm, drifting ash, and phantom fragments of heavy ornate inquisitor's armor. Its stern, tyrannical spectral face glares with cruel violet-red light beneath a high ghostly collar. In its translucent grip burns a heavy, flanged iron mace wreathed in roaring pale-orange ghostly flames.",
+      "pose": "Hovering imperiously in a sinister three-quarter angle, hoisting its blazing spectral mace aloft to smash down upon the living."
+    },
+    "renali": {
+      "visual": "A vibrant, medium-sized sentient spider with a plush, jewel-toned carapace patterned in shimmering sapphire, emerald, and warm gold stripes. Eight large, expressive glossy black eyes gleam gently above sleek venomous fangs, and a small woven textile satchel is tied neatly around its furry cephalothorax. Silvery iridescent silk threads glint delicately around its agile, softly tufted legs.",
+      "pose": "Balanced gracefully in a friendly yet alert three-quarter stance, front legs lifted slightly as shimmering silk threads trail from its spinnerets."
+    },
+    "rinnarv-bontimar": {
+      "visual": "A poised, aristocratic half-elf spellblade with swept-back silver-blond hair, sharply pointed ears, and cool, calculating eyes. Sleek burnished-steel half-plate layered over deep crimson-and-black tailored robes hugs his athletic frame. Both gloved hands grip a long, slender curved steel blade glowing with faint crimson arcane runes.",
+      "pose": "Stepping smoothly into a refined three-quarter swordsman's stance, curved blade swept back and humming with channeled spell energy."
+    },
+    "rusty-mae": {
+      "visual": "A towering, eight-foot-tall gaunt crone with mottled rust-orange and corroded iron-gray skin, wild tangled hair like oxidized wire, and cruel yellow eyes. Tattered, chain-weighted burlap rags and clinking rusted iron shackles hang from her hunched, bony frame. Her elongated fingers end in jagged, corroded iron claws that shed dry flakes of red rust.",
+      "pose": "Lurching forward in a menacing three-quarter stalk, hunched shoulders twisted as she swipes outward with her rust-dripping claws."
+    },
+    "saggorak-poltergeist": {
+      "visual": "A furious, translucent incorporeal dwarf spirit woven from pale gray mist and flickering necromantic static, wearing the ghostly outlines of ancient dwarven work garb. Hollow, glowing white eyes glare beneath a translucent bearded scowl. A violent, swirling halo of levitating cracked stones, rusted iron tools, and jagged wooden splinters orbits its hovering form.",
+      "pose": "Floating midair in a wrathful three-quarter stance, arms flung wide to hurl its orbiting storm of jagged debris forward."
+    },
+    "scarlet-triad-agent": {
+      "visual": "A sleek, medium-sized human operative wearing fitted charcoal leather armor beneath a tailored deep-crimson hooded cloak. Sharp, watchful eyes peer out above a dark cloth scarf pulled neatly across the lower face. They hold a slender steel rapier in one gloved hand and a slim bamboo blowgun tipped with dark-stained darts in the other.",
+      "pose": "Stepping softly in a guarded three-quarter stance, raising the blowgun smoothly while keeping their rapier poised low for defense."
+    },
+    "scarlet-triad-boss": {
+      "visual": "A commanding, veteran human syndicate leader clad in finely crafted dark-crimson and black brigandine armor accented with gilded studs and a heavy scarlet mantle. A cold, scarred face and sharp calculating eyes reflect ruthless authority. They wield a gleaming steel shortsword while keeping a recurve composite shortbow and full quiver slung cleanly across their back.",
+      "pose": "Standing in a dominant three-quarter combat stance, aiming a drawn arrow from their composite shortbow with lethal composure."
+    },
+    "scarlet-triad-bruiser": {
+      "visual": "A broad-shouldered, heavily muscled human thug with a broken nose, tattooed forearms, and a sneering expression. Battered dark studded leather armor, heavy iron-toed boots, and a torn crimson sash around the waist outfit them for street violence, with a shortbow strapped to their back. Both thick hands grip a massive, iron-banded wooden greatclub.",
+      "pose": "Planted wide in a brutal three-quarter brawler's stance, hoisting their iron-banded greatclub high for a bone-crushing swing."
+    },
+    "scarlet-triad-enforcer": {
+      "visual": "A grim, disciplined human taskmaster dressed in dark lacquered lamellar armor over a sharp crimson tabard, with heavy steel manacles jingling at the belt. A composite shortbow is slung neatly over one shoulder, while their gloved hands hold a wicked curved scimitar and a heavy weighted leather sap.",
+      "pose": "Advancing in a relentless three-quarter stride, leading with their curved scimitar while keeping the weighted sap cocked to stun."
+    },
+    "scarlet-triad-mage": {
+      "visual": "A striking, planar-touched human spellcaster with faint glowing amber eyes, subtle swept-back dark horns, and an eerie metallic sheen along their cheekbones. Sweeping scarlet-and-black arcane robes embroidered with intricate golden chain motifs drape over their slender frame. One hand grips an ornate ritual dagger while crackling tendrils of dark arcane energy curl around their raised fingers.",
+      "pose": "Standing in a haughty three-quarter stance, extending one crackling arcane-wreathed hand forward while holding their ritual dagger close."
+    },
+    "scarlet-triad-poisoner": {
+      "visual": "A lithe, sinister human assassin dressed in dark oiled leather armor, a hooded crimson half-mask, and a leather bandolier packed with stoppered green-glowing vials. Narrow, ruthless eyes glint above the mask as thin droplets of translucent green venom bead along the edge of their shortsword. A compact, loaded wooden crossbow hangs ready in their off-hand.",
+      "pose": "Crouching in a nimble three-quarter stalk, darting forward with their venom-coated shortsword angled for a swift running slash."
+    },
+    "scarlet-triad-sneak": {
+      "visual": "A wiry, shadow-draped human cutthroat clad in supple slate-gray leather armor, soft-soled boots, and a crimson scarf pulled tightly over the nose and mouth. Keen eyes scan from beneath a low hood as they grip a slender, matte-steel rapier in one hand and a matching stiletto dagger in the other.",
+      "pose": "Hunched low in a stealthy three-quarter crouch, weight balanced forward with rapier and stiletto crossed for a sudden ambush."
+    },
+    "scarlet-triad-sniper": {
+      "visual": "A sharp-eyed, slender half-elf marksman with pointed ears, dark braided hair, and a mottled charcoal-and-crimson hooded cloak draped over fitted leather armor. A heavy steel war pick hangs tucked into their belt alongside a quiver of black-fletched arrows. They grip a tall, recurved composite longbow crafted from dark laminated horn and wood.",
+      "pose": "Kneeling lightly in a steady three-quarter sniper's stance, drawing their tall composite longbow back to full tension."
+    },
+    "scarlet-triad-thug": {
+      "visual": "A stocky, heavy-browed dwarf ruffian with a coarse braided soot-black beard, scarred cheeks, and a belligerent glare. Dented iron breastplate worn over a stained crimson tunic and heavy leather boots gives them a rugged, immovable silhouette, with a bundle of iron-tipped javelins strapped to their back. One thick gloved hand swings a spiked steel flail on a heavy chain.",
+      "pose": "Planted stubbornly in a low three-quarter stance, whirling their spiked iron flail in a threatening arc ready to smash forward."
+    },
+    "skeletal-hellknight": {
+      "visual": "A grim, medium-sized animated human skeleton encased in rusted, battle-scarred blackened spiked plate armor with a horned visor helm and a tattered dark-crimson cape. Faint reddish points of unholy light smolder deep within its empty eye sockets. Both skeletal hands grip the long iron-shod shaft of a heavy steel halberd.",
+      "pose": "Marching forward in a rigid three-quarter martial stance, leveling its steel halberd ahead with cold, undying discipline."
+    },
+    "soulbound-ruin": {
+      "visual": "A gargantuan, horrifying animate edifice formed from a collapsing stone crypt and jagged castle walls infused with tormented spectral energy. Cracked masonry blocks, splintered timber beams, and rusted iron portcullis bars shift and grind like living limbs, while ghostly pale faces wail silently from the mortar and shadowed archways. Eerie cyan-green necromantic mist pours from its shattered windows and crumbling roof.",
+      "pose": "Looming massively in a dramatic three-quarter architectural perspective, jagged stone walls and heavy lintels wrenching inward to crush intruders."
+    },
+    "spawn-of-dahak": {
+      "visual": "A squat, ferocious small-statured simian berserker whose singed dark fur is overlaid by jagged, smoking crimson dragon scales across its hunched back, horned brow, and long spiked tail. Glowing red eyes burn with chaotic rage above fanged, smoke-wreathed jaws. Both muscular clawed hands grip a heavy, soot-blackened iron warhammer.",
+      "pose": "Charging forward in a frenzied three-quarter leap, swinging its heavy blackened warhammer overhead as its spiked tail whips behind."
+    },
+    "spiritbound-aluum": {
+      "visual": "A towering, fourteen-foot-tall bronze-and-stone humanoid construct reinforced with dark riveted iron plates and sharp angular filigree. Embedded in its broad chest is a dull blue crystalline core surrounded by a ring of smaller faceted gemstones, each faintly flickering with trapped, agonized ghostly light. Its heavy armored limbs hover slightly off the ground on silent arcane currents, massive fists glowing with destructive energy.",
+      "pose": "Hovering ominously in a rigid three-quarter stance, one massive bronze fist raised and chest crystal blazing to fire an obliterating beam."
+    },
+    "talamira": {
+      "visual": "A haunting, translucent elven ghost shimmering in pale amethyst and silver mist, dressed in the tattered, weightlessly drifting robes of a long-dead traveler. Sorrowful, luminous white eyes shine from her ethereal face as her long spectral hair billows around her shoulders. A glittering cyclone of razor-sharp, hovering violet crystal shards orbits continuously around her incorporeal form.",
+      "pose": "Drifting midair in a mournful three-quarter angle, hands lifted outward to hurl a glittering storm of levitating crystal shards."
+    },
+    "tarrasque-the-armageddon-engine": {
+      "visual": "A gargantuan, apocalyptic reptilian titan standing fifty feet tall, armored in thick, jagged dark-ochre and charcoal carapace plates bristling with rows of colossal bony spines. Sweeping twin curved horns crown its cavernous, fang-filled jaws above tiny furious red eyes, while massive muscular hind legs and a colossal spiked tail shake the earth. Razor-sharp obsidian talons tip its thick forelimbs.",
+      "pose": "Striding forward in a cataclysmic three-quarter rampage, jaws gaping wide and spiny carapace bristling as its colossal tail sweeps behind."
+    },
+    "teyam-ishtori": {
+      "visual": "A tiny, floating weathered human skull suffused with palpable void energy, its ancient bone partially petrified into dark jagged blight crystals. Luminous, faceted arcane gemstones are embedded deeply into its hollow eye sockets and along its clenched jaw in place of several teeth, glowing with cold violet-and-crimson necromantic light. Swirling motes of arcane dust and ghostly sparks orbit the hovering skull.",
+      "pose": "Hovering aloft in an eerie three-quarter angle, jaw parted slightly as its gem-set eyes blaze with soul-devouring telekinetic power."
+    },
+    "tixitog": {
+      "visual": "A bizarre, medium-sized subterranean aberration with an oblong, pale-mottled body glistening under a thick coat of viscous transparent slime. Three large glossy black eyes stare above a tubular mouth that peels apart into dozens of needle-sharp teeth and a freakishly long, sticky tongue. Eight thick, multi-jointed spider-like legs sprout from its flanks, four pointing downward and four inverted upward to crawl along cavern ceilings.",
+      "pose": "Skittering forward in an unsettling three-quarter crouch, peeling its toothy jaws wide as its long slimy tongue lashes outward."
+    },
+    "uri-zandivar": {
+      "visual": "An imposing, impeccably groomed human commander with sharp features, close-cropped dark hair, and cold, perfectionist eyes. Gleaming crimson-and-black articulated full plate armor trimmed with burnished gold encases his tall frame, with a sleek steel dagger tucked at his hip. He wields a wickedly curved scimitar that blurs with uncanny speed and a heavy, spiked steel shield.",
+      "pose": "Lunging forward in a blistering three-quarter assault, slamming his spiked shield ahead while sweeping his swift scimitar in a lethal arc."
+    },
+    "vaklish": {
+      "visual": "A regal, medium-sized fiendish humanoid with the striped orange-and-black head of a Bengal tiger, piercing amber eyes, and sharp ivory fangs. Sumptuous layered robes of embroidered crimson, gold, and ivory silk drape over his lithe, muscular frame, adorned with jeweled necklaces and ornate sashes. His hands are eerily inverted with palms facing outward, ending in slender razor-sharp claws.",
+      "pose": "Standing in a poised, aristocratic three-quarter stance, one backward-palmed clawed hand raised gracefully in a mocking arcane gesture."
+    },
+    "vazgorlu": {
+      "visual": "A large, nightmarish astral arthropod resembling a sleek, elongated obsidian-shelled spider streaked with shimmering silver-violet starlight patterns. Clustered luminous white eyes gleam above curved, dripping venomous fangs, while eight spindly, knife-edged legs shimmer slightly out of phase with reality. Iridescent, dimensional silk threads trail from its segmented abdomen, bending the light around it.",
+      "pose": "Clinging at an eerie three-quarter angle as if poised on an invisible portal rim, front legs raised and fangs bared to ambush."
+    },
+    "veshumirix": {
+      "visual": "A huge, ferocious volcanic dragon plated in jagged dark-crimson and charred basalt-black scales laced with glowing fissures of molten orange magma. Sweeping, craggy obsidian horns crown its smoking reptilian skull above blazing amber eyes and fang-lined jaws. Immense leathery wings ribbed with ember-glow and a heavy, magma-veined spiked tail radiate blistering furnace heat.",
+      "pose": "Crouching powerfully in a dynamic three-quarter stance, ember-ribbed wings flared wide and jaws parted to unleash a torrent of volcanic fire."
+    },
+    "voz-lirayne": {
+      "visual": "A slender, pale-skinned half-elf woman with sharp pointed ears, long dark hair framing a severe face, and shrewd, ambitious eyes. She wears a tailored dark-plum and black hooded traveling coat over fitted scholar's robes, accented with silver rings and a curved steel dagger tucked neatly into her sash. Faint wisps of pale violet arcane energy curl lazily around her slender fingers.",
+      "pose": "Standing in a composed, calculating three-quarter stance, one hand raised to cast a spell while the other rests near her sash dagger."
+    },
+    "warbal-bumblebrasher": {
+      "visual": "A small, cheerful green-skinned goblin with oversized pointed ears, bright wide amber eyes, and a friendly toothy grin. Dressed in a slightly oversized neat linen tunic, brown leather vest, small round spectacles, and tidy travel boots, she looks every bit the earnest scholar. Both small hands clutch a thick, heavy leather-bound tome studded with brass corners.",
+      "pose": "Standing enthusiastically in a lively three-quarter stance, holding her heavy leather-bound book up defensively while ready to scuttle aside."
+    },
+    "weathered-wail": {
+      "visual": "A large, terrifying nine-foot-tall airborne horror with a gaunt, desiccated humanoid body, charred ribs visible through ragged burning fur, and a bleached stag skull crowned with blazing antlers of white-hot flame. Embers and howling winds swirl violently around its elongated, frost-and-ash-crusted clawed limbs. Hollow sockets burn with scorching orange fire as it glides effortlessly through the air.",
+      "pose": "Swooping through the air in a horrifying three-quarter glide, burning antlers angled forward and jagged claws reaching out amid howling embers."
+    },
+    "xevalorg": {
+      "visual": "A towering, sixteen-foot-tall subterranean monstrosity covered in shaggy, blood-crusted black fur, with a horrific barrel-shaped head that splits vertically down the center to reveal rows of sharp yellow teeth. Small, wickedly keen eyes peer from beneath protective bony ridges on either side of its vertical maw. Its massive arms split at the elbows into four muscular forearms ending in thick, clawed paws, with eerie occult runes painted faintly across its matted hide.",
+      "pose": "Stalking forward in an eerily graceful three-quarter crouch, all four clawed forearms spread wide as its vertical head-jaw splits open."
+    },
+    "xotani-the-firebleeder": {
+      "visual": "A gargantuan, apocalyptic monstrosity of living crimson magma, jagged black volcanic rock, and roaring white-hot flame shaped like a colossal, hunched insectoid-reptilian horror. Eyeless beneath a craggy, jagged horned carapace, its cavernous fanged maw drips rivers of molten lava while blistering gouts of fire erupt continuously from vents along its back. Massive, lava-crusted claws tear through solid stone as it advances.",
+      "pose": "Surging forward in a cataclysmic three-quarter rampage, jaws wide in a roaring inferno as blazing lava bombs erupt from its jagged back."
+    },
+    "xotanispawn": {
+      "visual": "A large, monstrously mutated subterranean beetle larva with segmented, soot-blackened chitinous plates glowing cherry-red along every joint and crevice. Numerous sharp dorsal spines line its arched back, while its hardened, sclerotized head features massive glowing mandibles and an eyeless brow. Blistering internal furnace heat shimmers in waves from its six clawed legs and steaming jaws.",
+      "pose": "Rearing its armored front segments in a fierce three-quarter lunge, glowing mandibles snapping wide as heat waves ripple off its carapace."
+    },
+    "zephyr-guard": {
+      "visual": "A disciplined, bronze-skinned human desert city guard dressed in gleaming brass-and-steel scale armor layered over flowing turquoise and white linen robes. A wrapped desert turban-helm with a flowing face cloth frames sharp, vigilant eyes. They wield a finely honed curved steel scimitar in one hand and carry a heavy wooden crossbow strapped cleanly across their back.",
+      "pose": "Standing squarely in an alert three-quarter sentry stance, curved scimitar held at the ready while desert robes billow lightly around their boots."
+    },
+    "zuferian": {
+      "visual": "A sharp-eyed, shrewd human alchemist woman with dark hair pinned neatly back and brass-rimmed leather goggles pushed up onto her brow. A soot-stained burgundy leather alchemist's coat with gleaming brass clasps and heavy bandoliers packed with glowing red, blue, green, and amber glass flasks covers her frame. She holds a flanged steel light mace in one gloved hand and a smoking crimson fire-bomb in the other.",
+      "pose": "Leaning forward in a dynamic three-quarter stance, cocking her arm back to hurl a smoking alchemical bomb while bracing her light mace."
+    }
+  },
+  "pf2e.fists-of-the-ruby-phoenix-bestiary": {
+    "abbot-tsujon": {
+      "visual": "A serene, slender middle-aged woman with pale cerulean skin, luminous pupil-less white eyes, and closely cropped dark hair. She wears flowing saffron-and-ivory monastic robes cinched with a woven crimson sash, beaded prayer bracelets, and a small lacquered bronze temple bell hanging from her belt. In one hand she carries a tall ringed wooden khakkhara staff adorned with pale sal blossoms that drift faintly around her shoulders.",
+      "pose": "She stands in a poised three-quarter martial stance, her ringed staff planted diagonally while her free palm rises in a calm, resonant open-hand guard."
+    },
+    "agile-warrior": {
+      "visual": "A lean, wiry martial artist clad in close-fitting charcoal-and-indigo cloth armor with wrapped forearms, leather shin guards, and a flowing crimson headband. Twin steel three-pronged sai are tucked into a studded waist sash alongside a bandolier of star-shaped throwing shuriken. Sharp dark eyes peer over a half-mask of woven black silk.",
+      "pose": "Crouched low in a coiled three-quarter fighting stance, they hold twin sai angled forward with one heel lifted, ready to spring into a tumbling strike."
+    },
+    "agile-warrior-nightmares": {
+      "visual": "A sinewy, masked tournament infiltrator dressed in midnight-black and deep violet lacquered-leather wraps patterned with shadowy moth motifs. They carry a long, dark-steel halberd with a crescent blade alongside twin sai at the hip and concealed shuriken along their bracers. Wisps of dark silk ribbon trail from their shoulders and waist like tattered wings.",
+      "pose": "Balanced on the balls of their feet in a dynamic three-quarter lunge, they sweep the long halberd low across their body with predatory precision."
+    },
+    "akila-stormheel": {
+      "visual": "A compact, athletic halfling woman with sun-warmed brown skin, braided black hair tucked beneath a moss-green headscarf, and keen amber eyes. She wears layered emerald-and-ochre traveling tunics stitched with leaf embroidery, soft leather climbing wraps, and a quiver of fletched arrows across her back. A recurve composite longbow is slung over one shoulder while a broad, punch-gripped katar dagger gleams on her forearm.",
+      "pose": "Mid-bound in an agile three-quarter crouch, she leans forward with her katar poised to strike and her longbow braced across her back."
+    },
+    "amihan": {
+      "visual": "A vibrant, muscular island-born woman with bronze skin, flowing black hair braided with bright coral beads, and swirling tribal tattoos across her shoulders. She wears a sleeveless crimson-and-gold woven battle tunic, layered brass anklets, and a strapped alchemical pouch holding glowing fire flasks. In one hand she grips a curved steel scimitar, and on her other arm she bears a painted round wooden shield fitted with a bronze boss shaped like a drum.",
+      "pose": "Caught mid-spin in a three-quarter battle dance, she strikes the bronze shield boss with the flat of her scimitar, sparks and red sashes whipping around her."
+    },
+    "angoyang": {
+      "visual": "A small, sleek white feline striped with bold black tiger markings, silky long fur, piercing ice-blue eyes, and a plush waving tail. From its parted facial skin, the flesh peels back unnaturally to expose a writhing rosette of pale, glistening tentacles lined with needle-sharp white teeth. Its tufted paws extend curved, razor-like claws stained faintly dark at the tips.",
+      "pose": "Arched in a three-quarter predatory crouch, its split face unfurls a halo of toothed tentacles forward while its claws dig into the ground."
+    },
+    "anugobu-apprentice": {
+      "visual": "A diminutive, two-foot-tall humanoid artisan with warm bronze skin, tousled dark hair, and wide, focused brown eyes. They wear a patched indigo work apron covered in chalk dust over a simple woven tunic, with a leather tool belt stuffed with measuring cords and wooden wedges. In their small, calloused hands they grip a miniature iron hammer and a fine-edged stone chisel.",
+      "pose": "Perched lightly in a three-quarter crouch as if clinging to a stone ledge, they hold their chisel steady and raise the hammer for a precise tap."
+    },
+    "anugobu-wondercrafter": {
+      "visual": "A two-foot-tall master artisan with weathered bronze skin, silver-streaked hair tied in a neat topknot, and eyes gleaming with quiet architectural brilliance. They wear an intricately embroidered teal-and-gold craftsperson's coat over a sturdy leather harness lined with gleaming brass calipers, miniature runes, and masterwork tools. A rune-etched steel hammer and a glowing masterwork chisel rest securely in their nimble hands.",
+      "pose": "Standing tall in a confident three-quarter stance, they hold their glowing chisel aloft while resting the iron hammer against their shoulder."
+    },
+    "archery-specialist": {
+      "visual": "A disciplined, broad-shouldered human archer wearing lamellar leather-and-lacquer shoulder guards over a slate-blue tunic with a bound forearm bracer. A tall, horn-tipped composite longbow is held firmly in their left hand, while a lacquered bamboo quiver bristling with red-fletched arrows hangs at their hip. Their hair is tied back in a high topknot to keep their sightline clear.",
+      "pose": "Turned in a sharp three-quarter draw, they pull the bowstring back to their cheek with an arrow nocked and aimed slightly downward."
+    },
+    "arms-of-balance-jivati-rovat": {
+      "visual": "A lithe, poised woman with smooth olive-gold skin traced by faint iridescent scales along her collarbones, slit amber eyes, and long dark hair bound in braided coils. She wears sleeveless crimson-and-obsidian monastic robes wrapped tightly around her torso and calves, with scorched linen bandages around her knuckles. Waves of shimmering heat and glowing ember-orange magma wisps coil faintly around her forearms.",
+      "pose": "Lunging forward in a fluid three-quarter martial stance, she drives one magma-wreathed palm ahead while her trailing leg sweeps back for balance."
+    },
+    "arms-of-balance-pravan-majinapti": {
+      "visual": "A lean, sharply sculpted human monk with rich brown skin, a shaved head marked with faint pale meditation bands, and calm, piercing eyes. He wears sleeveless slate-blue and white cotton martial robes cinched with a heavy braided sash and linen foot wraps. Frost crystals and swirling mist cling to his knuckles and shoulders, trailing faint ribbons of icy vapor.",
+      "pose": "Rooted in a wide three-quarter horse stance, he draws one frost-rimed fist to his ribs while thrusting the other forward in a gale-like palm strike."
+    },
+    "arms-of-balance-ranya-shibhatesh": {
+      "visual": "An athletic human woman with deep bronze skin, thick dark hair plaited into a swinging braid, and luminous, focused eyes. She wears draped indigo-and-silver monastic garments secured with a pale silk obi and wrapped martial shin bindings. Shimmering ribbons of green-and-violet aurora light curl around her wrists and trail behind her movements.",
+      "pose": "Mid-pivot in a graceful three-quarter whirlwind stance, she sweeps both luminous hands in opposing arcs as if drawing ribbons of wind and light."
+    },
+    "arms-of-balance-usvani": {
+      "visual": "An agile, lean monkey-like humanoid monk covered in warm russet-brown fur, with expressive golden eyes, a long prehensile tail, and bare calloused hands and feet. He wears a loose saffron-and-charcoal monastic vest open at the chest, billowing cloth trousers tied at the ankles, and scorched prayer beads around his neck. Faint trails of volcanic ash and glowing orange embers drift from his fists.",
+      "pose": "Balanced low on one foot in a coiled three-quarter leaping stance, his tail curves high behind him as he readies an ember-charged fist."
+    },
+    "artus-rodrivan": {
+      "visual": "A tall, slender half-elf marksman with pointed ears, silver-streaked dark hair tied back, and intense pale-gray eyes. He wears a fitted forest-green and burnished-bronze brigandine coat over dark riding boots, with a slender, single-edged curved elven blade sheathed at his hip. In his hands rests a gracefully carved ivory-and-yew composite longbow glowing with a translucent, ethereal arrow of pale blue spirit energy.",
+      "pose": "Poised in a crisp three-quarter archer's stance, he draws back a luminous spectral arrow along his longbow with steady, unblinking focus."
+    },
+    "blue-viper-level-14": {
+      "visual": "A wiry, hunch-shouldered ratfolk alchemist with sleek charcoal-gray fur, twitching whiskers, and shrewd, gleaming amber eyes. He wears a stained, heavy cobalt-blue trench coat lined with dozens of stoppered glass vials of glowing green acid, crackling lightning, and frost, alongside a leather bandolier and a venom-sheened shortsword at his belt. A stitched cloth face-wrap covers his snout beneath a wide-brimmed dark hat.",
+      "pose": "Hunched in a sly three-quarter stance, he uncorks a smoking green vial in one clawed hand while gripping his shortsword's hilt with the other."
+    },
+    "blue-viper-level-16": {
+      "visual": "A sharp-featured, cunning ratfolk poisoner with glossy dark-gray fur, scarred ears, and calculating yellow eyes peering over a waxed leather respirator mask. His reinforced deep-blue alchemist's coat bristles with silver-capped glass flasks of swirling acid, frost, and volatile fire, its hem slick with a faint greenish sheen of contact venom. A curved, notched shortsword rests ready in his belt beside brass-rimmed goggles pushed onto his brow.",
+      "pose": "Crouched in a coiled three-quarter skirmish stance, he draws back a glowing alchemical flask to hurl while angling his venom-coated sleeve defensively."
+    },
+    "blue-viper-level-20": {
+      "visual": "A masterwork-geared, menacing ratfolk grand poisoner with sleek slate-black fur, bright toxic-green alchemical stains on his gloves, and cold, glittering eyes behind tinted brass goggles. His layered sapphire-and-obsidian longcoat is fitted with pressurized glass canisters, bandoliers of glowing volatile bombs, and a glistening, toxin-drenched mantle. A finely honed shortsword hangs at his waist while tiny silver needles glint subtly near his puffed cheeks.",
+      "pose": "Poised in a low, theatrical three-quarter stance, he juggles a crackling bottle of lightning in one gloved hand and a fuming acid orb in the other."
+    },
+    "bul-gae": {
+      "visual": "A sleek, wolf-sized mythical hound whose coat shifts in a dramatic split between blazing crimson-gold fur wreathed in licking solar flames and deep cerulean, frost-encrusted fur trailing icy lunar mist. Its sharp lupine face features glowing amber-and-silver eyes, elongated fangs, and a brush-like fox tail streaming sparks and snowflakes. A faint eclipsed halo of dark shadow rimmed with fire and frost hovers around its shoulders.",
+      "pose": "Leaping forward in a dynamic three-quarter pounce, its jaws open wide as flame and frost swirl together along its arched spine."
+    },
+    "butterfly-blade-warrior": {
+      "visual": "A sleek, disciplined human royal assassin clad in fitted midnight-blue and crimson silk robes reinforced with concealed lacquer plates and soft cloth boots. Their face is partly veiled by a dark scarf, leaving only sharp, observant eyes visible beneath a pinned hair bun. In each hand they grip a short, broad-bladed steel butterfly sword with D-shaped knuckle guards and red silk tassels.",
+      "pose": "Positioned in a tight three-quarter duelist's stance, they cross one butterfly sword defensively at chest height while extending the other low to strike."
+    },
+    "canopy-elder": {
+      "visual": "A colossal, towering ancient tree-giant with gnarled moss-draped bark, immense root-like legs, and a vast living canopy of jungle boughs teeming with blooming orchids, hanging lianas, and glowing shelf fungi. Deep hollows in its furrowed trunk form solemn, glowing amber eyes and a creaking wooden visage. Thick curtains of thorny vines and bioluminescent fungal webs hang from its sweeping branches.",
+      "pose": "Striding heavily in a three-quarter towering stance, it raises a massive moss-covered branch overhead while thick roots heave forward from the earth."
+    },
+    "caustic-monitor": {
+      "visual": "An enormous, heavy-bodied monitor lizard with mottled olive-and-ochre pebbled scales slick with a glistening, steaming coat of translucent green acidic mucus. Its broad, wedge-shaped head opens to reveal rows of serrated teeth dripping sizzling saliva, while its powerful, splayed legs end in thick hooked claws. A long, muscular tail banded in dark charcoal trails behind it.",
+      "pose": "Lunging forward in a low three-quarter charge, its jaws gape wide with dripping green acid as its clawed forelimbs dig into the rocky ground."
+    },
+    "cloudsplitter": {
+      "visual": "A majestic, large spectral steed blending equine grace with draconic majesty, its translucent silver-and-amber body wreathed in billowing storm clouds and golden tongues of ethereal flame. Scaled flanks shimmer like pearlescent mist, a single spiraled ivory horn rises from its brow, and a flowing mane and lion-tufted tail stream like electrified silk. Its cloven hooves glow with white-hot wind and fire.",
+      "pose": "Rearing high in a noble three-quarter silhouette, it thrusts its spiraled horn and flaming hooves skyward amid a swirl of ghostly wind."
+    },
+    "dancing-night-parade": {
+      "visual": "A riotous, sprawling procession of dozens of colorful corporeal spirits—paper-lantern imps, masked fox-folk, animated umbrellas with single glowing eyes, and grinning oni drummers—surging together in a festive, chaotic throng. They carry glowing vermilion paper lanterns, painted wooden festival fans, taiko drums, and fluttering gold-trimmed banners. Swirling wisps of incense smoke and warm lantern light illuminate their wildly varied masks and silk robes.",
+      "pose": "Sweeping diagonally across in a lively three-quarter parade formation, the spirits leap, beat drums, and hoist lanterns in chaotic unison."
+    },
+    "desecrated-guardian": {
+      "visual": "A gargantuan, serpentine construct assembled from the shattered ruins of multiple ancient stone temples, its coiling body built from mossy carved pillars, cracked roof tiles, and broken bronze bells bound together by sickly violet spectral energy. Its massive head is a hollowed-out shrine facade with a gaping, jagged stone maw and glowing malevolent eyes. Tattered prayer flags and crumbling masonry trail along its immense tail.",
+      "pose": "Coiled high in a towering three-quarter strike posture, its ruined-temple jaws gape wide as loose stones and dark spirit mist cascade around its body."
+    },
+    "drake-courser": {
+      "visual": "A sleek, predatory frost-scaled drake with jagged pale-blue and white hide, ridged crystalline horns sweeping back from its narrow snout, and tattered, frost-rimmed leathery wings. Icicles hang from its chin and spiny tail, while thin plumes of freezing white mist curl from its nostrils. Powerful clawed limbs built for scaling sheer ice sheets grip the ground.",
+      "pose": "Poised in an aggressive three-quarter crouch with wings half-spread, it cranes its horned neck forward as freezing mist escapes its fanged jaws."
+    },
+    "dread-roc": {
+      "visual": "A gargantuan, terrifying bird of prey with a vast wingspan of ruffled charcoal, rust-red, and bone-white feathers scarred from countless aerial battles. Its fierce, hooked beak is ivory-gray and stained dark, set beneath piercing golden eyes and a bristling crest of jagged plumes. Massive, scaled talons the size of tree limbs flex beneath its heavy feathered thighs.",
+      "pose": "Captured in a sweeping three-quarter swoop, its immense wings flare wide as it thrusts its hooked talons forward to snatch prey."
+    },
+    "dromornis": {
+      "visual": "A large, heavy-built flightless carnivorous bird with shaggy, mottled brown-and-ochre plumage, tiny vestigial wings, and thick, scaly pillar-like legs ending in wickedly curved talons. Its disproportionately massive head is dominated by a deep, axe-like hooked beak of pale horn built for shearing bone. Fierce dark eyes glint beneath a bony brow ridge.",
+      "pose": "Charging forward in a three-quarter stride, it lowers its heavy hooked beak to strike while kicking up dust with its taloned feet."
+    },
+    "elder-cauthooj": {
+      "visual": "A tall, gaunt, flightless predatory bird with an unnaturally long, sinuous neck, shaggy iridescent-black and crimson-tipped feathers, and a sharp, hooked ivory beak. Its spindly, double-jointed legs end in grasping claws, and its oversized, pale yellow eyes stare with eerie, calculating intelligence. Faint shimmering ripples of sound distort the air around its puffed throat.",
+      "pose": "Caught mid-hop in an unsettling three-quarter stance, it tilts its head sideways with beak parted in a hypnotic warbling cry."
+    },
+    "flying-mountain-kaminari": {
+      "visual": "A huge, muscular storm spirit with weathered slate-blue skin, wild wind-whipped white hair, and crackling arcs of white-gold lightning dancing across his broad shoulders. He wears billowing storm-gray silk trousers, a tiger-pelt waist wrap, and a circular halo of floating red-lacquered thunder drums strapped behind his back, alongside a bulging cloth wind-bag slung at his hip. Twin carved wooden drumsticks crackle with static in his fists.",
+      "pose": "Hovering aloft in a dramatic three-quarter stance atop roiling storm clouds, he raises both fists to strike his floating ring of thunder drums."
+    },
+    "ghost-monk": {
+      "visual": "A translucent, pale-blue spectral ascetic drifting above the floor, clad in tattered, weightless monastic robes that dissolve into wispy mist at the hem. Their serene yet hollow face bears sunken, faintly glowing white eyes and a shaved head marked with ethereal prayer script. Faint ribbons of ghostly spiritual energy curl around their raised fists.",
+      "pose": "Floating in a disciplined three-quarter martial arts stance, they extend one spectral palm forward while drawing the other fist back in a calm guard."
+    },
+    "golarion-s-finest-brartork": {
+      "visual": "A burly, broad-chested human brawler with sun-tanned skin, a thick braided beard, and heavy scarred knuckles wrapped in frayed white linen. He wears a sleeveless crimson-and-black tournament gi with torn sleeves, a heavy leather belt, and a polished hardwood bo staff strapped across his back alongside iron throwing darts. His rugged grin and thick forearms speak to sheer grappling power.",
+      "pose": "Planted in a wide three-quarter grappler's stance, he opens his taped hands wide as if ready to seize and hurl an opponent across the ring."
+    },
+    "golarion-s-finest-han": {
+      "visual": "A compact, powerfully built human martial artist with close-cropped black hair, a determined jawline, and lean muscular arms wrapped in dark cloth bindings. He wears a crisp white-and-navy sleeveless training tunic cinched with a braided sash, carrying a slender bo staff across his shoulder and throwing darts tucked at his waist. Calloused knuckles and a focused stare emphasize his explosive striking style.",
+      "pose": "Coiled low in a three-quarter boxing stance, he drives his rear shoulder forward to unleash a devastating rising uppercut."
+    },
+    "golarion-s-finest-jun": {
+      "visual": "A nimble, tall human martial artist with tied-back dark hair, sharp observant eyes, and a wiry frame built for sweeping leverage. She wears an indigo-and-cream wraparound tournament tunic, loose hakama-style trousers tucked into cloth shin wraps, and a sash holding weighted darts. In both hands she wields a smoothly worn ashwood bo staff.",
+      "pose": "Twisting low in a fluid three-quarter crouch, she sweeps her bo staff in a wide, ground-skimming arc to upend an opponent."
+    },
+    "golarion-s-finest-krankkiss": {
+      "visual": "An intense, lean human martial artist with spiky dark hair standing on end from static charge and weathered bronze skin traced with faint lightning-shaped scars. He wears a tattered yellow-and-charcoal sleeveless martial tunic, leather forearm wraps, and a bo staff lashed to his back with darts at his belt. Crackling filaments of pale-blue electricity dance across his taped fists and shoulders.",
+      "pose": "Balanced in an aggressive three-quarter fighting stance, he raises his crackling fists as an arc of blue static snaps around his torso."
+    },
+    "golarion-s-finest-mingyu": {
+      "visual": "An acrobatic, slender human martial artist with long black hair bound in a high ribboned ponytail and bright, spirited eyes. She wears a fitted vermilion-and-white silk tournament tunic with split skirts for kicking mobility, cloth-wrapped ankles, and a bo staff slung across her back beside a dart pouch. Her light cloth slippers show scuffs from relentless aerial drills.",
+      "pose": "Suspended mid-air in a soaring three-quarter flying kick, one leg snaps fully extended forward while her arms sweep back for balance."
+    },
+    "golarion-s-finest-numoriz": {
+      "visual": "A flexible, athletic human martial artist with olive skin, braided hair secured with brass rings, and a confident, playful smirk. Clad in an emerald-and-tan sleeveless tournament tunic, billowing wrapped trousers, and a waist sash holding throwing darts, he keeps a scarred wooden bo staff angled across his shoulder. Bandaged feet and wrists highlight his acrobatic kicking style.",
+      "pose": "Pivoting dynamically in a three-quarter hand-planted stance, he launches one leg upward in an explosive, spinning flip kick."
+    },
+    "golarion-s-finest-paunnima": {
+      "visual": "A composed, sinewy human martial artist with warm brown skin, neat dark braids, and a serene yet unyielding gaze. She wears a flowing saffron-and-maroon sleeveless martial tunic belted with a knotted cord, cloth shin bindings, and a bo staff strapped neatly across her back alongside small throwing darts. Her open palms are calloused and dusted with training chalk.",
+      "pose": "Centered in a crisp three-quarter stance, she thrusts both open palms forward in a rapid, blurring flurry of precision strikes."
+    },
+    "golarion-s-finest-rajna": {
+      "visual": "A tall, lanky human martial artist with dark skin, long dreadlocks bound by a crimson headband, and calm, calculating eyes. He wears a loose charcoal-and-gold martial tunic with wide sleeves rolled past his elbows, wrapped forearms, and a bo staff held lightly at his side with darts tucked into his sash. Faint ripples of focused spiritual force shimmer just beyond his fingertips.",
+      "pose": "Extended in a long three-quarter lunge, he reaches one open palm far forward with unnatural extension while his bo staff balances behind him."
+    },
+    "gomwai": {
+      "visual": "A broad-shouldered, stern hobgoblin martial enforcer with weathered slate-gray skin, sharp pointed ears, and a neatly shaved crest of coarse black hair. He wears a structured crimson-and-black tournament official's vest over heavy padded martial trousers, iron-studded leather bracers, and a bronze insignia medal pinned to his sash. His scarred, heavy knuckles are wrapped in tight strips of white linen.",
+      "pose": "Standing squarely in an authoritative three-quarter stance, he pounds one taped fist into his opposite open palm as a clear warning."
+    },
+    "grandfather-mantis": {
+      "visual": "A tall, luminous spirit taking the form of a serene, man-sized praying mantis with translucent jade-green and pearl-white chitin that glows softly from within. Its elongated triangular head features wise, golden multifaceted eyes and sweeping feathery antennae, while its folded raptorial forelimbs gleam like carved celadon blades. Wisps of pale-green spectral mist drift from its gossamer wings.",
+      "pose": "Perched in a poised three-quarter ambush stance, its bladed forelimbs are drawn tight to its thorax, ready to snap forward in a lightning strike."
+    },
+    "grave-spinosaurus": {
+      "visual": "A gargantuan, terrifying carnivorous dinosaur with scarred, mottled dark-gray and sickly olive scales, an elongated crocodile-like snout bristling with conical teeth, and a towering, tattered spine-sail streaked in faded crimson and bone-white. Pale patches of necrotic discoloration and ancient battle wounds mar its heavy hide, while massive hooked claws tip its muscular forelimbs. Its cavernous jaws drip dark saliva.",
+      "pose": "Lumbering forward in a ferocious three-quarter roar, its massive sail flares high as it lowers its toothy snout and spreads its clawed arms."
+    },
+    "gumiho": {
+      "visual": "A sleek, large supernatural fox with glossy silver-white fur, nine sweeping, luxuriously plumed tails fanning out like a ghostly halo, and piercing, malevolent emerald-green eyes. Around its slender neck hangs a strange, pale veined-marble amulet on a braided crimson cord. Its elongated muzzle parts to reveal glistening, razor-sharp ivory fangs and dark, hooked claws.",
+      "pose": "Poised in a sinuous three-quarter prowl, its nine tails unfurl dramatically behind it as it bares its fangs with a seductive yet lethal glare."
+    },
+    "halspin-the-stung": {
+      "visual": "A lively, agile catfolk man with tawny spotted fur, expressive tufted ears, and a scarred, slightly swollen cheek that hints at his nickname. He wears a brightly patterned ochre-and-indigo woven tunic, a carved wooden flute tucked into his sash, and a worn leather quiver across his back. A polished composite longbow rests in his clawed hand, decorated with small feathered charms.",
+      "pose": "Leaning forward in an upbeat three-quarter stance, he holds his longbow at the ready while his tail curls playfully behind him."
+    },
+    "hana-s-hundreds": {
+      "visual": "A tightly coordinated troop of agile human tournament fighters dressed in matching crimson-and-slate sleeveless vests, dark headscarves, and wrapped shin guards. Each fighter carries twin curved throwing knives and short fighting blades, moving like a single disciplined wave of flashing steel and fluttering red sashes. Determined, fiercely focused faces peer out from the dense phalanx.",
+      "pose": "Advancing in a sweeping three-quarter wedge formation, the frontline fighters slash with twin blades while the rear ranks hurl a volley of knives."
+    },
+    "hantu-belian": {
+      "visual": "A haunting, small incorporeal nature spirit manifesting as a ghostly, translucent pale-jade bird with glowing amber eyes and smoky, trailing tail feathers. Beneath its spectral talons ripples the faint, flickering phantom silhouette of a prowling tiger's striped back made of swirling emerald mist. Ethereal wisps of forest vapor curl around its hooked beak and outstretched wings.",
+      "pose": "Gliding forward in a three-quarter swoop, the ghostly bird spreads its misty wings and talons atop the spectral shimmer of a tiger's stride."
+    },
+    "hantu-denai": {
+      "visual": "A large, unsettling incorporeal forest spirit shaped like a gaunt, shadowy panther-like beast woven from drifting jungle mist, tangled spectral vines, and glowing pale-green eyes. Its translucent jaws bristle with jagged ghostly fangs, while tufts of damp, real fur and bits of moss cling eerily to its ethereal flanks. Faint echoes of shifting woodland silhouettes ripple inside its vaporous chest.",
+      "pose": "Stalking forward in a low three-quarter prowl, its smoky claws reach out as it opens its spectral jaws in a haunting, echoing cry."
+    },
+    "huldrin-skolsdottir": {
+      "visual": "A sturdy, battle-hardened northern human shieldmaiden with braided blonde hair, weathered fair skin, and fierce steel-blue eyes. She wears riveted iron-and-fur scale armor over a deep-blue wool tunic, heavy leather gauntlets, and a wolf-pelt mantle across her shoulders. In her right hand she grips a heavy three-pronged steel trident, and on her left arm she bears a rimmed round wooden shield studded with wicked iron spikes.",
+      "pose": "Braced solidly in a three-quarter defensive stance, she thrusts her spiked shield forward while angling her trident over its rim to strike."
+    },
+    "hummingbird": {
+      "visual": "A lean, keen-eyed hyena-headed humanoid mage with warm tan-and-spotted-brown fur, tall rounded ears, and vibrant multicolored beads braided into her dark mane. She wears flowing teal-and-saffron layered academic robes adorned with shimmering geometric embroidery and carved wooden talismans. In one hand she holds a slender, polished hardwood staff topped with a swirling bronze-and-crystal transmutation focus.",
+      "pose": "Standing in a poised three-quarter caster's stance, she plants her staff diagonally while lifting her free hand in a shimmering arcane gesture."
+    },
+    "inmyeonjo": {
+      "visual": "A huge, uncanny white-feathered bird with an impossibly long, graceful swan-like neck, sweeping snow-white wings, and trailing ribbon-like tail plumes. Where a bird's head should be sits an eerie, serene, mask-like human face with pale porcelain skin and calm, unblinking dark eyes. A tall, elongated black-lacquered ceremonial headpiece rises from its brow, gleaming softly with stored spirit light.",
+      "pose": "Aloft in a majestic three-quarter glide, its immense white wings spread wide as it cranes its long neck to gaze downward with unsettling serenity."
+    },
+    "jaiban": {
+      "visual": "A gargantuan, legendary amphibious behemoth resembling an armored, mossy dragon-crocodilian with massive boulder-like osteoderms along its broad back and a heavy, broad-snouted head bristling with jagged ivory fangs. Thick, pillar-like clawed legs support its immense weight, while its enormously long, ridged tail tapers into a whip-like lash. River weeds and pale turquoise barnacles cling to its dark slate-green hide.",
+      "pose": "Striding forward in a ground-shaking three-quarter stance, it raises one colossal foot to stomp while its whip-like tail coils wide behind it."
+    },
+    "ji-yook-gumiho-form": {
+      "visual": "A sinister, warped manifestation of a female fox-folk ninja whose sleek snow-white fur and nine bristling tails crackle with eerie violet-green foxfire. Her eyes burn a malevolent emerald, and her dark indigo-and-crimson shinobi wraps are torn and billowing with shadowy supernatural energy. Elongated black claws extend from her fingers alongside a bandolier of poisoned darts.",
+      "pose": "Crouched in a predatory three-quarter stance, her nine tails fan out wildly as she conjures a wicked sphere of emerald foxfire in one clawed hand."
+    },
+    "ji-yook-level-13": {
+      "visual": "A nimble, spirited female fox-folk ninja with warm russet-and-cream fur, alert pointed ears, a single fluffy white-tipped tail, and bright amber eyes. She wears fitted navy-and-vermilion shinobi attire with wrapped shin guards, a silk scarf around her throat, and a leather thigh holster of sleek throwing darts. Small floating wisps of blue-white foxfire dance playfully around her gloved fingertips.",
+      "pose": "Poised lightly in an agile three-quarter crouch, she aims a dart in one hand while cradling a glowing wisp of foxfire in the other."
+    },
+    "ji-yook-level-9": {
+      "visual": "A youthful, energetic female fox-folk scout with sleek reddish-orange fur, white cheek tufts, expressive ears, and a bushy tail peeking beneath her belted tunic. She wears practical dark-gray and crimson cloth ninja wraps, soft split-toed footwear, and a small pouch of iron darts at her hip. Faint sparks of pale-blue foxfire flicker over her nimble, clawed fingers.",
+      "pose": "Balanced on the balls of her feet in a quick three-quarter stance, she leans forward ready to dart sideways and hurl a spark of foxfire."
+    },
+    "jin-hae": {
+      "visual": "A regal, ethereal phantom knightess whose translucent ivory-and-crimson armored form glows with flickering wind-and-fire spirit energy. She wears ornate, floating lamellar plate over billowing spectral silk ribbons, her solemn face framed by dark hair drifting as if underwater. In her hands she wields twin gleaming steel hook swords, while a pair of blazing, bladed wind-and-fire wheels orbit slowly behind her boots.",
+      "pose": "Gliding forward in a fierce three-quarter charge, she links the hooked tips of her twin swords to whip one outward in a sweeping slash."
+    },
+    "joon-seo": {
+      "visual": "A graceful, slender man with pale cerulean skin, luminous white eyes, and flowing dark hair secured by a silver hairpin. He wears layered ivory-and-cobalt silk robes embroidered with stylized wave and cloud motifs, with brass chime rings hanging from his belt. In his right hand he grips a braided leather-and-silk whip that trails faint shimmering ripples of sonic resonance.",
+      "pose": "Caught in a rhythmic three-quarter stance, he cracks his whip in a sweeping arc while his free hand conducts a resonant pulse of sound."
+    },
+    "juspix-rammel": {
+      "visual": "A slight, sharp-featured halfling man with tousled dark hair, pale skin, and watchful, shadowed eyes beneath a battered wide-brimmed wool hat. He wears a layered charcoal-and-moss patchwork cloak stitched with tiny bone charms, glass beads, and dried herbs, while a small dark familiar perches near his collar. In his hand he carries a slender, two-pronged steel filcher's fork.",
+      "pose": "Hunched slightly in a cautious three-quarter stance, he holds his pronged fork low while curling his free fingers to weave clinging shadows."
+    },
+    "kannitri": {
+      "visual": "A haunting, incorporeal human woman drifting silently in tattered, floating indigo monastic robes that dissolve into pale ghostly mist. Her gaunt, translucent face is locked in an expression of bitter discipline, with hollow eyes glowing a sickly pale violet. Wisps of chilling spectral energy coil around her raised, claw-like fists.",
+      "pose": "Hovering forward in a tense three-quarter martial stance, she reaches one draining spectral hand ahead while fixing a baleful stare forward."
+    },
+    "kas-xi-rai": {
+      "visual": "A poised, ruthless woman with sharp features, sleek black hair pinned with jade hairpins, and cold, calculating dark eyes. She wears luxurious, tailored obsidian-and-emerald silk garments cut for lethal agility, embroidered with thorny silver vines and cinched with a heavy gold-buckled sash. Her slender hands and forearms are poised like whipping branches, ringed with subtle jade jewelry.",
+      "pose": "Rooted in a sinuous, deceptive three-quarter martial stance, her arms curve outward like entangling branches ready to snare and strike."
+    },
+    "ki-adept": {
+      "visual": "A disciplined, lean human martial artist with tied-back dark hair, focused eyes, and balanced, athletic proportions. Dressed in a simple slate-gray and white wraparound monastic tunic cinched with a knotted black sash and cloth leg wraps, they carry a smooth wooden bo staff and a hip pouch of iron throwing darts. A subtle golden shimmer of inner energy lingers around their taped knuckles.",
+      "pose": "Grounded in a classic three-quarter martial stance, they hold their bo staff diagonally across their torso with one fist raised to strike."
+    },
+    "ki-adept-ahmoza-twins": {
+      "visual": "A graceful, agile human martial artist wearing a striking split-color tournament tunic of blazing crimson and deep azure silk, cinched with a braided silver sash. They carry a polished wooden bo staff and throwing darts at the hip, while twin ribbons of contrasting elemental energy—fiery orange and icy blue—spiral in harmony around their wrists and ankles. Their calm, focused gaze reflects seamless martial synchronization.",
+      "pose": "Pivoting in a dynamic three-quarter stance, they thrust one elemental-wreathed palm forward while anchoring their bo staff behind them."
+    },
+    "koto-zekora": {
+      "visual": "A towering, imperious nine-foot-tall female oni with deep crimson skin, twin curved ivory horns rising from wild mane-like black hair, and a glowing third eye set vertically in her forehead. She wears lavishly lacquered charcoal-and-gold armored robes draped with heavy silk sashes and imperial jade pendants. Across one broad shoulder rests a massive iron-studded hardwood greatclub, while arcane gold light flickers around her clawed free hand.",
+      "pose": "Standing tall in a commanding three-quarter stance, she rests her huge studded greatclub on her shoulder while raising her glowing palm in arcane dominance."
+    },
+    "kun": {
+      "visual": "A gargantuan, nightmarish deep-sea fish monster with bloated, abyssal-black and bruised-indigo armored scales, ragged translucent fins, and a cavernous maw lined with translucent, inward-curving needle teeth. Cold, hateful bioluminescent pale-blue eyes glare from beneath scarred brow ridges, while swirling currents of freezing dark water churn around its massive, bladed tail.",
+      "pose": "Surging forward in a menacing three-quarter glide through dark water, its immense jaws yawn wide as its tail whips in a vortex of icy currents."
+    },
+    "lantondo": {
+      "visual": "A sleek, medium-sized living-wood construct carved from warm polished mahogany and dark lacquered walnut, with articulated brass-pinned joints and glowing amber rune-eyes set into a serene, mask-like wooden face. They wear a draped burgundy-and-gold fortune-teller's shawl over their sculpted torso and carry a slim ceremonial dagger at their waist. A fan of vividly painted divination cards orbits effortlessly around their outstretched fingers.",
+      "pose": "Poised in an elegant three-quarter stance, they gesture with one carved wooden hand to send a fluttering arc of painted cards slicing forward."
+    },
+    "laruhao": {
+      "visual": "A flamboyant, sinister male minstrel with pale skin, theatrical crimson eye-paint, and long raven hair cascading over ornate silk robes of scarlet, black, and gold brocade. Delicate silver bells and crimson puppet-strings dangle from his wide sleeves and lacquered belt. In each hand he snaps open a steel-ribbed painted fighting fan decorated with grinning theatrical masks.",
+      "pose": "Twirling gracefully in a mocking three-quarter performance stance, he sweeps one steel fighting fan high while flicking the other toward his foe."
+    },
+    "lophiithu": {
+      "visual": "A gargantuan, grotesque abyssal horror consisting almost entirely of a cavernous, distended jaw lined with rows of translucent fangs, framed by trailing flaps of pale, putrefying sea-gray flesh and vestigial fins. Long, whip-like filamentous tentacles sprout from its brow, each tipped with a hypnotic, pulsing bioluminescent lure. Inside its gaping throat swirls a starless, multidimensional void rather than flesh.",
+      "pose": "Looming forward in a terrifying three-quarter silhouette, its colossal jaws gape open toward the viewer while glowing tentacle lures wave enticingly ahead."
+    },
+    "maalya": {
+      "visual": "A striking, athletic island-born woman with rich bronze skin, dark hair braided with golden shells, and bold ochre-and-black war paint along her cheekbones. She wears a sleeveless teal-and-gold woven battle tunic, jingling bronze ankle cuffs, and a leather waist pouch carrying glowing alchemical fire flasks. She wields a gleaming curved scimitar in her right hand and a round hide-and-wood drum shield fitted with a hammered bronze boss on her left.",
+      "pose": "Leaping lightly in a three-quarter battle dance, she bangs her scimitar hilt against her drum shield while swirling her sashes in a threat display."
+    },
+    "mafika-ayuwari": {
+      "visual": "A dignified, broad-shouldered dark-skinned scholar-mage with a neat salt-and-pepper beard, warm intelligent eyes, and gold-ringed braids. He wears flowing layered robes of deep cobalt, ochre, and sunburst gold draped with woven stoles and carved wooden masks hanging from his sash. In his hand rests a tall, rune-carved ebony staff crowned with a glowing sun-and-storm brass finial.",
+      "pose": "Standing in a poised three-quarter caster's stance, he plants his staff firmly while raising his open hand to weave a shimmering golden-blue shield."
+    },
+    "mage-of-many-styles": {
+      "visual": "A versatile, athletic human spellsword with sharp eyes, tied-back dark hair, and arcane geometric sigils painted along their wrapped forearms. They wear a tailored, split-skirt martial coat of deep burgundy and slate-gray lined with runic embroidery over dark leather boots. In one hand they grip a gleaming steel longsword while their other taped fist crackles with colorful arcane force.",
+      "pose": "Balanced in a dynamic three-quarter hybrid stance, they sweep their longsword back while driving a spell-charged fist forward."
+    },
+    "mammoth-turtle": {
+      "visual": "A gargantuan, ancient snapping turtle over twenty feet long, its massive domed carapace covered in jagged ridges, thick dark algae, and muddy river moss. Its heavy, warty charcoal-green hide covers pillar-like webbed legs tipped with thick ivory claws and a long, saw-toothed tail. A massive hooked beak snaps aggressively from beneath its heavily armored neck folds.",
+      "pose": "Lurching forward in a heavy three-quarter stance, it cranes its thick neck out with jaws snapping wide while bracing its clawed feet."
+    },
+    "master-xun": {
+      "visual": "A sleek, intimidating syndicate enforcer with slicked-back black hair, a thin scar across his brow, and cold, predatory eyes. He wears a sharply tailored obsidian-and-gold embroidered silk jacket over dark martial trousers, a heavy jade-and-gold signet ring on his finger, and soft-soled urban boots. A wickedly curved, gilded dagger gleams subtly in his gloved hand.",
+      "pose": "Leaning forward in a menacing three-quarter swagger, he holds his dagger low at his side with a cold, calculating half-smile."
+    },
+    "melodic-squall": {
+      "visual": "A huge, swirling vortex of translucent storm clouds, shimmering silver air currents, and glowing ribbons of visible golden-blue musical resonance. Within the tempest's eye, wind-carved shapes resembling fractured chimes and screaming mouths form and dissolve amid crackling arcs of gale force. Leaves, dust, and shimmering soundwaves spiral violently around its towering funnel.",
+      "pose": "Surging diagonally in a sweeping three-quarter tempest, the swirling vortex leans forward as visible shockwaves of harmonic wind ripple outward."
+    },
+    "muckish-creep": {
+      "visual": "A grotesque, vaguely humanoid figure composed entirely of glistening, dark-brown swamp mud streaked with sinister veins of wet crimson blood. Its shifting, amorphous face features sunken, gleaming white pinprick eyes and a wide, dripping slit of a mouth. Heavy globs of viscous, reddish-brown mire slough continuously from its elongated, grasping arms.",
+      "pose": "Hunching forward in a creeping three-quarter lurch, it stretches one dripping, mud-caked fist ahead while its lower body oozes smoothly across the ground."
+    },
+    "nai-yan-fei": {
+      "visual": "A commanding, regal woman with poise and razor-sharp elegance, her raven hair piled into an intricate imperial coiffure pinned with phoenix-shaped gold ornaments. She wears flowing, layered robes of imperial crimson, black, and gold brocade cut with concealed agility slits, paired with a jade-inlaid belt. In each slender hand she grips an ornate, gold-hilted steel butterfly sword.",
+      "pose": "Poised in an effortless three-quarter duelist's stance, she holds one butterfly sword angled across her heart and the other extended low with imperial grace."
+    },
+    "old-man-statue": {
+      "visual": "A huge, towering stone statue carved in the likeness of a serene, bearded elderly monk with closed eyes, long sculpted earlobes, and weathered gray granite skin etched with glowing golden sacred script. Draped stone robes flow down to bare carved feet, lightly dusted with temple moss and incense ash. In his massive stone hands he grips a towering, rune-inscribed granite quarterstaff.",
+      "pose": "Stepping heavily forward in a solemn three-quarter guardian stance, the giant statue plants its massive staff while raising its free stone palm in serene judgment."
+    },
+    "orochi": {
+      "visual": "A gargantuan, nightmarish amphibious serpent with dark emerald-and-obsidian ridged scales, a bloated muscular body dripping river water, and eight thrashing, horned draconic heads rising on sinuous necks. Eight thick, whipping tails fan out behind its massive hindquarters, and sixteen glowing crimson eyes glare with ancient malice. Pale mossy growths and jagged dorsal spines run down each neck.",
+      "pose": "Rearing high in a terrifying three-quarter coil, its eight fanged heads fan out in all directions as its eight tails thrash behind it."
+    },
+    "planar-terra-cotta-soldier": {
+      "visual": "A six-foot-tall animated clay warrior sculpted with meticulous lifelike detail, wearing molded ancient lamellar armor, a knotted clay topknot, and faded traces of vermilion and turquoise lacquer. Fine hairline cracks along its baked terracotta limbs glow faintly with shimmering silver-violet dimensional energy. It carries a bronze-hilted longsword, a painted rectangular shield, and a composite shortbow slung across its back.",
+      "pose": "Standing in a disciplined three-quarter infantry stance, it raises its terracotta shield forward while angling its longsword ready to thrust."
+    },
+    "planar-terra-cotta-squadron": {
+      "visual": "A disciplined phalanx of lifelike baked-clay warriors in matching ancient lamellar armor, their sculpted faces stern and individual beneath faded mineral paint. Shimmering violet-silver planar motes drift between their ranks as they move in eerie mechanical lockstep. Front-rank soldiers lock rectangular shields and bronze longswords while rear-rank archers draw composite shortbows in unison.",
+      "pose": "Advancing in a tight three-quarter shield-wall formation, the clay soldiers raise their shields and aim their bows as one."
+    },
+    "portal-eater": {
+      "visual": "A gargantuan, cosmic horror resembling a colossal, cloak-draped celestial raptor-leviathan whose tattered, star-speckled midnight wings fold like a living shroud of torn portals. Its massive, jagged obsidian beak opens onto a swirling nebula of stolen extradimensional light, flanked by grasping, multi-jointed astral claws. Fractured rings of glowing cyan and magenta gateway energy orbit its hunched shoulders.",
+      "pose": "Hovering menacingly in a three-quarter swoop, it unfurls its star-lined cloak-wings wide while snapping its cosmic beak toward a shimmering rift."
+    },
+    "rai-sho-disciple": {
+      "visual": "A hardy, weathered highland monk with wind-burned bronze skin, braided dark hair, and intense, meditative eyes. Clad in layered maroon-and-ochre woolen monastic robes trimmed with yak fur against mountain cold, they carry a small bronze temple bell at their belt and wear pale sal blossoms tucked into their sash. Calloused fists and nine glowing seal-tattoos faintly mark their wrapped forearms.",
+      "pose": "Grounded in a disciplined three-quarter mountain stance, they hold one hand raised near their chest bell while extending the other palm in a calm strike."
+    },
+    "rai-sho-postulant": {
+      "visual": "A towering, broad-shouldered yeti martial artist covered in thick, shaggy snow-white fur, with fierce ice-blue eyes set in a dark-skinned, horned-brow face. Despite their monstrous nine-foot frame, they wear draped saffron-and-maroon monastic prayer sashes, braided yak-hair belts, and wooden prayer beads across their massive chest. Jagged shards of enchanted ice form like claws around their huge fists.",
+      "pose": "Rooted in a surprisingly graceful three-quarter martial stance, the towering yeti crouches low with frost-rimmed claws poised to strike."
+    },
+    "ran-to-level-14": {
+      "visual": "A compact, barrel-chested frost goblin wrestler with pale ice-blue skin, oversized pointed ears, a wide tusked grin, and wild white hair tied in a topknot. He wears a fur-trimmed crimson-and-black wrestling singlet with a heavy championship sash, studded iron gauntlets, and a carved wooden sling staff strapped across his back. Frosty breath puffs from his sneering jaws.",
+      "pose": "Crouched low in a boisterous three-quarter grappler's stance, he flexes his gauntleted hands wide, daring any larger foe to lock up."
+    },
+    "ran-to-level-16": {
+      "visual": "A stocky, heavily muscled frost goblin grappler with pale glacier-blue skin, scarred cheeks, glowing amber eyes, and a fierce tusked scowl. He wears reinforced dark-iron shoulder pads over a red-and-obsidian sleeveless wrestling vest, thick fur-lined boots, spiked iron gauntlets, and a weighted sling staff lashed to his belt. Swirling wisps of chilly mist cling to his broad shoulders.",
+      "pose": "Lunging forward in an explosive three-quarter tackle, he reaches out with both heavy gauntlets to seize and suplex his opponent."
+    },
+    "ran-to-level-20": {
+      "visual": "A swaggering, enlarged medium-sized frost goblin champion whose glacier-blue skin is crisscrossed with glowing frost-runes and tournament battle scars. He wears an ornate, fur-mantled crimson-and-gold wrestler's harness, a gleaming gilded championship belt, and massive rune-etched iron gauntlets crackling with frigid force. A billowing, wind-whipped cape flares behind him as icy updrafts lift him off the ground.",
+      "pose": "Soaring aloft in a theatrical three-quarter diving elbow-drop pose, his gauntleted fists clenched tight as he plummets toward his target."
+    },
+    "razu": {
+      "visual": "A tall, sinister crow-headed avian humanoid bard with glossy jet-black feathers, piercing yellow eyes, and a sharp curved ebony beak. He wears extravagant, layered robes of deep plum, gold, and crimson silk adorned with dangling jade tassels and dark raven-feather pauldrons. In one clawed hand he holds a lacquered two-stringed erhu fiddle, while his other wields a reinforced, weighted horsehair bow like a baton.",
+      "pose": "Hovering lightly in a theatrical three-quarter stance with black wings flared behind him, he draws his erhu bow across the strings in a screeching crescendo."
+    },
+    "rivka-cimurlian": {
+      "visual": "A horrifying, man-sized parasitic insectoid resembling a sleek, armored cockroach with glossy chitin mottled in bruised violet and mossy green, eight razor-edged segmented legs, and vicious mandibles framing its primary mouth. Along its underside yawns a much larger, jagged secondary maw dripping glowing emerald primordial ichor. Faint spore-like filaments and bioluminescent veins pulse beneath its carapace.",
+      "pose": "Skittering forward in a menacing three-quarter crouch, it rears its front carapace slightly to expose both its clicking pincers and its glowing abdominal maw."
+    },
+    "rivka-igroon": {
+      "visual": "A terrifying, man-sized cockroach-like parasite clad in thick, jagged slate-gray and amber chitin scarred like storm-beaten stone, standing on eight bladed legs. Twin serrated pincers guard its chittering head-mouth, while a gaping, tooth-ringed abdominal maw glows with crackling, pale-gold primordial energy. Shimmering static arcs faintly between its long, twitching antennae.",
+      "pose": "Poised in an aggressive three-quarter stance, its bladed legs brace wide as it rears up to unleash a searing ray from its glowing belly-mouth."
+    },
+    "rivka-kujiba": {
+      "visual": "A grotesque, man-sized parasitic insectoid with wet, midnight-blue and bone-white barnacle-crusted chitin, eight razor-sharp legs, and clicking facial pincers. Its bloated abdomen splits open into a massive, jagged secondary mouth brimming with freezing cyan primordial energy. Misty vapor trails from the seams of its segmented shell.",
+      "pose": "Crouched in a predatory three-quarter lunge, it slashes outward with its bladed forelegs while its frost-lit abdominal maw gapes forward."
+    },
+    "rivka-mogaru": {
+      "visual": "A monstrous, man-sized cockroach-like aberration with charred obsidian-and-crimson ridged chitin glowing along the seams like cooling lava, supported by eight razor-edged legs. Wicked mandibles frame its head-mouth, while a vast, fanged abdominal maw burns with blinding orange-red primordial fire. Heat ripples off its jagged dorsal plates.",
+      "pose": "Rearing back in a fierce three-quarter strike pose, its fiery abdominal maw opens wide while its serrated forelegs lash ahead."
+    },
+    "rivka-yorak": {
+      "visual": "A vile, man-sized parasitic insectoid with jagged, toxic-ochre and dark-bronze chitin coated in glistening acidic residue, supported by eight bladed legs. Sharp mandibles clack around its head-mouth, while its underside splits into an enormous secondary maw dripping sizzling chartreuse primordial ichor. Long, whip-like antennae sweep outward from its armored brow.",
+      "pose": "Balanced in a low three-quarter ambush stance, it tilts its carapace forward to snap its pincers and aim its glowing abdominal maw."
+    },
+    "sanzuwu": {
+      "visual": "A tiny, radiant crow-like bird with vivid scarlet-and-gold plumage, a sleek soot-black throat, and three gleaming golden talons tucked beneath its slender body. Blinding solar fire trails from its wingtips and tail feathers, turning its small silhouette into a living streak of incandescent sunlight. Its bright eyes burn like miniature suns.",
+      "pose": "Captured mid-flight in a blazing three-quarter dive, its fiery wings flare wide as it extends all three golden talons toward the scorched earth below."
+    },
+    "shadow-yai": {
+      "visual": "A towering, ten-foot-tall shadow-giant oni with smoky obsidian skin, twin curved charcoal horns, flowing silver-white hair, and a glowing violet third eye centered on his brow. He wears ornate dark-lacquered lamellar armor draped in billowing, shadowy silk sashes stitched with silver musical motifs. In his massive hands he wields a long, curved steel glaive wreathed in vibrating sonic ripples and clinging darkness.",
+      "pose": "Floating slightly off the ground in a commanding three-quarter stance, he sweeps his long glaive diagonally while his third eye pulses with dark sonic power."
+    },
+    "shino-hakusa-level-14": {
+      "visual": "A sleek, deadly human assassin with pale skin, severe black hair pinned back with thin iron needles, and cold, unblinking dark eyes. She wears form-fitting midnight-black and crimson silk shinobi garments reinforced with concealed leather bracers and soft-soled climbing slippers. Steel shuriken glint in a thigh bandolier, while her bare fingers are poised for surgical pressure-point strikes.",
+      "pose": "Crouched low in a poised three-quarter stance, she holds a shuriken poised in one hand while angling her other sharp-fingered palm forward."
+    },
+    "shino-hakusa-level-16": {
+      "visual": "A lethal, poised human master assassin with sharp aristocratic features, raven hair bound tightly in a lacquered comb, and calculating dark eyes. She wears tailored obsidian-and-vermilion martial silks with armored forearm guards, a dark half-veil around her neck, and a belt of razor-edged steel shuriken. Subtle crimson-black energy hums faintly around her poised fingertips.",
+      "pose": "Mid-tumble in a razor-sharp three-quarter pivot, she whips one hand forward to hurl shuriken while her opposite hand strikes for a vital point."
+    },
+    "shino-hakusa-level-20": {
+      "visual": "A terrifying, transcendent human grandmaster ninja with serene, pitiless features, long black hair floating faintly with dark inner power, and eyes gleaming with eerie necrotic focus. She wears flowing, layered obsidian-and-crimson ceremonial assassin's robes edged in silver thread, with pale bandages wrapped tightly around her slender hands. Swirling ribbons of dark violet-and-crimson vitality energy coil around her fingers and palms.",
+      "pose": "Balanced effortlessly in a lethal three-quarter stance, she thrusts her open palm forward as a concentrated sphere of dark vitality crackles at her fingertips."
+    },
+    "sigbin": {
+      "visual": "A small, unsettling, hornless goat-like beast with patchy dark-gray and soot-black fur, glowing yellow eyes, and oversized, twitching ears. Its hunched hindquarters are longer than its forelegs, giving it a creepy kangaroo-like posture, and an impossibly long, whip-like bare tail drags behind it. Long, sharp fangs jut from its narrow jaws amid a faint greenish haze of foul stench.",
+      "pose": "Crouched backward on its long hind legs in a furtive three-quarter hunch, it snaps its fanged jaws downward as if biting at a shadow on the ground."
+    },
+    "sixth-pillar-student": {
+      "visual": "A poised, disciplined serpent-folk martial mystic with smooth jade-green scales, golden reptilian eyes, and a subtle hood-crest framing their stern face. They wear sleeveless indigo-and-gold monastic robes embroidered with six-pillar geometric sigils, bound with heavy cloth wrist and ankle wraps. Shimmering spheres of translucent violet-gold arcane force envelop their raised fists.",
+      "pose": "Grounded in a crisp three-quarter martial stance, they drive one spell-sheathed fist forward while guarding their chin with the other."
+    },
+    "speakers-to-the-wind-gnoll-cascade-bearer": {
+      "visual": "A tall, scholarly hyena-headed humanoid mage with warm golden-tan spotted fur, alert rounded ears pierced with bronze rings, and calm, perceptive amber eyes. Dressed in flowing turquoise-and-ochre academic robes decorated with painted wind spirals and beadwork, they carry a carved hardwood staff topped with fluttering woven ribbons and a glowing crystal focus.",
+      "pose": "Standing in a graceful three-quarter caster's stance, they angle their ribboned staff forward while lifting their free hand to channel a swirling breeze."
+    },
+    "spinel-leviathan-syndara": {
+      "visual": "A gargantuan, awe-inspiring cosmic leviathan of faceted blood-red spinel crystal, shimmering silver astral flesh, and floating geometric monolith plates. Colossal, razor-edged spatial pincers extend from its segmented crystalline thorax alongside writhing tentacles of starlit void and rows of glowing, reality-warping dorsal spines. A blazing, multifaceted lighthouse-like eye of pure golden-red order burns at the center of its crown.",
+      "pose": "Coiled aloft in a majestic, terrifying three-quarter silhouette, it spreads its spatial pincers and writhing tentacles wide as fractured portals shimmer around its spines."
+    },
+    "spirit-turtle": {
+      "visual": "A gargantuan, benevolent ancient fey turtle whose mountainous, moss-draped shell supports a thriving miniature ecosystem of flowering cherry trees, cascading waterfalls, glowing spirit lanterns, and emerald ferns. Its weathered sage-green skin glows softly with golden-jade runes, and its wise, gentle amber eyes peer out beneath whiskered brows. Soft mist and drifting petals trail from its massive clawed feet.",
+      "pose": "Striding serenely in a monumental three-quarter stance, the colossal turtle turns its whiskered head gently forward while flowers sway atop its living shell."
+    },
+    "sthira": {
+      "visual": "A large, horrific undead monstrosity composed of multiple frostbitten, blue-skinned mountain climbers frozen and fused together into a single towering, jagged mass of ice and corpse-flesh. Tattered fur parkas, climbing ropes, and frozen prayer flags jut from its asymmetrical torso, while frost-encrusted faces scream silently from its shoulders. One massive fused arm grips a jagged, ice-sheathed greatsword.",
+      "pose": "Lumbering forward in a chilling three-quarter lurch, it drags its frost-rimed greatsword wide while reaching out with a gnarled, frozen claw."
+    },
+    "surjit-hamelan": {
+      "visual": "A small, keen-eyed gnome attendant with sun-bronzed skin, wild moss-green hair tucked under a woven reed hood, and bright, observant hazel eyes. He wears layered rain-shedding oiled-cloth cloaks in muted forest greens and ochre, a quiver of leaf-fletched arrows on his hip, and soft climbing wraps. In one hand he holds a curved steel hook sword, with a compact composite shortbow strapped securely across his back.",
+      "pose": "Crouched lightly in a watchful three-quarter scout's stance, he holds his hook sword low while peering intently through imaginary rain."
+    },
+    "syndara-the-sculptor": {
+      "visual": "A tall, striking, silver-skinned humanoid grandmaster with crystalline geometric facets along his cheekbones, serene white-gold eyes, and a floating halo of small red spinel shards behind his bald, rune-etched head. He wears immaculate, architectural robes of ivory, obsidian, and crimson silk cut with sharp asymmetrical lines, leaving his sculpted forearms bare. Shimmering golden-red portal rings orbit gently around his poised hands.",
+      "pose": "Standing in an imperious three-quarter martial stance, he extends one razor-straight knifehand forward while a glowing crimson portal blooms beside his other palm."
+    },
+    "syu-tak-nwa-level-14": {
+      "visual": "A pale, striking woman with piercing dark eyes, sharp cheekbones, and an impossibly long, billowing mane of snow-white hair that coils and writhes with a sinister life of its own. She wears flowing, layered robes of indigo, black, and silver-embroidered silk with wide sleeves and a small dark familiar perched near her shoulder. In one slender hand she grips a straight, double-edged steel jian sword.",
+      "pose": "Poised in an eerie three-quarter stance, she levels her jian blade forward while thick tendrils of her living white hair whip outward like serpents."
+    },
+    "syu-tak-nwa-level-16": {
+      "visual": "A haunting, powerful woman with alabaster skin, crimson-painted lips, and a massive cascade of luminous snow-white hair twisting into choking, rope-like coils around her shoulders and arms. She wears opulent midnight-blue and charcoal silk witch's robes decorated with silver spider-web embroidery and jade pins, accompanied by a tiny shadowy familiar. A finely forged straight jian gleams in her poised hand.",
+      "pose": "Standing in a commanding three-quarter stance, she sweeps her jian downward while lashing multiple braided coils of white hair forward to ensnare."
+    },
+    "syu-tak-nwa-level-20": {
+      "visual": "A terrifying, transcendent white-haired witch whose vast, billowing sea of gleaming silver-white hair weaves into an intricate, floating web of braided cords and silken snares around her levitating hem. Her pale face is serene and merciless beneath an ornate silver hairpin crown, and she wears majestic layered robes of obsidian, crimson, and frost-white silk brocade. Ethereal silken threads shimmer between her outstretched fingers.",
+      "pose": "Gliding forward in a dramatic three-quarter stance, she spreads her hands wide as colossal, whip-like braids of white hair unfurl in a lethal spiral."
+    },
+    "taiga-yai": {
+      "visual": "A huge, towering twelve-foot-tall oni assuming the form of a wild northern giant, with weathered gray-green skin, twin jagged ivory horns, tangled mossy hair, and a glowing emerald third eye on its brow. Clad in stitched bear pelts, braided bark armor, and bone fetishes, it carries a massive recurve shortbow strapped across its chest. Dripping green acid and blooming thorny vines coil around its huge clawed fists.",
+      "pose": "Hovering slightly above the ground in a ferocious three-quarter stance, it raises one acid-dripping fist while drawing back its massive shortbow."
+    },
+    "takatorra-daitengu-form": {
+      "visual": "A menacing, winged avian swordmaster with sleek jet-black feathers, fierce crimson eyes, a hooked dark beak, and a towering pair of storm-ruffled black wings. Clad in ornate crimson-and-black lacquered samurai armor draped with white mountain-ascetic pom-poms and billowing wind sashes, they wield a curved, gleaming gale-forged katana surrounded by razor-sharp rings of spinning wind.",
+      "pose": "Hovering aloft in a fierce three-quarter aerial guard, their black wings flare wide as they sweep their wind-wreathed blade across their body."
+    },
+    "takatorra-level-13": {
+      "visual": "A sharp-featured, non-binary crow-headed avian swordmaster with glossy black plumage, alert amber eyes, and a dark curved beak. They wear practical, layered indigo-and-crimson martial robes reinforced with light lacquered pauldrons, wrapped shin guards, and a composite longbow slung across their back. In both clawed hands they grip a finely honed, wind-etched curved katana.",
+      "pose": "Balanced in a crisp three-quarter swordmaster's stance, they hold their curved blade angled high before their face, ready to unleash a whirling parry."
+    },
+    "takatorra-level-9": {
+      "visual": "A lean, eager crow-headed avian duelist with ruffled black feathers, bright gold eyes, and a sleek ebony beak. Dressed in a dark-slate and vermilion sleeveless martial tunic with a braided sash and cloth leg wraps, they carry a single gleaming, wind-patterned curved katana with a wrapped hilt. Small tufts of wind-blown feathers trail around their shoulders.",
+      "pose": "Stepping forward in an agile three-quarter sword stance, they draw their curved blade back at hip height, coiled for a swift upward slash."
+    },
+    "tamikan": {
+      "visual": "A large, primeval dragon-pterosaur with leathery, mottled crimson-and-ochre wings spanning wide, scarred reptilian hide, and a heavy, jagged bony crest sweeping back from her skull. Her most terrifying feature is a massive, supernaturally dense, razor-edged beak built to punch straight through wooden hulls, paired with hooked wing-claws and a whip-like ridged tail.",
+      "pose": "Captured in a ferocious three-quarter diving swoop, her vast crimson wings flare back as she aims her heavy beak and talons straight ahead."
+    },
+    "tino-oni-form": {
+      "visual": "A towering, ten-foot-tall hulking oni with deep crimson skin, twin thick ivory horns, wild dark hair, and a blazing third eye on his brow, warped from a noble paladin into a juggernaut of iron wrath. He wears battered, oversized crimson-and-black lacquered armor plates strapped over his massive chest, and grips an enormous, iron-studded wooden kanabo war club resting heavily in both clawed hands.",
+      "pose": "Planted in an earth-shaking three-quarter stance, he swings his colossal iron-studded kanabo back over his shoulder for a devastating overhead smash."
+    },
+    "tino-tung-level-13": {
+      "visual": "A stalwart, broad-shouldered human martial paladin with warm golden-tan skin, short neat black hair, and resolute, compassionate dark eyes. He wears polished bronze-and-ivory lamellar breastplate over crisp saffron-and-blue monastic robes, with wrapped forearms and a glowing golden sacred emblem on his belt. In his right hand he carries a curved, heavy-bladed temple sword while his left hand is wrapped for unarmed strikes.",
+      "pose": "Standing firmly in a noble three-quarter guardian stance, he angles his temple sword defensively forward while raising his taped fist in readiness."
+    },
+    "tino-tung-level-9": {
+      "visual": "A sturdy, earnest young human paladin-monk with tanned skin, close-cropped black hair, and determined eyes. He wears a simple white-and-saffron sleeveless monastic tunic reinforced with light leather-and-bronze shoulder guards, a braided belt, and tight linen hand wraps. A faint golden aura of righteous discipline glimmers softly around his clenched fists.",
+      "pose": "Grounded in a steady three-quarter protective stance, he plants his feet wide and raises both wrapped fists to intercept an incoming blow."
+    },
+    "troff-frostknuckles": {
+      "visual": "A muscular, scarred hobgoblin brawler with pale gray-green skin, jutting lower tusks, pointed ears, and a frost-rimmed mohawk of coarse dark hair. He wears a sleeveless, fur-lined slate-and-crimson leather vest over heavy belted trousers, thick iron-studded climbing boots, and tattered cloth hand wraps encrusted with jagged, razor-sharp chunks of gleaming blue ice.",
+      "pose": "Crouched in a bruising three-quarter street-fighter's stance, he slams his ice-crusted fists together as shards of frost fly outward."
+    },
+    "tyrannosaurus-imperator": {
+      "visual": "A gargantuan, apex tyrannosaur standing over twenty feet tall, its heavy scaly hide mottled in deep forest-green, burnt umber, and bold tiger-like charcoal stripes along its massive back. Its colossal, scarred skull opens to reveal rows of banana-sized serrated ivory teeth, balanced by a thick, muscular tail and towering pillar-like hind legs with wickedly curved talons.",
+      "pose": "Striding forward in a thunderous three-quarter roar, it lowers its colossal toothy head ahead while its heavy tail swings out for balance."
+    },
+    "umbasi": {
+      "visual": "A graceful, slender pangender elf storyteller with warm deep-brown skin, long pointed ears adorned with gold cuffs, and braided hair woven with colorful glass beads. They wear vibrant, flowing saffron-and-crimson patterned robes draped with woven storytelling sashes and leather travel boots. A carved composite longbow rests in one hand, with a bead-trimmed quiver slung across their back.",
+      "pose": "Standing in an expressive three-quarter stance, they hold their longbow lightly at their side while gesturing warmly with their free hand as if recounting an epic."
+    },
+    "urnak-lostwind": {
+      "visual": "A burly, jovial yet fierce half-orc northern raider with weathered olive-gray skin, prominent lower tusks, and thick braided dark hair streaked with iron beads. He wears layered fur-trimmed mail armor over a faded indigo tunic, heavy leather arm guards, and a bear-pelt cloak pinned with a bronze clasp. Across his broad shoulders he hefts a massive, notched steel greataxe etched with northern knots.",
+      "pose": "Planted in a powerful three-quarter throwing stance, he leans back with his massive greataxe cocked overhead, ready to hurl or cleave."
+    },
+    "watchtower-poltergeist": {
+      "visual": "A barely visible, shimmering distortion of pale ghostly mist and anguished spectral features hovering in the air, surrounded by a violent orbiting storm of jagged stone rubble, splintered timber beams, rusted iron arrows, and shattered roof tiles. Faint, trembling wisps of cold blue-white ectoplasm tether the levitating debris to the unseen spirit's wrathful core.",
+      "pose": "Hovering ominously in a chaotic three-quarter swirl, the unseen spirit whips its halo of jagged stones and splinters forward in a telekinetic barrage."
+    },
+    "watchtower-shadow": {
+      "visual": "A sinister, flat-black incorporeal silhouette shaped like a gaunt, elongated watchman with wispy, trailing edges that bleed into surrounding darkness like ink in water. Two cold, pinprick violet-white eyes burn within its featureless hood-like head, while unnaturally long, clawed hands of pure grasping shadow stretch outward.",
+      "pose": "Gliding forward in a creeping three-quarter lunge, it reaches both elongated shadowy claws ahead as its ragged lower form trails into dark mist."
+    },
+    "watchtower-wraith": {
+      "visual": "A terrifying, floating incorporeal specter draped in tattered, billowing shrouds of pitch-black shadow and rotting watchtower banners. Within its deep, hollow cowl burn two hateful, incandescent crimson eyes, and faint spectral chains drift from its gaunt ribcage. Razor-sharp, freezing claws of smoky darkness extend from its skeletal phantom arms.",
+      "pose": "Swooping silently forward in a menacing three-quarter glide, it spreads its tattered shroud and reaches both freezing shadowy claws out to drain life."
+    },
+    "weapon-master": {
+      "visual": "A composed, seasoned human duelist with weathered features, a neat topknot, and sharp, disciplined eyes. Dressed in layered slate-blue and charcoal cloth armor with lacquered shoulder plates, wrapped shins, and a braided leather sling tucked into their belt, they wield a razor-sharp, slightly curved steel katana with a diamond-wrapped hilt.",
+      "pose": "Poised in an immaculate three-quarter dueling stance, they hold their katana forward in a high two-handed guard, eyes locked on their opponent."
+    },
+    "weapon-master-under-the-pale-sun-dervishes": {
+      "visual": "A lithe, sun-weathered human dervish swordmaster with warm bronze skin, a flowing cream-and-gold desert headscarf wrapped around their brow, and intense dark eyes. They wear billowing ivory-and-ochre silk robes cinched with a crimson waist sash and a woven sling at their hip. In their right hand flashes a gleaming, crescent-curved steel scimitar.",
+      "pose": "Caught mid-whirl in a graceful three-quarter spin, their robes billow outward as they sweep their curved scimitar in a dazzling horizontal arc."
+    },
+    "yabin-white-serpent-form": {
+      "visual": "A sinister, corrupted manifestation of a tall serpent-folk sorcerer whose scales have bleached a stark, glistening bone-white streaked with sickly emerald venom veins. A wide, cobra-like hood flares behind his hissing reptilian head, his eyes burning toxic chartreuse, while dark shredded indigo robes cling to his elongated, serpentine-limbed frame. Glistening fangs drip glowing green poison into swirling murky water at his feet.",
+      "pose": "Rearing forward in a lethal three-quarter hiss, his hood flares wide as he spits a jet of glowing venom with clawed hands raised."
+    },
+    "yabin-the-just-level-13": {
+      "visual": "A noble, tall serpent-folk dragon sorcerer with shimmering emerald-and-gold scales, calm amber reptilian eyes, and a regal crest of subtle draconic ridges along his brow. He wears richly embroidered cobalt-and-gold scholar-monk robes cinched with a jade-buckled sash and carries a carved wooden bo staff inlaid with bronze dragon motifs. Faint golden draconic motes shimmer around his clawed fingers.",
+      "pose": "Standing tall in a dignified three-quarter stance, he plants his dragon-carved bo staff while raising his free clawed hand in a luminous arcane gesture."
+    },
+    "yabin-the-just-level-9": {
+      "visual": "A composed, upright serpent-folk sorcerer with smooth jade-green scales, bright golden eyes, and a slender, athletic build. He wears clean indigo-and-cream layered traveling robes trimmed with modest gold stitching and holds a smoothly polished hardwood bo staff in his scaled hands. Subtle sparks of pale draconic energy flicker faintly along his forearm.",
+      "pose": "Grounded in a calm three-quarter caster's stance, he holds his bo staff diagonally across his body while extending his other hand to weave a spell."
+    },
+    "yarrika-mulandez": {
+      "visual": "A poised, focused human woman with warm olive-brown skin, dark wavy hair pulled back into a practical bun, and serene, luminous eyes. She wears layered forest-green and ochre cloth wraps with a woven spiritualist's shawl, carved wooden prayer beads around her wrist, and soft martial slippers. Faint wisps of pale jade-green ectoplasmic energy coil around her forearms in the shape of mantis claws.",
+      "pose": "Crouched in a sharp three-quarter mantis martial stance, she hooks both jade-lit hands inward at chest height, ready to strike and snare."
+    },
+    "yoh-souran": {
+      "visual": "A dashing, weathered human airship pilot with wind-tousled dark hair, a confident grin, and brass-rimmed leather flight goggles pushed up onto his forehead. He wears a scuffed brown leather aviator's jacket over a crimson-and-ivory silk tunic, a heavy utility belt packed with brass gauges and signal flares, and tall cuffed boots. Cradled confidently across his arms is a finely engineered, brass-fitted heavy crossbow.",
+      "pose": "Standing in a jaunty three-quarter stance, he rests his heavy crossbow across his hip while lifting his free hand to signal a daring maneuver."
+    }
   }
 }
