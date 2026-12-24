@@ -70958,14 +70958,14 @@
         "randomImg": false,
         "texture": {
           "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/abendego-brute.webp",
-          "scaleX": 2,
-          "scaleY": 2
+          "scaleX": 1.75,
+          "scaleY": 1.75
         },
         "ring": {
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/abendego-brute.webp",
-            "scale": 2
+            "scale": 1.75
           }
         },
         "flags": {
@@ -70982,14 +70982,14 @@
         "randomImg": false,
         "texture": {
           "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/abendego-jailer.webp",
-          "scaleX": 2,
-          "scaleY": 2
+          "scaleX": 1.75,
+          "scaleY": 1.75
         },
         "ring": {
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/abendego-jailer.webp",
-            "scale": 2
+            "scale": 1.75
           }
         },
         "flags": {
@@ -71006,14 +71006,14 @@
         "randomImg": false,
         "texture": {
           "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/abendego-priest.webp",
-          "scaleX": 2,
-          "scaleY": 2
+          "scaleX": 1.75,
+          "scaleY": 1.75
         },
         "ring": {
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/abendego-priest.webp",
-            "scale": 2
+            "scale": 1.75
           }
         },
         "flags": {
@@ -71030,14 +71030,14 @@
         "randomImg": false,
         "texture": {
           "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/ajbal-kimon.webp",
-          "scaleX": 2,
-          "scaleY": 2
+          "scaleX": 1.75,
+          "scaleY": 1.75
         },
         "ring": {
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/ajbal-kimon.webp",
-            "scale": 2
+            "scale": 1.75
           }
         },
         "flags": {
@@ -71240,6 +71240,30 @@
         }
       }
     },
+    "9FsNuksdQSYN7Cpu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/aspect-of-immortality.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/aspect-of-immortality.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/aspect-of-immortality.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "t5ir38Oait0lziq2": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/aspect-of-insects.webp",
       "token": {
@@ -71264,6 +71288,30 @@
         }
       }
     },
+    "tNDYjNXMWk4VoxGm": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/avatar-of-walkena.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/avatar-of-walkena.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/avatar-of-walkena.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "XsLYAnDjzpPeICkL": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/ba-aupa-mdoudu.webp",
       "token": {
@@ -71278,6 +71326,30 @@
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/ba-aupa-mdoudu.webp",
             "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "r5lXWv7Xd2ur4fmT": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/bharlen-sajor.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/bharlen-sajor.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/bharlen-sajor.webp",
+            "scale": 1.75
           }
         },
         "flags": {
@@ -71326,6 +71398,30 @@
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/binji.webp",
             "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "QMCaqMDvOrmLftM6": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/bog-mummy-amalgamation.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/bog-mummy-amalgamation.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/bog-mummy-amalgamation.webp",
+            "scale": 1.75
           }
         },
         "flags": {
