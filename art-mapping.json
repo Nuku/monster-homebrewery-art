@@ -67854,6 +67854,150 @@
     }
   },
   "pf2e.agents-of-edgewatch-bestiary": {
+    "8LlqjWcqiFq7YMmQ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/agent-of-the-gray-queen.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/agent-of-the-gray-queen.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/agent-of-the-gray-queen.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "qUhxXE2yT0qwSJQm": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/agradaemon.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/agradaemon.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/agradaemon.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RtWlzHaOrfFdJyJY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/alchemical-horror.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/alchemical-horror.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/alchemical-horror.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "phkvSUK6WXxgJOoC": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/alchemist-aspirant.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/alchemist-aspirant.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/alchemist-aspirant.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "gsn4NsJLwZCQUwgf": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/almiraj.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/almiraj.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/almiraj.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "1G4OdEHRPF8GMHK8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/amateur-chemist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/amateur-chemist.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/amateur-chemist.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "MONwgTbrcZFzr6vC": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/antaro-boldblade.webp",
       "token": {
@@ -67878,6 +68022,78 @@
         }
       }
     },
+    "Z6R8YjgX8Jvt9Ds4": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/avsheros-the-betrayer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/avsheros-the-betrayer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/avsheros-the-betrayer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "0UbehYHzOGlNK8Hc": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/baatamidar.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/baatamidar.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/baatamidar.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "azyIfDNNW44jY8YX": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/barrel-launcher.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/barrel-launcher.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/barrel-launcher.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "4ffoPNBKdEwBmYgL": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/battle-leader-rekarek.webp",
       "token": {
@@ -67891,6 +68107,30 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/battle-leader-rekarek.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "fvOjtzuRNpmpEHXA": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/binumir.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/binumir.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/binumir.webp",
             "scale": 2
           }
         },
@@ -67998,6 +68238,54 @@
         }
       }
     },
+    "sUrJ7jxzBiJTbwVo": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/blune-bandersworth.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/blune-bandersworth.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/blune-bandersworth.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "IKfYWE1NLVNLCXZm": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/blune-s-illusory-toady.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/blune-s-illusory-toady.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/blune-s-illusory-toady.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "qY1NrXKmL0y18qoz": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/bolar-of-stonemoor.webp",
       "token": {
@@ -68012,6 +68300,270 @@
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/bolar-of-stonemoor.webp",
             "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "5u7luLMeRNJ4en65": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/bone-skipper-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/bone-skipper-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/bone-skipper-swarm.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "a3pTQfLzsJThQvI9": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/calennia.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/calennia.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/calennia.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "QRcIVhQV2vlpADSf": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/camarach.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/camarach.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/camarach.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MQnhyCM9LInNYtl0": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/carvey.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/carvey.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/carvey.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "EGQgqBfV80ll3pcf": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/chaos-gulgamodh.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/chaos-gulgamodh.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/chaos-gulgamodh.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "wsVW8MdOTeGgGM59": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/child-of-venom.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/child-of-venom.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/child-of-venom.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "HifZEgdCuZearOG2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/clockwork-amalgam.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/clockwork-amalgam.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/clockwork-amalgam.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "fV5VIoXMtixmI3Wc": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/clockwork-assassin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/clockwork-assassin.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/clockwork-assassin.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "D36nL0YjCVHfjBNw": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/clockwork-chopper.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/clockwork-chopper.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/clockwork-chopper.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "w2J6GpuMYM24U4sb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/clockwork-injector.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/clockwork-injector.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/clockwork-injector.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Wb4Md6byPhBWe56J": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/cobbleswarm-aoe.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/cobbleswarm-aoe.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/cobbleswarm-aoe.webp",
+            "scale": 1.75
           }
         },
         "flags": {
@@ -68070,6 +68622,102 @@
         }
       }
     },
+    "gkRxUi9VrbPWOPGC": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/daemonic-infector.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/daemonic-infector.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/daemonic-infector.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JsyO7yBf6YaF4YwF": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/daemonic-rumormonger.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/daemonic-rumormonger.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/daemonic-rumormonger.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "lgbJbeSeC1f8otvH": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/daemonic-skinner.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/daemonic-skinner.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/daemonic-skinner.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ZL2qLXwomKfBB8Eu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/dreadsong-dancer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/dreadsong-dancer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/dreadsong-dancer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "sn9Pjkr2jlMEqc3E": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/eunice.webp",
       "token": {
@@ -68083,6 +68731,54 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/eunice.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "SgkV5RtcK72d0HwI": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/excorion.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/excorion.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/excorion.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "1UtsScuNjmgwMZRn": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/excorion-paragon.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/excorion-paragon.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/excorion-paragon.webp",
             "scale": 2
           }
         },
@@ -68118,6 +68814,30 @@
         }
       }
     },
+    "8AdsRaXftoR1beTk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/frefferth.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/frefferth.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/frefferth.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "pfHOwcITyC4gdCVu": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/garrote-master-assassin.webp",
       "token": {
@@ -68131,6 +68851,174 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/garrote-master-assassin.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "D5UF1i0f1IRcQcNB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/ghaele-of-kharnas.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/ghaele-of-kharnas.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/ghaele-of-kharnas.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Xi53GFvTgBApltjp": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/giant-bone-skipper.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/giant-bone-skipper.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/giant-bone-skipper.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Uhi3wX4KveuMSARt": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/giant-joro-spider.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/giant-joro-spider.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/giant-joro-spider.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JnNPdvOXtkGQHyfQ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/gloaming-will-o-wisp.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/gloaming-will-o-wisp.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/gloaming-will-o-wisp.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "H4bY8v6e3drOIoUe": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/grabble-forden.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/grabble-forden.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/grabble-forden.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "3GNq4Vy40vk9zwMQ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/graem.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/graem.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/graem.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "rGTq4qItRB5H7nEk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/graveknight-of-kharnas.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/graveknight-of-kharnas.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/graveknight-of-kharnas.webp",
             "scale": 2
           }
         },
@@ -68166,6 +69054,30 @@
         }
       }
     },
+    "Bv1s6xJ55HS3Gxgs": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/grick.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/grick.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/grick.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "r3j5KEvULFP3fZS7": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/grimwold.webp",
       "token": {
@@ -68179,6 +69091,30 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/grimwold.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "rXePwiS4iecWNMGU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/grinlowe.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/grinlowe.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/grinlowe.webp",
             "scale": 2
           }
         },
@@ -68238,6 +69174,30 @@
         }
       }
     },
+    "3If8bjsXeA2413dB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/hegessik.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/hegessik.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/hegessik.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "jJ1UTNLiRCoN1O3i": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/hendrid-pratchett.webp",
       "token": {
@@ -68251,6 +69211,150 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/hendrid-pratchett.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "LAamprMlzk7k5auj": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/hestriviniaas.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/hestriviniaas.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/hestriviniaas.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "vwxNCuBksHYU2Dwf": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/hundun-chaos-mage.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/hundun-chaos-mage.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/hundun-chaos-mage.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "cLlOUUpCIAQwUuOP": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/il-setsya-wyrmtouched.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/il-setsya-wyrmtouched.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/il-setsya-wyrmtouched.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "M8ONVV7yl4uu0zcz": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/ixusoth.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/ixusoth.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/ixusoth.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "gIcReNQOZceZBBlw": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/jonis-flakfatter.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/jonis-flakfatter.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/jonis-flakfatter.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "E7NEf3kmsY3YjRrz": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/kapral.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/kapral.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/kapral.webp",
             "scale": 2
           }
         },
@@ -68334,6 +69438,54 @@
         }
       }
     },
+    "94yI4TrNag0jMaYy": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/lie-master.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/lie-master.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/lie-master.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "E279VPhAy1a4ihqI": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/living-mural.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/living-mural.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/living-mural.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "B4kIfCimsz8wfc0k": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/lord-guirden.webp",
       "token": {
@@ -68358,6 +69510,30 @@
         }
       }
     },
+    "oFCgiGFipWeit9sl": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/lusca.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/lusca.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/lusca.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "lzmGdArS3kjJOqT6": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/lyrma-swampwalker.webp",
       "token": {
@@ -68371,6 +69547,54 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/lyrma-swampwalker.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "pTkvg8OITTl6lsJY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/minchgorm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/minchgorm.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/minchgorm.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Sq0Kb92nGkqj19Xx": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/miogimo.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/miogimo.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/miogimo.webp",
             "scale": 2
           }
         },
@@ -68430,6 +69654,150 @@
         }
       }
     },
+    "07AGJt4ZRjwH85Xp": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/mother-venom.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/mother-venom.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/mother-venom.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Wk2T0Wr8Sebo4br5": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/mr-snips.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/mr-snips.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/mr-snips.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "vPMmTtvl5UPOcCoa": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/myrna-rath.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/myrna-rath.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/myrna-rath.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "WDTdWiC9Rdl6rqh8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/myrucarx.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/myrucarx.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/myrucarx.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "zj2sCM8tQSMG9Qm6": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/najra-lizard.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/najra-lizard.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/najra-lizard.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RyXA4wOGY8lenKVw": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/nenchuuj.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/nenchuuj.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/nenchuuj.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "cQMM2Ld0IBM9GcDo": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/norgorberite-poisoner.webp",
       "token": {
@@ -68443,6 +69811,102 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/norgorberite-poisoner.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "1bPc2rjR4MghbMwD": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/obrousian.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/obrousian.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/obrousian.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ySpOZlKUbcxWhKQ6": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/ofalth-zombie.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/ofalth-zombie.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/ofalth-zombie.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "rm0iJOMwruWSE93I": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/olansa-terimor.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/olansa-terimor.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/olansa-terimor.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "qSL6PtsHPekEEEjx": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/overdrive-imentesh.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/overdrive-imentesh.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/overdrive-imentesh.webp",
             "scale": 2
           }
         },
@@ -68478,6 +69942,78 @@
         }
       }
     },
+    "3XbjmNeUtPLzxDge": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/penqual.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/penqual.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/penqual.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "8HTPdiH6yEk0jlNF": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/pickled-punk.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/pickled-punk.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/pickled-punk.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "S9JJsUNSeeoIClON": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/poison-eater.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/poison-eater.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/poison-eater.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "LkaB8RH73DY4TO9V": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/priest-of-blackfingers.webp",
       "token": {
@@ -68502,6 +70038,54 @@
         }
       }
     },
+    "MqfZxoxFwzqAXhTP": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/prospecti-statue.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/prospecti-statue.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/prospecti-statue.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "2uxm1SxZXaG0ynCp": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/pulping-golem.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/pulping-golem.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/pulping-golem.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "JZUYQzQtzIwOGYvd": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/ralso.webp",
       "token": {
@@ -68515,6 +70099,54 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/ralso.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "BuPf7xtqfwCjNOQv": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/reginald-vancaskerkin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/reginald-vancaskerkin.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/reginald-vancaskerkin.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "kcvU9CatCyBUJRr2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/rhevanna.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/rhevanna.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/rhevanna.webp",
             "scale": 2
           }
         },
@@ -68574,6 +70206,54 @@
         }
       }
     },
+    "1xGAktpj6N2Ugh0r": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/shatterling.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/shatterling.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/shatterling.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "eQc0ADMuHl1JzL8z": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/shredskin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/shredskin.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/shredskin.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "oTa25rAxytm03T3X": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/shristi-melipdra.webp",
       "token": {
@@ -68587,6 +70267,30 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/shristi-melipdra.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "XDt87cqF85zWnlC8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/siege-shard.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/siege-shard.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/siege-shard.webp",
             "scale": 2
           }
         },
@@ -68670,6 +70374,30 @@
         }
       }
     },
+    "AYNIAAxV7TbIKPI4": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/skitterstitch.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/skitterstitch.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/skitterstitch.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "xN3FDmrCKWW0psBu": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/sleepless-sun-veteran.webp",
       "token": {
@@ -68683,6 +70411,30 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/sleepless-sun-veteran.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "P9Wg0sGcNkemOvm3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/slithering-rift.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/slithering-rift.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/slithering-rift.webp",
             "scale": 2
           }
         },
@@ -68718,6 +70470,78 @@
         }
       }
     },
+    "zrh3MrS68H2gPlVs": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/tenome.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/tenome.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/tenome.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "8jjEOs99Bmo1v0Qc": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/teraphant.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/teraphant.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/teraphant.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "tt5eaS28C4PrHmZD": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/the-inkmaster.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/the-inkmaster.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/the-inkmaster.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "WplBGSeB9pK9AULX": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/the-rabbit-prince.webp",
       "token": {
@@ -68742,6 +70566,54 @@
         }
       }
     },
+    "BoFg19e3N8WiNa3Z": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/the-stabbing-beast.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/the-stabbing-beast.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/the-stabbing-beast.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "N1IpUIW2Ry7uBN3G": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/tiderunner-aquamancer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/tiderunner-aquamancer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/tiderunner-aquamancer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "4BXo2a305RHmspMX": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/twisted-jack.webp",
       "token": {
@@ -68755,6 +70627,198 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/twisted-jack.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Rinxhe1cRXKEsXuW": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/tyrroicese.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/tyrroicese.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/tyrroicese.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "q61A6EsMnDDtnqxH": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/ulressia-the-blessed.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/ulressia-the-blessed.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/ulressia-the-blessed.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "uFU6dQfcNeKq68YT": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/vargouille.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/vargouille.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/vargouille.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "tm8vQ7gdAe9zVdDg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/vaultbreaker-ooze.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/vaultbreaker-ooze.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/vaultbreaker-ooze.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Fmsw7P5CF3uHtD5W": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/veksciralenix.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/veksciralenix.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/veksciralenix.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "GYhV5eYNDO1Llbv2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/venom-mage.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/venom-mage.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/venom-mage.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "nfULZbf8OOUDdrZM": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/water-elemental-vessel.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/water-elemental-vessel.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/water-elemental-vessel.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JhYJUNlcxiurcZcl": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/water-elemental-vessel-i2.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/water-elemental-vessel-i2.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/water-elemental-vessel-i2.webp",
             "scale": 2
           }
         },
@@ -68803,6 +70867,464 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/wynsal-starborn.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "QBlBYsxySiBMxf22": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/zeal-damned-ghoul.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/zeal-damned-ghoul.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/zeal-damned-ghoul.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JmHyHwaPMNKXzBts": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/zealborn.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/zealborn.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/zealborn.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "PEjcy9CxelKC3Kp6": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/zrukbat.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/zrukbat.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/zrukbat.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
+  },
+  "pf2e.strength-of-thousands-bestiary": {
+    "vjmhpWfL8hvK2nzO": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/abendego-brute.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/abendego-brute.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/abendego-brute.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "0WgS1WgvVtJbYU4r": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/abendego-jailer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/abendego-jailer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/abendego-jailer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "flVfkZzC1cse78Hn": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/abendego-priest.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/abendego-priest.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/abendego-priest.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "YsBSkW3aFwU1bl3w": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/ajbal-kimon.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/ajbal-kimon.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/ajbal-kimon.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "bhmO8fRIHvD7b1lk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/fire-pot-ubanu.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/fire-pot-ubanu.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/fire-pot-ubanu.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "9J0htPG44kLwWFcj": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/kiru.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/kiru.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/kiru.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "l6EuZR6zCdqyCywW": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/kolbo.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/kolbo.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/kolbo.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "1EvapUGyK4aG29Co": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/mashkudu-the-bully.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/mashkudu-the-bully.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/mashkudu-the-bully.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6pPolNZycfDiOl2I": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/nairu.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/nairu.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/nairu.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MLCRss7LhVEE0HHy": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/nkiruka.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/nkiruka.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/nkiruka.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "wTjcudppfZi0lsJa": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/norgorberite-spy.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/norgorberite-spy.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/norgorberite-spy.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Z6BxAmAcOywNrwPE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/onyiji.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/onyiji.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/onyiji.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ip0htomE6BytVw5h": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/skartitch-chip-tooth.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/skartitch-chip-tooth.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/skartitch-chip-tooth.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "LA5VHAp0urzMEdsH": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/takulu-ot.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/takulu-ot.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/takulu-ot.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6W8aW2Pw1j8d0Y4g": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/thiarvo-the-quick.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/thiarvo-the-quick.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/thiarvo-the-quick.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "lPZiWjIyk2YdhbOF": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/yonsuu.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/yonsuu.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/yonsuu.webp",
             "scale": 2
           }
         },
