@@ -75417,6 +75417,102 @@
           }
         }
       }
+    },
+    "mjE5Fgn1nmJIPOP7": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-4-bestiary/damaged-automaton.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-4-bestiary/damaged-automaton.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-4-bestiary/damaged-automaton.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "VhmCiYhSVBhxqdEb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-4-bestiary/deimostride-7-8.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-4-bestiary/deimostride-7-8.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-4-bestiary/deimostride-7-8.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "IpoCKKY4bUW4Jox9": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-4-bestiary/deimostride-9-10.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-4-bestiary/deimostride-9-10.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-4-bestiary/deimostride-9-10.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "swGHHImKBCUTwpyc": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-4-bestiary/denufair.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-4-bestiary/denufair.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-4-bestiary/denufair.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
     }
   }
 }
