@@ -72776,6 +72776,54 @@
         }
       }
     },
+    "ryvb9GPRLh3Qz3xZ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/lignified-adamantine-golem.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/lignified-adamantine-golem.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/lignified-adamantine-golem.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ijo4aRSFVd7Bmzr2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/living-sun-spire.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/living-sun-spire.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/living-sun-spire.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "uCmJpDlKY4s9CBiC": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/loakan.webp",
       "token": {
@@ -73030,6 +73078,54 @@
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/pugwampi-sot.webp",
             "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "oy6o6rJbmpduNyvA": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/ravager-of-tindalos.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/ravager-of-tindalos.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/ravager-of-tindalos.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "aQH62hiGUoOscc4i": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/strength-of-thousands-bestiary/reborn-sun-hunter.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/reborn-sun-hunter.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/strength-of-thousands-bestiary/reborn-sun-hunter.webp",
+            "scale": 1.75
           }
         },
         "flags": {
