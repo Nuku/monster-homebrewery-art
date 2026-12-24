@@ -60288,6 +60288,30 @@
         }
       }
     },
+    "IXPZR1DTdT7Tu7UG": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/bloodshroud.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/bloodshroud.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/bloodshroud.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "fOklsDO2EB5CHuLF": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/bulette.webp",
       "token": {
@@ -60312,6 +60336,78 @@
         }
       }
     },
+    "vUv8SR7Pa5fONiuN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/charghar.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/charghar.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/charghar.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "k8NnItW7Hp79bg26": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/cobblebone-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/cobblebone-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/cobblebone-swarm.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4Z704FJ69DWl71vP": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/creeping-crone.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/creeping-crone.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/creeping-crone.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "mqHULEf9atfBObra": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/dead-faine.webp",
       "token": {
@@ -60325,6 +60421,102 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/dead-faine.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "49cAFgzk6Zok82Y2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/drowned-mummy.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/drowned-mummy.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/drowned-mummy.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "zw1uj88nmUrCf7iS": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/ectoplasmic-amalgam.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/ectoplasmic-amalgam.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/ectoplasmic-amalgam.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "AvF72rXp6bcQHPdo": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/facetbound-cascader.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/facetbound-cascader.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/facetbound-cascader.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "A3joovUPMBOVDpVz": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/facetbound-nullifier.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/facetbound-nullifier.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/facetbound-nullifier.webp",
             "scale": 2
           }
         },
@@ -60373,6 +60565,30 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/floating-femur.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "p6wud30R7C5OAFGz": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/ghast-outlaw.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/ghast-outlaw.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/ghast-outlaw.webp",
             "scale": 2
           }
         },
@@ -60456,6 +60672,78 @@
         }
       }
     },
+    "0PJ75DaIe8x5ynp1": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/ghoul-antipaladin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/ghoul-antipaladin.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/ghoul-antipaladin.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "CMQu4nHDLH7tt6yu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/ghoul-gnawer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/ghoul-gnawer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/ghoul-gnawer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "0a2d830uaGnBN2OS": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/ghoul-razorclaw.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/ghoul-razorclaw.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/ghoul-razorclaw.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "pg4YAN1whVZsnLKf": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/grace-the-rhino-owano.webp",
       "token": {
@@ -60528,6 +60816,54 @@
         }
       }
     },
+    "7BqiEDwmEPDwGMAn": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/harmony-in-agony.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/harmony-in-agony.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/harmony-in-agony.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "duqhXs5SXmvSC1uI": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/hollow-husk.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/hollow-husk.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/hollow-husk.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "Q7Mfkogemi5D9LJh": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/hungering-growth.webp",
       "token": {
@@ -60552,6 +60888,30 @@
         }
       }
     },
+    "3t57lJmLz6qQPqoD": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/hyrune-loxenna.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/hyrune-loxenna.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/hyrune-loxenna.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "3Yi3PBesesksFZi6": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/intellect-assemblage.webp",
       "token": {
@@ -60565,6 +60925,54 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/intellect-assemblage.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "oVqkX1LugEW4qoXN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/kelganth.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/kelganth.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/kelganth.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "X9Sz3ttieDhYSlvB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/kemnebi.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/kemnebi.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/kemnebi.webp",
             "scale": 2
           }
         },
@@ -60696,6 +61104,54 @@
         }
       }
     },
+    "BiJxQ9mMOGxS6XnA": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/necrohulk-flailer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/necrohulk-flailer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/necrohulk-flailer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JFB7wDTyG8nbihJD": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/necrohulk-smasher.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/necrohulk-smasher.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/necrohulk-smasher.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "ngWoxzjuoZAiQHSj": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/necromancer-troop.webp",
       "token": {
@@ -60709,6 +61165,30 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/necromancer-troop.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "KQkouk6tku8akpmU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/necromunculus.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/necromunculus.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/necromunculus.webp",
             "scale": 2
           }
         },
@@ -60792,6 +61272,30 @@
         }
       }
     },
+    "yydyiiBoUGrzPu2v": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/pokmit-bloody-pike.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/pokmit-bloody-pike.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/pokmit-bloody-pike.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "624fuRv6nLi31THS": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/prachalla.webp",
       "token": {
@@ -60853,6 +61357,30 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/princess-kerinza.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "0iZHpYIbxquRDd8E": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/pyrogeist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/pyrogeist.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/pyrogeist.webp",
             "scale": 2
           }
         },
@@ -60936,6 +61464,30 @@
         }
       }
     },
+    "1EOyUGMELVUIxFeB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/rotbomber.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/rotbomber.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/rotbomber.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "dUl7C2wT4mT3mAGH": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/ruby.webp",
       "token": {
@@ -61008,6 +61560,30 @@
         }
       }
     },
+    "tu9Y0LJ6ghOpkJTX": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/seldeg-bheldis.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/seldeg-bheldis.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/seldeg-bheldis.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "6DRyViLYSsw2sYBy": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/seldeg-s-steed.webp",
       "token": {
@@ -61069,6 +61645,30 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/shabti-votary.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ppFL3vBBYT4EXQom": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/shadow-leydroth.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/shadow-leydroth.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/shadow-leydroth.webp",
             "scale": 2
           }
         },
@@ -61176,6 +61776,78 @@
         }
       }
     },
+    "l5jzqFVpGEg6Mj3e": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/skeletal-knight.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/skeletal-knight.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/skeletal-knight.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "S1rfj73uV1ZUBCJ3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/skeleton-rival-corpsekiller.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/skeleton-rival-corpsekiller.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/skeleton-rival-corpsekiller.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "X6bu6VmaXgtQMBTY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/skeleton-rival-necromancer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/skeleton-rival-necromancer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/skeleton-rival-necromancer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "dEUFmId6fuT97MFg": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/solar-glass-golem.webp",
       "token": {
@@ -61248,6 +61920,54 @@
         }
       }
     },
+    "1KDrm9ErOHyMsDUP": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/straugh.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/straugh.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/straugh.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "EUr4hJvZf5lRQSKu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/tenebric-giant.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/tenebric-giant.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/tenebric-giant.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "2DhycjxPVPIAftM3": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/terrorguard.webp",
       "token": {
@@ -61261,6 +61981,30 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/terrorguard.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "EqO67DHLlB88vSJZ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/theater-phantasm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/theater-phantasm.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/theater-phantasm.webp",
             "scale": 2
           }
         },
@@ -61320,6 +62064,78 @@
         }
       }
     },
+    "syFR3SChA5KCx8OA": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/vampire-guardian.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/vampire-guardian.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/vampire-guardian.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RpFpcfMqD6wqIHfE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/vampire-rival-necromancer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/vampire-rival-necromancer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/vampire-rival-necromancer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RIKDtmwVQQeJUZKg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/vampire-taviah.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/vampire-taviah.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/vampire-taviah.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "oQzwF5Wwn2w8POgS": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/vanth-warrior.webp",
       "token": {
@@ -61333,6 +62149,54 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/vanth-warrior.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "KJm77VlSLPNpukcI": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/vice-chancellor-vikroti-stroh.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/vice-chancellor-vikroti-stroh.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/vice-chancellor-vikroti-stroh.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "CWg8NX6XHv2sEVlg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/weeping-jack.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/weeping-jack.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/weeping-jack.webp",
             "scale": 2
           }
         },
@@ -61392,6 +62256,78 @@
         }
       }
     },
+    "e5iMWebwtUQrOtPB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/yulthruk.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/yulthruk.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/yulthruk.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "noCFIy7gHIaaQEdJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/yurgak.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/yurgak.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/yurgak.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "HKH4GURuq59l0ag4": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/zombie-rival-necromancer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/zombie-rival-necromancer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/zombie-rival-necromancer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "pQJbY3PTeHNYbkho": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/blood-lords-bestiary/zuntishan-guard.webp",
       "token": {
@@ -61405,6 +62341,1544 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/zuntishan-guard.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
+  },
+  "pf2e.age-of-ashes-bestiary": {
+    "YV3wA2Kgjp74l7YJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/alak-stagram.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/alak-stagram.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/alak-stagram.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "j4BCcTvIMtoUPRzw": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/aluum-enforcer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/aluum-enforcer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/aluum-enforcer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "yrU0xi4eKBmcGudo": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/animated-dragonstorm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/animated-dragonstorm.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/animated-dragonstorm.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "sQZDwS08l6Agsryq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/barushak-il-varashma.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/barushak-il-varashma.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/barushak-il-varashma.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "oPXRJxxWrY2kz2qf": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/belmazog.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/belmazog.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/belmazog.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "jO2fGZayk4R1AzYK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/bida.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/bida.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/bida.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "91BSCAJA1Oto2ctf": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/blood-boar.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/blood-boar.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/blood-boar.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4vEQ8zRXC51Qo4Mv": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/bloody-blade-mercenary.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/bloody-blade-mercenary.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/bloody-blade-mercenary.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "080v247YtmFRxT3l": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/bshez-sand-claws-shak.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/bshez-sand-claws-shak.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/bshez-sand-claws-shak.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "T3UVfAfcvAMe9rih": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/charau-ka-dragon-priest.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/charau-ka-dragon-priest.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/charau-ka-dragon-priest.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "w1Pqv0YmG4MevpQc": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/corrupt-guard.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/corrupt-guard.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/corrupt-guard.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ZRGRAqkDEZbRn8x3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/crucidaemon.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/crucidaemon.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/crucidaemon.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "NrMgYvnIHFxeFEhX": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/dalos.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/dalos.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/dalos.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "5jFR05QRixpOChRy": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/deculi.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/deculi.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/deculi.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "L4K4V09tQVXj7ZiI": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/dmiri-yoltosha.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/dmiri-yoltosha.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/dmiri-yoltosha.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MOyYEls8wNGHoe8F": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/doorwarden.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/doorwarden.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/doorwarden.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "X6TTBlHIfJZ43OqR": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/dragonshard-guardian.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/dragonshard-guardian.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/dragonshard-guardian.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "F9BHPV16N4eEL0TP": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/dragonstorm-fire-giant.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/dragonstorm-fire-giant.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/dragonstorm-fire-giant.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "2FbG5nLE91b6BNiB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/duergar-slave-lord.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/duergar-slave-lord.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/duergar-slave-lord.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "NwNu2yvMnbvPvpY8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/ekujae-guardian.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/ekujae-guardian.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/ekujae-guardian.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "jZc4PrsX3HCJnkXx": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/emaliza-zandivar.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/emaliza-zandivar.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/emaliza-zandivar.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "rd8Scu1YBSyKFwnk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/emperor-bird.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/emperor-bird.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/emperor-bird.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "UQDxkvqXKg03ESTQ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/gerhard-pendergrast.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/gerhard-pendergrast.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/gerhard-pendergrast.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "H0pP1GqpMfX1WEiQ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/grauladon.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/grauladon.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/grauladon.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "xXtGS9uBa9z43X7y": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/graveshell.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/graveshell.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/graveshell.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "5dSVk2y88SLsPPON": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/hermean-mutant.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/hermean-mutant.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/hermean-mutant.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "dlW3UaXVpnzjd6xe": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/heuberk-thropp.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/heuberk-thropp.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/heuberk-thropp.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Ev930dfPpwCR8Zju": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/ilgreth.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/ilgreth.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/ilgreth.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "XHJC4G6bfPiVXGKE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/ilssrah-embermead.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/ilssrah-embermead.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/ilssrah-embermead.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "lcYcBIFmfKFt8Hcs": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/ingnovim-tluss.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/ingnovim-tluss.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/ingnovim-tluss.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Ig1joUmSHSNL6QVU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/ingnovim-s-assistant.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/ingnovim-s-assistant.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/ingnovim-s-assistant.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "30FX1WFr0RkGeueX": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/inizra-arumelo.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/inizra-arumelo.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/inizra-arumelo.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "lRqptquQcM6ZcQ4O": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/ishti.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/ishti.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/ishti.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "kciXaXw31gHA3gZl": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/jahsi.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/jahsi.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/jahsi.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "KzKQYgiUZ3hJo473": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/kalavakus.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/kalavakus.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/kalavakus.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "qemmmfu7exswGMGZ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/kelda-halrig.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/kelda-halrig.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/kelda-halrig.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MFTMMXiwvW1aqOzs": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/kralgurn.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/kralgurn.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/kralgurn.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "9oNwQuwKGUuG9G9g": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/laslunn.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/laslunn.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/laslunn.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "L7IJO5z82nEN9IjM": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/lazurite-infused-stone-golem.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/lazurite-infused-stone-golem.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/lazurite-infused-stone-golem.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "N8vOjTD2SqS2b9Sy": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/lesser-manifestation-of-dahak.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/lesser-manifestation-of-dahak.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/lesser-manifestation-of-dahak.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "sY47PB9b7nCJjgRq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/manifestation-of-dahak.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/manifestation-of-dahak.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/manifestation-of-dahak.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6AN7eagk2WrWc4im": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/mengkare.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/mengkare.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/mengkare.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "El7eSPV9aRi98Ufy": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/mercenary-sailor.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/mercenary-sailor.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/mercenary-sailor.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "QKkvnlqrhgLHuP1t": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/mialari-docur.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/mialari-docur.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/mialari-docur.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ZtSb3mHZ5sD2uqHd": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/mud-spider.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/mud-spider.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/mud-spider.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "NK49bh04355Lgz5r": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/nketiah.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/nketiah.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/nketiah.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "CmbcgWZgOSDmo2Pm": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/precentor.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/precentor.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/precentor.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Afq4Osh3W1k9Bcsh": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/promise-guard.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/promise-guard.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/promise-guard.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "60aeSJvu09ZM3SPx": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/racharak.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/racharak.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/racharak.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "r02b4f1XNq7OihhD": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/renali.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/renali.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/renali.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "kLX36WXp6rjTt71z": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/rinnarv-bontimar.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/rinnarv-bontimar.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/rinnarv-bontimar.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "qouYGPM8mE4KUCTe": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/rusty-mae.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/rusty-mae.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/rusty-mae.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "595MAHwB4JWtzLAA": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/soulbound-ruin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/soulbound-ruin.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/soulbound-ruin.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "t5mX2rkcKzcOzJXQ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/spawn-of-dahak.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/spawn-of-dahak.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/spawn-of-dahak.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "n6FQeNsDgKaDIF7b": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/spiritbound-aluum.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/spiritbound-aluum.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/spiritbound-aluum.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "5r2S6FeE6D1Oh66T": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/tarrasque-the-armageddon-engine.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/tarrasque-the-armageddon-engine.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/tarrasque-the-armageddon-engine.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Oqj8XIWBb29NZ8QX": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/tixitog.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/tixitog.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/tixitog.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Ejxngh2tHFseZQHW": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/vaklish.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/vaklish.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/vaklish.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "xPV49ZBCwDdCq5eI": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/vazgorlu.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/vazgorlu.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/vazgorlu.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "dTikLHqGfiSYemuZ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/veshumirix.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/veshumirix.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/veshumirix.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "H7NO4Q7ctHnfGKeJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/weathered-wail.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/weathered-wail.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/weathered-wail.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "CJVRPFTKuJroiD5C": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/xevalorg.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/xevalorg.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/xevalorg.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "X4oeJnv1KcpHFO6i": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/xotani-the-firebleeder.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/xotani-the-firebleeder.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/xotani-the-firebleeder.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JD6kdfZveObBe1mR": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/age-of-ashes-bestiary/xotanispawn.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/xotanispawn.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/age-of-ashes-bestiary/xotanispawn.webp",
             "scale": 2
           }
         },
