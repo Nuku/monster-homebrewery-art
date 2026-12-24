@@ -64876,6 +64876,30 @@
         }
       }
     },
+    "xiQIw7iFjOizo3Fm": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/akila-stormheel.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/akila-stormheel.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/akila-stormheel.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "koRKlywSbwttifEq": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/amihan.webp",
       "token": {
@@ -64913,6 +64937,54 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/angoyang.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "dTcsY3v9lg4BRrsj": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/anugobu-apprentice.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/anugobu-apprentice.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/anugobu-apprentice.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "yNqeqEULKA536K4r": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/anugobu-wondercrafter.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/anugobu-wondercrafter.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/anugobu-wondercrafter.webp",
             "scale": 2
           }
         },
@@ -65068,6 +65140,78 @@
         }
       }
     },
+    "RKkIczqYUJkij0Oh": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/blue-viper-level-14.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/blue-viper-level-14.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/blue-viper-level-14.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "SF6OlCfNiHvtJQjw": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/blue-viper-level-16.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/blue-viper-level-16.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/blue-viper-level-16.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "se8SrwtuaamXIEo5": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/blue-viper-level-20.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/blue-viper-level-20.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/blue-viper-level-20.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "80tgHHqfxA5lUfjS": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/bul-gae.webp",
       "token": {
@@ -65116,6 +65260,30 @@
         }
       }
     },
+    "d7fBEPfzXSeCZZXE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/canopy-elder.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/canopy-elder.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/canopy-elder.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "YVP3pM7jxY9Gyouy": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/caustic-monitor.webp",
       "token": {
@@ -65129,6 +65297,54 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/caustic-monitor.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "UbXvVA3ZdSN6pj1j": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/cloudsplitter.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/cloudsplitter.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/cloudsplitter.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "vf59nmtYaF0se9Ui": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/dancing-night-parade.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/dancing-night-parade.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/dancing-night-parade.webp",
             "scale": 2
           }
         },
@@ -65273,6 +65489,30 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/flying-mountain-kaminari.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "TqKFvTmJnhdclCgt": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/ghost-monk.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/ghost-monk.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/ghost-monk.webp",
             "scale": 2
           }
         },
@@ -65489,6 +65729,30 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/gomwai.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "KfpYMKJ1ka9volP6": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/grandfather-mantis.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/grandfather-mantis.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/grandfather-mantis.webp",
             "scale": 2
           }
         },
@@ -65740,6 +66004,78 @@
         }
       }
     },
+    "ofYZYIZTkakVj2R0": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/ji-yook-gumiho-form.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/ji-yook-gumiho-form.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/ji-yook-gumiho-form.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ghAlcSfpO03JLvwG": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/ji-yook-level-13.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/ji-yook-level-13.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/ji-yook-level-13.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Q6gjfL2rha7tRS0B": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/ji-yook-level-9.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/ji-yook-level-9.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/ji-yook-level-9.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "HGtyyMucLkYlqZ8i": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/jin-hae.webp",
       "token": {
@@ -65753,6 +66089,150 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/jin-hae.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "PhFDdGFXaaiLe4k4": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/joon-seo.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/joon-seo.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/joon-seo.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "i3dC41mOjfoBxQTk": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/juspix-rammel.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/juspix-rammel.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/juspix-rammel.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Lsa0Q8aU8aPWjFYv": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/kannitri.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/kannitri.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/kannitri.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6Eh9w3FY129KXm7k": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/kas-xi-rai.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/kas-xi-rai.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/kas-xi-rai.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "o8UMCrKWf89xNvSE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/ki-adept.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/ki-adept.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/ki-adept.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "haUIlixea4iwy0GZ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/ki-adept-ahmoza-twins.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/ki-adept-ahmoza-twins.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/ki-adept-ahmoza-twins.webp",
             "scale": 2
           }
         },
@@ -65836,6 +66316,126 @@
         }
       }
     },
+    "7MiWOVxjocxNr0dh": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/laruhao.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/laruhao.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/laruhao.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "AeWPn9gJMgDg7WTo": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/lophiithu.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/lophiithu.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/lophiithu.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "vgMFPC9SoC3eyNSs": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/maalya.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/maalya.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/maalya.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "blm15iXMR3Lbwdom": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/mafika-ayuwari.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/mafika-ayuwari.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/mafika-ayuwari.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "AYQEkPFyTuGlxNg3": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/mage-of-many-styles.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/mage-of-many-styles.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/mage-of-many-styles.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "rAsJXFWr1IJatEUm": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/mammoth-turtle.webp",
       "token": {
@@ -65849,6 +66449,30 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/mammoth-turtle.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ZoBq423Q9PMa3rDV": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/master-xun.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/master-xun.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/master-xun.webp",
             "scale": 2
           }
         },
@@ -65897,6 +66521,30 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/muckish-creep.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "HqN4nUnl75foBKLZ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/nai-yan-fei.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/nai-yan-fei.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/nai-yan-fei.webp",
             "scale": 2
           }
         },
@@ -66004,6 +66652,54 @@
         }
       }
     },
+    "iQ1wsuosURrA6tUI": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/portal-eater.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/portal-eater.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/portal-eater.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Ezm1FlUk4JXeqPlC": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/rai-sho-disciple.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/rai-sho-disciple.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/rai-sho-disciple.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "QhFUhlZl1bvUrtPs": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/rai-sho-postulant.webp",
       "token": {
@@ -66017,6 +66713,102 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/rai-sho-postulant.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "XN2uksGMgndh1jSP": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/ran-to-level-14.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/ran-to-level-14.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/ran-to-level-14.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "9WcpNMJJqF3cLTqT": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/ran-to-level-16.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/ran-to-level-16.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/ran-to-level-16.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "qW8stNdPqQwibYQz": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/ran-to-level-20.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/ran-to-level-20.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/ran-to-level-20.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "9ksOukuecb43zqOd": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/razu.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/razu.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/razu.webp",
             "scale": 2
           }
         },
@@ -66196,6 +66988,78 @@
         }
       }
     },
+    "khAJHftnWe21eTm2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/shino-hakusa-level-14.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/shino-hakusa-level-14.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/shino-hakusa-level-14.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "0N4ugHFs5GYllcMA": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/shino-hakusa-level-16.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/shino-hakusa-level-16.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/shino-hakusa-level-16.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RVaEIyjBl44etuvL": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/shino-hakusa-level-20.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/shino-hakusa-level-20.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/shino-hakusa-level-20.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "KHPOm5KHtbMNzcx7": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/sigbin.webp",
       "token": {
@@ -66209,6 +67073,78 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/sigbin.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "eVKjtiQtDaJpk9Ra": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/sixth-pillar-student.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/sixth-pillar-student.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/sixth-pillar-student.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "TjmD89wG7qQ0tRXj": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/speakers-to-the-wind-gnoll-cascade-bearer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/speakers-to-the-wind-gnoll-cascade-bearer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/speakers-to-the-wind-gnoll-cascade-bearer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "uvBZm8b7Vtzn1U2d": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/spinel-leviathan-syndara.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/spinel-leviathan-syndara.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/spinel-leviathan-syndara.webp",
             "scale": 2
           }
         },
@@ -66244,6 +67180,150 @@
         }
       }
     },
+    "g1ms3xQfS6Ws7KGD": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/sthira.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/sthira.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/sthira.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4RaeyGxw5EgagDZE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/surjit-hamelan.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/surjit-hamelan.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/surjit-hamelan.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "IlDWyCnxA6gS2UZm": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/syndara-the-sculptor.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/syndara-the-sculptor.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/syndara-the-sculptor.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Sx7Ob64O0e9aIhpO": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/syu-tak-nwa-level-14.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/syu-tak-nwa-level-14.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/syu-tak-nwa-level-14.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "aiiUNGDPljyMuFu2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/syu-tak-nwa-level-16.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/syu-tak-nwa-level-16.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/syu-tak-nwa-level-16.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "fxukt1qqVaQG9KcY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/syu-tak-nwa-level-20.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/syu-tak-nwa-level-20.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/syu-tak-nwa-level-20.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "6wRicVhIx07i94s3": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/taiga-yai.webp",
       "token": {
@@ -66257,6 +67337,78 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/taiga-yai.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Y1Px08o90xG5dWTq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/takatorra-daitengu-form.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/takatorra-daitengu-form.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/takatorra-daitengu-form.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "1y2FBsV4g80KNac1": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/takatorra-level-13.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/takatorra-level-13.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/takatorra-level-13.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "J7s3MTb3eZP6u3LT": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/takatorra-level-9.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/takatorra-level-9.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/takatorra-level-9.webp",
             "scale": 2
           }
         },
@@ -66316,6 +67468,78 @@
         }
       }
     },
+    "7pCof1aDBZ1XlsXO": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/tino-tung-level-13.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/tino-tung-level-13.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/tino-tung-level-13.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "qpbFSs0Z68z58T4m": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/tino-tung-level-9.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/tino-tung-level-9.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/tino-tung-level-9.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "TTEcqxuMqzIdkX6q": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/troff-frostknuckles.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/troff-frostknuckles.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/troff-frostknuckles.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
     "Zp6lrCF3JwpdfKyK": {
       "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/tyrannosaurus-imperator.webp",
       "token": {
@@ -66329,6 +67553,1256 @@
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/tyrannosaurus-imperator.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "l2oapyRhfCFRsCHX": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/umbasi.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/umbasi.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/umbasi.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "H5koEzKL8qtfX4fK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/urnak-lostwind.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/urnak-lostwind.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/urnak-lostwind.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "mwovQpf278O1vdCR": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/watchtower-poltergeist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/watchtower-poltergeist.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/watchtower-poltergeist.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ew2WOdIU5njPMzok": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/watchtower-shadow.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/watchtower-shadow.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/watchtower-shadow.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ka41qAFCgGFBXUPJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/watchtower-wraith.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/watchtower-wraith.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/watchtower-wraith.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "gSlkZ86P3QrbM874": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/weapon-master.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/weapon-master.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/weapon-master.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "FWfKJ7e8UgbBXTkU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/weapon-master-under-the-pale-sun-dervishes.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/weapon-master-under-the-pale-sun-dervishes.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/weapon-master-under-the-pale-sun-dervishes.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "wfp1cV5xCdpElkoU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/yabin-white-serpent-form.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/yabin-white-serpent-form.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/yabin-white-serpent-form.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7qyR096MhufccSiM": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/yabin-the-just-level-13.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/yabin-the-just-level-13.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/yabin-the-just-level-13.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "u3vdt2J02rw8RyRq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/yabin-the-just-level-9.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/yabin-the-just-level-9.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/yabin-the-just-level-9.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "zmE4irZj6a2WpB6f": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/yarrika-mulandez.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/yarrika-mulandez.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/yarrika-mulandez.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "tfBczpCPNVnRE8pJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/fists-of-the-ruby-phoenix-bestiary/yoh-souran.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/yoh-souran.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/fists-of-the-ruby-phoenix-bestiary/yoh-souran.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
+  },
+  "pf2e.agents-of-edgewatch-bestiary": {
+    "MONwgTbrcZFzr6vC": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/antaro-boldblade.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/antaro-boldblade.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/antaro-boldblade.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4ffoPNBKdEwBmYgL": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/battle-leader-rekarek.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/battle-leader-rekarek.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/battle-leader-rekarek.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "BLRsSDFSMbZHcGDQ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/black-whale-guard.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/black-whale-guard.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/black-whale-guard.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "d3TzpCuRJF78xHZK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/black-whale-guard-f3.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/black-whale-guard-f3.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/black-whale-guard-f3.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7LN8clGKJWTpxISR": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/blackfingers-acolyte.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/blackfingers-acolyte.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/blackfingers-acolyte.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "y0bIU9FCWHOJxUzG": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/bloody-barber-goon.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/bloody-barber-goon.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/bloody-barber-goon.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "qY1NrXKmL0y18qoz": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/bolar-of-stonemoor.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/bolar-of-stonemoor.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/bolar-of-stonemoor.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JuCLvgvxYbSRXqON": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/copper-hand-illusionist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/copper-hand-illusionist.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/copper-hand-illusionist.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "9M1YJxTXqya55HDx": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/copper-hand-rogue.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/copper-hand-rogue.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/copper-hand-rogue.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "sn9Pjkr2jlMEqc3E": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/eunice.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/eunice.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/eunice.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "rM6ix6XTroJod3Vr": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/fayati-alummur.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/fayati-alummur.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/fayati-alummur.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "pfHOwcITyC4gdCVu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/garrote-master-assassin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/garrote-master-assassin.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/garrote-master-assassin.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "pE5GxoB1FtXBqnF7": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/gref.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/gref.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/gref.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "r3j5KEvULFP3fZS7": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/grimwold.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/grimwold.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/grimwold.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "gd0sVQtCHbhP8iHI": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/grospek-lavarsus.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/grospek-lavarsus.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/grospek-lavarsus.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "181ucNY1zpp2Lz3x": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/grunka.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/grunka.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/grunka.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "jJ1UTNLiRCoN1O3i": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/hendrid-pratchett.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/hendrid-pratchett.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/hendrid-pratchett.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6c5CnrSxMYEgP6Fz": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/kekker.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/kekker.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/kekker.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "yR6p0KVvZ3tPflRt": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/kemeneles.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/kemeneles.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/kemeneles.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "3JEiwAFwkEjCDEYa": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/kolo-harvan.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/kolo-harvan.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/kolo-harvan.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "B4kIfCimsz8wfc0k": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/lord-guirden.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/lord-guirden.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/lord-guirden.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "lzmGdArS3kjJOqT6": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/lyrma-swampwalker.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/lyrma-swampwalker.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/lyrma-swampwalker.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "GWO6vweLGT2J6q62": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/miriel-grayleaf.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/miriel-grayleaf.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/miriel-grayleaf.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ZY3q7AV1qbwWwNl2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/mobana.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/mobana.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/mobana.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "cQMM2Ld0IBM9GcDo": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/norgorberite-poisoner.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/norgorberite-poisoner.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/norgorberite-poisoner.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "oWASKud0jwlGSfJg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/pelmo.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/pelmo.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/pelmo.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "LkaB8RH73DY4TO9V": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/priest-of-blackfingers.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/priest-of-blackfingers.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/priest-of-blackfingers.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JZUYQzQtzIwOGYvd": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/ralso.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/ralso.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/ralso.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4TB1eo3O22khMyDU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/sad-liza.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/sad-liza.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/sad-liza.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "BCMkxoQB4xK4BniG": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/secret-keeper.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/secret-keeper.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/secret-keeper.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "oTa25rAxytm03T3X": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/shristi-melipdra.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/shristi-melipdra.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/shristi-melipdra.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "nTn2szBbqQNdXhOr": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/skebs.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/skebs.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/skebs.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "8PRqUfkHLvu9ufGL": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/skinsaw-murderer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/skinsaw-murderer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/skinsaw-murderer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "y1tw2ohNagqQJ6RV": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/skinsaw-seamer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/skinsaw-seamer.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/skinsaw-seamer.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "xN3FDmrCKWW0psBu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/sleepless-sun-veteran.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/sleepless-sun-veteran.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/sleepless-sun-veteran.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "rsKf8ixrl3yBq1gb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/starwatch-commando.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/starwatch-commando.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/starwatch-commando.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "WplBGSeB9pK9AULX": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/the-rabbit-prince.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/the-rabbit-prince.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/the-rabbit-prince.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4BXo2a305RHmspMX": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/twisted-jack.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/twisted-jack.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/twisted-jack.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "syUXLdUsEDYgni5R": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/wrent-dicaspiron.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/wrent-dicaspiron.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/wrent-dicaspiron.webp",
+            "scale": 2
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "8eBXEszbl4gOHGdU": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/agents-of-edgewatch-bestiary/wynsal-starborn.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/wynsal-starborn.webp",
+          "scaleX": 2,
+          "scaleY": 2
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/agents-of-edgewatch-bestiary/wynsal-starborn.webp",
             "scale": 2
           }
         },
