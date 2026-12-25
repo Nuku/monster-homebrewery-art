@@ -10,7 +10,8 @@ A **Foundry VTT v14 (Pathfinder 2e)** art mapping module that adds **4,364** tra
 
 - **Full-Body Sheet Portraits**: Transparent `1024×1024` WebP character and monster art for actor sheets and the compendium browser.
 - **Foundry V14 Dynamic Token Ring Pop-Out Tokens**: Properly masked, `r = 2/3`-aligned subject textures (`ring.subject.texture` + per-actor `subjectScale`) so heads, horns, wings, and weapons break cleanly out of any Foundry Dynamic Token Ring while lower bodies stay tucked inside.
-- **Non-Destructive & Official-Pack Friendly**: Uses Foundry's native `compendiumArtMappings` and `tokenRingSubjectMappings` without modifying upstream compendiums, and focuses on packs outside Paizo's official Bestiaries / Monster Core token modules.
+- **Non-Destructive & Official-Pack Friendly**: Uses Foundry's native `compendiumArtMappings`, `tokenRingSubjectMappings`, and `galleryDatasheets` without modifying upstream compendiums, and focuses on packs outside Paizo's official Bestiaries / Monster Core token modules.
+- **Pathfinder Token Gallery Integration**: Registers both `Birreria dei Mostri Artwork` (474 entries) and `PF2e Core Bestiaries Artwork` (3,890 entries) into **Pathfinder Tokens: Character Gallery** (`pf2e-tokens-characters`) with filterable `category`, `ancestry`, `equipment`, `features`, and `special` tags.
 - **100% Coverage**:
   - **Birreria dei Mostri** (`monster-homebrewery.creatures`): **474 / 474 actors (100%)**
   - **Core PF2e Bestiaries**: **3,890 actors across 58 packs** — Lost Omens, Rulebooks, Adventure Paths, Standalone Adventures & One-Shots, and Pathfinder Society Seasons 1–7.
@@ -47,7 +48,7 @@ https://github.com/SolMayer/Birreria-dei-Mostri/releases/latest/download/module.
 
 ---
 
-## Coverage Summary (`v1.24.1`)
+## Coverage Summary (`v1.25.0`)
 
 | Category | Packs | Mapped Actors |
 | --- | ---: | ---: |
