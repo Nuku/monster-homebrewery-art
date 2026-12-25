@@ -82403,6 +82403,102 @@
           }
         }
       }
+    },
+    "XNHZFmrAQTcSYgKY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-5-bestiary/trained-beastmaster-cultist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/trained-beastmaster-cultist.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/trained-beastmaster-cultist.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MvXeEZ76Z83dZQcm": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-5-bestiary/trained-sharktopus-eidolon.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/trained-sharktopus-eidolon.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/trained-sharktopus-eidolon.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Hvrz7fywW7hmpYcJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-5-bestiary/trained-vulkariki-eidolon.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/trained-vulkariki-eidolon.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/trained-vulkariki-eidolon.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "IxxXcBWC9DeOmMxL": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-5-bestiary/trapmaster-tok.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/trapmaster-tok.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/trapmaster-tok.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
     }
   }
 }
