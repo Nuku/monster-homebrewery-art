@@ -86149,6 +86149,102 @@
           }
         }
       }
+    },
+    "wqJDAf89wSAdG0qy": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-3-bestiary/peryton-arctic.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/peryton-arctic.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/peryton-arctic.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ffzfTw9KfaJopkCx": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-3-bestiary/peryton-heretical.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/peryton-heretical.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/peryton-heretical.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "WpdOwEpoWwxrBUpF": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-3-bestiary/peryton-rifle-mutation.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/peryton-rifle-mutation.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/peryton-rifle-mutation.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Bpprw07yfbxqLdBp": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-3-bestiary/poltergeist-holy-hand.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/poltergeist-holy-hand.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/poltergeist-holy-hand.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
     }
   }
 }
