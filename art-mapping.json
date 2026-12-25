@@ -85477,6 +85477,102 @@
           }
         }
       }
+    },
+    "eiWWhTeR8QTLKptH": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-3-bestiary/lesser-animate-dream.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/lesser-animate-dream.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/lesser-animate-dream.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "olP1l0gi9qYFZtt2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-3-bestiary/lightweight-animated-armor.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/lightweight-animated-armor.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/lightweight-animated-armor.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "aICR8DJ80nD1rOM0": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-3-bestiary/living-landslide-pfs-3-11.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/living-landslide-pfs-3-11.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/living-landslide-pfs-3-11.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "qDpKFbhWgSWEEA00": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-3-bestiary/marcien-blakros-7-8.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/marcien-blakros-7-8.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/marcien-blakros-7-8.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
     }
   }
 }
