@@ -43,16 +43,25 @@ def remove_solid_background(
     w, h = rgba.size
     px = rgba.load()
 
-    # Estimate background RGB from border samples (median of 4 corners)
+    # Estimate background RGB from inset samples (avoiding 1-6px grid/divider lines on outer borders)
+    inset = max(6, min(w, h) // 64)
     samples = [
-        px[0, 0][:3],
-        px[w - 1, 0][:3],
-        px[0, h - 1][:3],
-        px[w - 1, h - 1][:3],
-        px[w // 2, 0][:3],
-        px[w // 2, h - 1][:3],
-        px[0, h // 2][:3],
-        px[w - 1, h // 2][:3],
+        px[inset, inset][:3],
+        px[w - 1 - inset, inset][:3],
+        px[inset, h - 1 - inset][:3],
+        px[w - 1 - inset, h - 1 - inset][:3],
+        px[w // 4, inset][:3],
+        px[w // 2, inset][:3],
+        px[(3 * w) // 4, inset][:3],
+        px[w // 4, h - 1 - inset][:3],
+        px[w // 2, h - 1 - inset][:3],
+        px[(3 * w) // 4, h - 1 - inset][:3],
+        px[inset, h // 4][:3],
+        px[inset, h // 2][:3],
+        px[inset, (3 * h) // 4][:3],
+        px[w - 1 - inset, h // 4][:3],
+        px[w - 1 - inset, h // 2][:3],
+        px[w - 1 - inset, (3 * h) // 4][:3],
     ]
     bg_r = sorted(s[0] for s in samples)[len(samples) // 2]
     bg_g = sorted(s[1] for s in samples)[len(samples) // 2]
@@ -77,12 +86,18 @@ def remove_solid_background(
             visited[idx] = 1
             q.append((x, y))
 
+    # Seed from outer borders AND an inset ring so thin 1-6px grid lines/frames cannot block flood-fill
+    seed_inset = max(4, min(w, h) // 128)
     for x in range(w):
         try_seed(x, 0)
         try_seed(x, h - 1)
+        try_seed(x, seed_inset)
+        try_seed(x, h - 1 - seed_inset)
     for y in range(h):
         try_seed(0, y)
         try_seed(w - 1, y)
+        try_seed(seed_inset, y)
+        try_seed(w - 1 - seed_inset, y)
 
     while q:
         x, y = q.popleft()
@@ -101,6 +116,24 @@ def remove_solid_background(
                             q.append((nx, ny))
         elif d <= tol_soft:
             bg_mask[idx] = 2
+
+    # Strip any thin border/grid-line artifacts sitting right outside removed background along the 4 edges
+    rim = seed_inset + 2
+    for x in range(w):
+        if bg_mask[rim * w + x] == 1:
+            for y in range(rim):
+                bg_mask[y * w + x] = 1
+        if bg_mask[(h - 1 - rim) * w + x] == 1:
+            for y in range(h - rim, h):
+                bg_mask[y * w + x] = 1
+    for y in range(h):
+        row = y * w
+        if bg_mask[row + rim] == 1:
+            for x in range(rim):
+                bg_mask[row + x] = 1
+        if bg_mask[row + (w - 1 - rim)] == 1:
+            for x in range(w - rim, w):
+                bg_mask[row + x] = 1
 
     # Also remove enclosed pure-background holes (e.g. gaps inside curved horns, arms, or wings)
     # Only target large flat regions matching the background closely so eyes/teeth/highlights stay intact.
