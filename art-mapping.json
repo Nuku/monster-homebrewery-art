@@ -91647,6 +91647,2576 @@
           }
         }
       }
+    },
+    "7w0gBYxl6kS9WYgl": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/strak-5-6.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/strak-5-6.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/strak-5-6.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ZzBtsGGjEvlqpiDq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/strak-7-8.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/strak-7-8.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/strak-7-8.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4DPuCgAisPyphiMN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/teflar.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/teflar.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/teflar.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "16NjM1igmVpNcleL": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/tewakam-nekotek-3-4.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/tewakam-nekotek-3-4.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/tewakam-nekotek-3-4.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "zNN1Af6Xx5Tmglcu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/tewakam-nekotek-5-6.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/tewakam-nekotek-5-6.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/tewakam-nekotek-5-6.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "iqGqGi066OvLdgKb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/the-saboteur-3-4.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/the-saboteur-3-4.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/the-saboteur-3-4.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "StqA0Lpk26G4Ux1l": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/the-saboteur-5-6.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/the-saboteur-5-6.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/the-saboteur-5-6.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6kRWSFIjPusy4d58": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/the-scholar-of-sorts-1-2.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/the-scholar-of-sorts-1-2.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/the-scholar-of-sorts-1-2.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JxJ3vbV7piLxZrJ9": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/the-scholar-of-sorts-3-4.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/the-scholar-of-sorts-3-4.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/the-scholar-of-sorts-3-4.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "1Hr2rWZf52nWnJ4t": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/tough-leaded-skeleton.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/tough-leaded-skeleton.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/tough-leaded-skeleton.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "iuHyixlsXUA4KJ9Q": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/tough-skeletal-reveler.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/tough-skeletal-reveler.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/tough-skeletal-reveler.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "hCZIkwJQQTMwdjfy": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/tough-small-opossum.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/tough-small-opossum.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/tough-small-opossum.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "iQprqoS2RXWPMAMQ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/twigjack-pfs-2-08.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/twigjack-pfs-2-08.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/twigjack-pfs-2-08.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "yEvWtmFxwVsNGjWh": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/unkillable-zombie-shambler.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/unkillable-zombie-shambler.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/unkillable-zombie-shambler.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "f4tnLJMEjq9IUMNZ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/urkhas-3-4.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/urkhas-3-4.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/urkhas-3-4.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "peEfisGfqzcCxaRf": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/urkhas-5-6.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/urkhas-5-6.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/urkhas-5-6.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "BSbqNkNSs5IMu6RO": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/usij-acolyte.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/usij-acolyte.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/usij-acolyte.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "NAUPuR7aWSQ6mBUs": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/usij-cultist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/usij-cultist.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/usij-cultist.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "X0HPqlpqFHqmB9Ni": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/valgomorus-1-2.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/valgomorus-1-2.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/valgomorus-1-2.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "aqfexx59fbDiR7RH": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/valgomorus-3-4.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/valgomorus-3-4.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/valgomorus-3-4.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "61jBzgd1NYLw4NC0": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/vermlek-centaur-3-4.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/vermlek-centaur-3-4.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/vermlek-centaur-3-4.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "zSuXInzH5E8rYNEl": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/vermlek-centaur-5-6.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/vermlek-centaur-5-6.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/vermlek-centaur-5-6.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "EVWVIc2zNT18kZ2T": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/weak-lion.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/weak-lion.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/weak-lion.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "mREQ0kbYYSYsYb4e": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/weak-mist-stalker.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/weak-mist-stalker.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/weak-mist-stalker.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "unfgNRDtbFivlOEJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/weak-mudwretch.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/weak-mudwretch.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/weak-mudwretch.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "nUweXdZmsMFLcEsM": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/weak-sea-devil-scout.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/weak-sea-devil-scout.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/weak-sea-devil-scout.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "BjJ5KAf1f3SeAesY": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/weakened-abyssal-fungi.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/weakened-abyssal-fungi.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/weakened-abyssal-fungi.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "FCs8aeSiwqnSyTMF": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/wind-malevolent-3-4.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/wind-malevolent-3-4.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/wind-malevolent-3-4.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "iEQyYzFBvgyD5yBy": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/wind-malevolent-5-6.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/wind-malevolent-5-6.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/wind-malevolent-5-6.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "2LcIG75RQoujanC9": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/wishbound-belker-5-6.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/wishbound-belker-5-6.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/wishbound-belker-5-6.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7rSEHlUPv6DLkAy1": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/wishbound-belker-7-8.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/wishbound-belker-7-8.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/wishbound-belker-7-8.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "wt2bOysQCOVDRGJu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/wishbound-mist-stalker-5-6.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/wishbound-mist-stalker-5-6.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/wishbound-mist-stalker-5-6.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "NMD2wE4GLfoS41IB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/wishbound-mist-stalker-7-8.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/wishbound-mist-stalker-7-8.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/wishbound-mist-stalker-7-8.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "SHmxvGZAPxkttd06": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/wounded-dragon-turtle-3-4.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/wounded-dragon-turtle-3-4.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/wounded-dragon-turtle-3-4.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "E0ShG9xKRN88vUdP": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/wounded-dragon-turtle-5-6.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/wounded-dragon-turtle-5-6.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/wounded-dragon-turtle-5-6.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "CmMK9sadwbxfBaYg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/yeth-warbeast.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/yeth-warbeast.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/yeth-warbeast.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "xRwAQ93HjGe59RvO": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/ygracix.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/ygracix.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/ygracix.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "M1mbQnk40lu1lxdr": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/young-ahuizotl.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/young-ahuizotl.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/young-ahuizotl.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "dXvAp2TjUxpE16nS": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-2-bestiary/zombie-grindylow.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/zombie-grindylow.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-2-bestiary/zombie-grindylow.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    }
+  },
+  "pf2e.pfs-season-6-bestiary": {
+    "8pwRaEdE6KOJtqME": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/acid-ooze.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/acid-ooze.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/acid-ooze.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "FD4aoeVkKq0vjTIK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/acid-oozelet.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/acid-oozelet.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/acid-oozelet.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "thscSKqSGJbbgPD2": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/adolescent-kirin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/adolescent-kirin.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/adolescent-kirin.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "yIHwP9U2C1iJnuf7": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/amalgam-ooze.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/amalgam-ooze.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/amalgam-ooze.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "T6eOv8LWQ2emr5fo": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/amriya.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/amriya.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/amriya.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "GMSsq8SWXQSyZogT": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/angry-chelaxian-adjutant.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/angry-chelaxian-adjutant.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/angry-chelaxian-adjutant.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "mpMbctpOEN2aZeS5": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/angry-mordant-spire-plunderer.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/angry-mordant-spire-plunderer.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/angry-mordant-spire-plunderer.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "88HAT2lHPAm8bWHC": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/animated-flame.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/animated-flame.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/animated-flame.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "21k3MmoFDjE0PAac": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/anxious-baby-scamp-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/anxious-baby-scamp-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/anxious-baby-scamp-swarm.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "FMv0dhiDvYJEZwrb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/arrogant-foroxicks.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/arrogant-foroxicks.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/arrogant-foroxicks.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "3E6bMrxNxfDF7vWr": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/ascending-xalreonshin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/ascending-xalreonshin.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/ascending-xalreonshin.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "N14qhRPMqnsM0ceO": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/aspis-associate.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/aspis-associate.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/aspis-associate.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "VqyUov2QqD82mWhZ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/auto-greeter.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/auto-greeter.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/auto-greeter.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "9SOVzDCIuCxrw0SP": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/averill-quint-1-2.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/averill-quint-1-2.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/averill-quint-1-2.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "q38KzSLeQCZyyGcL": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/averill-quint-3-4.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/averill-quint-3-4.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/averill-quint-3-4.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "X2kMJF6i22qJurvq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/averill-quint-5-6.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/averill-quint-5-6.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/averill-quint-5-6.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "gt3nDK7aWirEyshC": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/averill-quint-7-8.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/averill-quint-7-8.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/averill-quint-7-8.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "VlIiU3VbBE5Nugfw": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/azlanti-altered-lion-additional-head.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/azlanti-altered-lion-additional-head.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/azlanti-altered-lion-additional-head.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "FdyZQfDxEvO7MnJR": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/azlanti-altered-lion-additional-legs.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/azlanti-altered-lion-additional-legs.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/azlanti-altered-lion-additional-legs.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "I7TDVCaFyCewtz2U": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/azlanti-altered-lion-armor-plating.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/azlanti-altered-lion-armor-plating.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/azlanti-altered-lion-armor-plating.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ISimjXutJ21dMAef": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/azlanti-altered-lion-chameleon-fur.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/azlanti-altered-lion-chameleon-fur.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/azlanti-altered-lion-chameleon-fur.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "1sUmGns35zHA3nyu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/azlanti-altered-tiger-additional-head.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/azlanti-altered-tiger-additional-head.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/azlanti-altered-tiger-additional-head.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "qmn4OTfp1olFDDfR": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/azlanti-altered-tiger-additional-legs.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/azlanti-altered-tiger-additional-legs.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/azlanti-altered-tiger-additional-legs.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "b0QDFxRb41HUcG0C": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/azlanti-altered-tiger-armor-plating.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/azlanti-altered-tiger-armor-plating.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/azlanti-altered-tiger-armor-plating.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "MlCk8CjQzR1e1s5g": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/azlanti-altered-tiger-chameleon-fur.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/azlanti-altered-tiger-chameleon-fur.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/azlanti-altered-tiger-chameleon-fur.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JiRzzMQc1pyeK22C": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/baby-scamp-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/baby-scamp-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/baby-scamp-swarm.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "1wvqdMZwCF2ntdG6": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/barbed-stegosaurus.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/barbed-stegosaurus.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/barbed-stegosaurus.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "iDDdkl7Q4tKSaOk8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/big-carnival-bear.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/big-carnival-bear.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/big-carnival-bear.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "zPCvmyhQFzAG8xbD": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/big-katsu.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/big-katsu.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/big-katsu.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "JEaWYZM9W9wH0jLj": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/blood-elegecide-doom-demon.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/blood-elegecide-doom-demon.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/blood-elegecide-doom-demon.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "hIWGQg4qYQkU5lT7": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/blood-awakened-tree.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/blood-awakened-tree.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/blood-awakened-tree.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "1C7g3TZ5gnIS3mSK": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/blood-soaked-flytrap.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/blood-soaked-flytrap.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/blood-soaked-flytrap.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "5M7E6bf3IrkcXjiN": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/blooddrunk-wild-dog.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/blooddrunk-wild-dog.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/blooddrunk-wild-dog.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "r0vzF6pSDGQ44FvX": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/bloodsick-wild-dog.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/bloodsick-wild-dog.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/bloodsick-wild-dog.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "7I4Q7ine33rieFen": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/brain-guzzler.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/brain-guzzler.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/brain-guzzler.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Lt5GIrcYWixW0FaA": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/brain-guzzler-central-research.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/brain-guzzler-central-research.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/brain-guzzler-central-research.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "jlAAQiwWILw9VbdG": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/burning-silver-najid.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/burning-silver-najid.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/burning-silver-najid.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "DS1eimATKlj0Z2H5": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/cackling-skull.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/cackling-skull.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/cackling-skull.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "lIDNURqXggfoC4M4": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/captain-fraez.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/captain-fraez.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/captain-fraez.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "p6ScuVpuqhDJxNie": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/captain-pitros-nanaeil.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/captain-pitros-nanaeil.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/captain-pitros-nanaeil.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "iLEF7J09yI6zMkyt": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/carnival-bear.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/carnival-bear.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/carnival-bear.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "zj8zotvDTmsPTti7": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/champion-of-deskari.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/champion-of-deskari.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/champion-of-deskari.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "pRGyImVHPn1l2zZI": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/chelaxian-adjutant.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/chelaxian-adjutant.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/chelaxian-adjutant.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "UnViyhUqgZl0QPDi": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/chelaxian-assassin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/chelaxian-assassin.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/chelaxian-assassin.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "rhqyUuII5hZRY7SR": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/chelaxian-cleric.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/chelaxian-cleric.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/chelaxian-cleric.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "4FDC41jW5psjstWb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/chelaxian-devilcaster.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/chelaxian-devilcaster.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/chelaxian-devilcaster.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "l2hVUFGqqmGPzPIy": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/chelaxian-fighter.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/chelaxian-fighter.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/chelaxian-fighter.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "t3zxmaBdC2DBIPoE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/chelaxian-hierophant.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/chelaxian-hierophant.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/chelaxian-hierophant.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "eOYuuZz5EAnQ91zA": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/chelaxian-mage.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/chelaxian-mage.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/chelaxian-mage.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "3d6bixaJDeFwliue": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/chelaxian-rogue.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/chelaxian-rogue.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/chelaxian-rogue.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "pHKWW2XeJ2MwGQnJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/chelaxian-weaponmaster.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/chelaxian-weaponmaster.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/chelaxian-weaponmaster.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "agYSQuaxGkFQVBus": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/concentrated-congealed-magic.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/concentrated-congealed-magic.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/concentrated-congealed-magic.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "gjeL6QJBoniPAm4M": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/congealed-magic.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/congealed-magic.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/congealed-magic.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "GAfHs5qLHlTivX2j": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/cybernetic-zombie.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/cybernetic-zombie.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/cybernetic-zombie.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "fNCuPjbkZrkVxvUw": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/damned-gargarthezul.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/damned-gargarthezul.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/damned-gargarthezul.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "NWbyushzs5cK2MUs": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/damned-gargarthezul-captain-demon-pirate.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/damned-gargarthezul-captain-demon-pirate.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/damned-gargarthezul-captain-demon-pirate.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "O1fBhe8jHo27UZ5o": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/damned-greater-gargarthezul.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/damned-greater-gargarthezul.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/damned-greater-gargarthezul.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Kz35FBcrdy5ej0Lr": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/damned-vescavor-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/damned-vescavor-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/damned-vescavor-swarm.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "pUmN6dmK5lBLz7NS": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/deadly-champion-of-deskari.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/deadly-champion-of-deskari.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/deadly-champion-of-deskari.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "qGG1x7nAp6ueDZZC": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/decked-out-appraiser.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/decked-out-appraiser.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/decked-out-appraiser.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "CIpg1SEA4sibmZzb": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/decked-out-minister-jo.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/decked-out-minister-jo.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/decked-out-minister-jo.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "r49oNm9Uh5ArWH0A": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/deep-manifestation-of-nightmare.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/deep-manifestation-of-nightmare.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/deep-manifestation-of-nightmare.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "sasMJfCAbcQYz9mn": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/demonbred-bottlenose-dolphin.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/demonbred-bottlenose-dolphin.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/demonbred-bottlenose-dolphin.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "vcFcMU2RSaYdnbo0": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/demonic-ocean-drake.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/demonic-ocean-drake.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/demonic-ocean-drake.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "dCIHriuIvqhS1SDB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/demonic-river-drake.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/demonic-river-drake.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/demonic-river-drake.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "140xmHy6DP8rtpde": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/derakni.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/derakni.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/derakni.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "fI79wHAPC2yk22rQ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/deskari-locust-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/deskari-locust-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/deskari-locust-swarm.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "XGSqFbDTaJBb7rMe": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-6-bestiary/disillusioned-oloranvis-elvanna.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/disillusioned-oloranvis-elvanna.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-6-bestiary/disillusioned-oloranvis-elvanna.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
     }
   }
 }
