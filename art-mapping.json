@@ -80291,6 +80291,102 @@
           }
         }
       }
+    },
+    "dtEPbSLwgcGpzMb5": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-5-bestiary/experienced-bandit-leader.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/experienced-bandit-leader.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/experienced-bandit-leader.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "ojgI1Ze5pDqrGH5t": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-5-bestiary/experienced-cultist-of-sezelrian.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/experienced-cultist-of-sezelrian.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/experienced-cultist-of-sezelrian.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "fY2KwMmfdKUtkCvx": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-5-bestiary/experienced-goldmonger.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/experienced-goldmonger.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/experienced-goldmonger.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "I3moTdccfUwGK3oJ": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-5-bestiary/experienced-robbers.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/experienced-robbers.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/experienced-robbers.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
     }
   }
 }
