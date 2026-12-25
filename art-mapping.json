@@ -81059,6 +81059,102 @@
           }
         }
       }
+    },
+    "g8vmUHZ62eNlvhDu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-5-bestiary/lively-commodore-sticky-fingers.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/lively-commodore-sticky-fingers.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/lively-commodore-sticky-fingers.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "V5pKh6jxtdXLl1wE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-5-bestiary/locust-knight.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/locust-knight.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/locust-knight.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "30pCH1Bsl16UM1s4": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-5-bestiary/locust-swarm.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/locust-swarm.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/locust-swarm.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "l4fXYWBhDNM5FAyT": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-5-bestiary/mercenary-squad.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/mercenary-squad.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/mercenary-squad.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
     }
   }
 }
