@@ -78201,6 +78201,102 @@
           }
         }
       }
+    },
+    "IkS9AxSHCAPTYSoB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-4-bestiary/tsimaan.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-4-bestiary/tsimaan.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-4-bestiary/tsimaan.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "PKLIiMW0UMWYT6os": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-4-bestiary/ulfen-soldier.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-4-bestiary/ulfen-soldier.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-4-bestiary/ulfen-soldier.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "C9gWLpxJr4QKxP64": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-4-bestiary/undead-nathatel.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-4-bestiary/undead-nathatel.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-4-bestiary/undead-nathatel.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "nr6qCJkCLNAZh5ED": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-4-bestiary/undead-nathatel-7-8.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-4-bestiary/undead-nathatel-7-8.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-4-bestiary/undead-nathatel-7-8.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
     }
   }
 }
