@@ -80195,6 +80195,102 @@
           }
         }
       }
+    },
+    "gHzc6zocHNWzMsm4": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-5-bestiary/enraged-firmagor.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/enraged-firmagor.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/enraged-firmagor.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "P0R1Nsk9BOjQTaGE": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-5-bestiary/enraged-shurrizih.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/enraged-shurrizih.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/enraged-shurrizih.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "heoQC3T9m6CoHyrj": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-5-bestiary/entodemonologist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/entodemonologist.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/entodemonologist.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "Bxiaf72ErU7KNgpB": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-5-bestiary/exhausted-raja-rakshasa.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/exhausted-raja-rakshasa.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/exhausted-raja-rakshasa.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
     }
   }
 }
