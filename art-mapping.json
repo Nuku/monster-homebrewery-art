@@ -11458,14 +11458,14 @@
         "randomImg": false,
         "texture": {
           "src": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/ascendant-griffon.webp",
-          "scaleX": 2,
-          "scaleY": 2
+          "scaleX": 1.75,
+          "scaleY": 1.75
         },
         "ring": {
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/howl-of-the-wild-bestiary/ascendant-griffon.webp",
-            "scale": 2
+            "scale": 1.75
           }
         },
         "flags": {
@@ -60294,14 +60294,14 @@
         "randomImg": false,
         "texture": {
           "src": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/bloodshroud.webp",
-          "scaleX": 2,
-          "scaleY": 2
+          "scaleX": 1.75,
+          "scaleY": 1.75
         },
         "ring": {
           "enabled": true,
           "subject": {
             "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/blood-lords-bestiary/bloodshroud.webp",
-            "scale": 2
+            "scale": 1.75
           }
         },
         "flags": {
