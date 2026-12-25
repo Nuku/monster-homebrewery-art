@@ -84517,6 +84517,102 @@
           }
         }
       }
+    },
+    "LHEI3E4THLsz0rr0": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-3-bestiary/enduring-zombie-hulk.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/enduring-zombie-hulk.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/enduring-zombie-hulk.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "RCCGR5wlfGNPkkBy": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-3-bestiary/enraged-shrouded-bloodseeker.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/enraged-shrouded-bloodseeker.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/enraged-shrouded-bloodseeker.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "EiCWpQOwOlGnvWB8": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-3-bestiary/explosive-rat.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/explosive-rat.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/explosive-rat.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "OOHNMq2uOfnp8QCg": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-3-bestiary/fasiel-ibn-sazadin-1-2.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/fasiel-ibn-sazadin-1-2.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/fasiel-ibn-sazadin-1-2.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
     }
   }
 }
