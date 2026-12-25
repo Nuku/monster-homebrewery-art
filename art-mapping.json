@@ -85573,6 +85573,102 @@
           }
         }
       }
+    },
+    "PqawYWEK0iqvcBZj": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-3-bestiary/marcien-blakros-7-8-shadow-double.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/marcien-blakros-7-8-shadow-double.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/marcien-blakros-7-8-shadow-double.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "8tDDIvcinSurN8BF": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-3-bestiary/marcien-blakros-9-10.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/marcien-blakros-9-10.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/marcien-blakros-9-10.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "xVmDwoBxjKyCihYz": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-3-bestiary/marcien-blakros-9-10-shadow-double.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/marcien-blakros-9-10-shadow-double.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/marcien-blakros-9-10-shadow-double.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "83lyaQloNlS16sJu": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-3-bestiary/mature-arabuk.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/mature-arabuk.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/mature-arabuk.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
     }
   }
 }
