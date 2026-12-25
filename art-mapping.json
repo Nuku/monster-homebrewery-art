@@ -78947,6 +78947,102 @@
           }
         }
       }
+    },
+    "7Ve2GNNqbx0q4j23": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-5-bestiary/arrogant-entodemonologist.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/arrogant-entodemonologist.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/arrogant-entodemonologist.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "KCBvB2B1OzeJy2cq": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-5-bestiary/ashen-brimorak.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/ashen-brimorak.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/ashen-brimorak.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "byTExdYHVbLJKmKA": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-5-bestiary/asper-hajeri.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/asper-hajeri.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/asper-hajeri.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "6SDKAujYM3nP4iDC": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-5-bestiary/asper-hajeri-9-10.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/asper-hajeri-9-10.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-5-bestiary/asper-hajeri-9-10.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
     }
   }
 }
