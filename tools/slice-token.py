@@ -381,6 +381,7 @@ def build_dynamic_ring_subject(
         clipped_cells = 0
         kept_head_cells = 0
         clipped_rear_cells = 0
+        crown_clipped_cells = 0
 
         for gy0 in range(gh):
             row0 = gy0 * gw
@@ -393,6 +394,7 @@ def build_dynamic_ring_subject(
                 visited[idx0] = 1
                 touches_bot_exit = False
                 touches_top_or_upper_side = False
+                touches_crown = False
                 touches_rear_mid = False
                 max_y = gy0
                 sum_cx = 0.0
@@ -407,6 +409,8 @@ def build_dynamic_ring_subject(
                         touches_bot_exit = True
                     if y < gcy - gr_inner * 0.15:
                         touches_top_or_upper_side = True
+                    if y < gcy - gr_inner * 0.45 and abs((x + 0.5) - gcx) <= gr_inner * 0.85:
+                        touches_crown = True
                     if rear_side == "left" and (x + 0.5) < gcx - gr_inner * 0.65 and y > gcy - gr_inner * 0.10:
                         touches_rear_mid = True
                     elif rear_side == "right" and (x + 0.5) > gcx + gr_inner * 0.65 and y > gcy - gr_inner * 0.10:
@@ -419,7 +423,7 @@ def build_dynamic_ring_subject(
                                 q.append((nx, ny))
 
                 # Ignore tiny stray speckles outside the ring
-                if len(comp) < 6:
+                if len(comp) < 12:
                     continue
 
                 comp_mean_x = sum_cx / len(comp)
@@ -440,6 +444,11 @@ def build_dynamic_ring_subject(
                     kept_cells += len(comp)
                 else:
                     clipped_cells += len(comp)
+                    if touches_crown:
+                        crown_clipped_cells += sum(
+                            1 for cx0, cy0, _ in comp
+                            if cy0 < gcy - gr_inner * 0.35 and abs((cx0 + 0.5) - gcx) <= gr_inner * 0.90
+                        )
                     if is_rear_comp or touches_rear_mid:
                         clipped_rear_cells += len(comp)
 
@@ -449,20 +458,26 @@ def build_dynamic_ring_subject(
             "paste_x": paste_x,
             "paste_y": paste_y,
             "keep_ext": keep_ext,
+            "ext": ext,
             "kept_cells": kept_cells,
             "clipped_cells": clipped_cells,
             "kept_head_cells": kept_head_cells,
             "clipped_rear_cells": clipped_rear_cells,
+            "crown_clipped_cells": crown_clipped_cells,
             "inside_cells": inside_cells,
         }
 
     # Pass 1: standard placement
     best = _eval_placement(crop_fraction, zoom, x_shift, y_shift)
 
-    # Pass 2: if the creature wrapped around the lower ring (zero/tiny pop-out) or had nothing
-    # tucked behind the ring, detect which side the head is on and search nearby placements
-    # that tuck the bottom & rear side BEHIND the ring while letting the head side emerge OUT!
-    if (best["kept_cells"] < 55 or best["clipped_cells"] < 30) and x_shift == 0.0 and y_shift == 0.0:
+    # Pass 2: if the creature wrapped around the lower ring (zero/tiny pop-out, or head/crown
+    # was guillotined at the top of the ring!), search nearby placements that tuck the lower
+    # body cleanly inside the ring while letting the head/upper torso pop out intact.
+    if (
+        best["kept_cells"] < 55
+        or best["clipped_cells"] < 30
+        or best["crown_clipped_cells"] >= 18
+    ) and x_shift == 0.0 and y_shift == 0.0:
         head_side = _detect_head_side()
         rear_side = "right" if head_side == "left" else "left"
         xs_list = (0.0, 0.14, 0.26, -0.10) if head_side == "right" else (0.0, -0.14, -0.26, 0.10)
@@ -470,29 +485,59 @@ def build_dynamic_ring_subject(
         best_score = -1e9
         found = None
         ring_area = math.pi * gr_inner * gr_inner
-        for cf in (crop_fraction, 0.80, 0.90):
-            for z in (zoom, zoom * 0.90, zoom * 0.80):
-                for ys in (0.06, 0.14, 0.22, 0.30, -0.04):
-                    for xs in xs_list:
-                        cand = _eval_placement(cf, z, xs, ys, bot_y_frac=0.45, bot_x_frac=1.05, rear_side=rear_side)
-                        if cand["kept_head_cells"] < 80 or cand["clipped_cells"] < 350:
-                            continue
-                        fill_ratio = cand["inside_cells"] / ring_area
-                        if fill_ratio < 0.45:
-                            continue
-                        score = (
-                            min(cand["kept_head_cells"], 1800) * 1.2
-                            + min(cand["clipped_cells"], 2500) * 0.65
-                            + min(cand["clipped_rear_cells"], 1500) * 0.5
-                            + fill_ratio * 600.0
-                            + z * 350.0
-                            + (1.0 - cf) * 700.0
-                            - abs(xs) * 150.0
-                            - abs(ys) * 80.0
-                        )
-                        if score > best_score:
-                            best_score = score
-                            found = cand
+
+        # First try centered/gentle zoom-out placements specifically to un-clip the crown
+        if best["crown_clipped_cells"] >= 18:
+            for cf in (crop_fraction, 0.80, 0.88):
+                for z in (zoom * 0.92, zoom * 0.84, zoom * 0.76, zoom * 0.68):
+                    for ys in (0.0, 0.06, 0.12, 0.18, -0.05):
+                        for xs in (0.0, -0.08, 0.08):
+                            cand = _eval_placement(cf, z, xs, ys)
+                            if cand["crown_clipped_cells"] > 6:
+                                continue
+                            if cand["kept_cells"] < 40 or cand["clipped_cells"] < 40:
+                                continue
+                            fill_ratio = cand["inside_cells"] / ring_area
+                            if fill_ratio < 0.42:
+                                continue
+                            score = (
+                                min(cand["kept_head_cells"], 2200) * 1.4
+                                + min(cand["clipped_cells"], 2200) * 0.55
+                                + fill_ratio * 700.0
+                                + z * 500.0
+                                - abs(xs) * 200.0
+                                - abs(ys) * 120.0
+                            )
+                            if score > best_score:
+                                best_score = score
+                                found = cand
+
+        if found is None:
+            for cf in (crop_fraction, 0.80, 0.90):
+                for z in (zoom, zoom * 0.90, zoom * 0.80):
+                    for ys in (0.06, 0.14, 0.22, 0.30, -0.04):
+                        for xs in xs_list:
+                            cand = _eval_placement(cf, z, xs, ys, bot_y_frac=0.45, bot_x_frac=1.05, rear_side=rear_side)
+                            if cand["crown_clipped_cells"] > 12:
+                                continue
+                            if cand["kept_head_cells"] < 80 or cand["clipped_cells"] < 350:
+                                continue
+                            fill_ratio = cand["inside_cells"] / ring_area
+                            if fill_ratio < 0.45:
+                                continue
+                            score = (
+                                min(cand["kept_head_cells"], 1800) * 1.2
+                                + min(cand["clipped_cells"], 2500) * 0.65
+                                + min(cand["clipped_rear_cells"], 1500) * 0.5
+                                + fill_ratio * 600.0
+                                + z * 350.0
+                                + (1.0 - cf) * 700.0
+                                - abs(xs) * 150.0
+                                - abs(ys) * 80.0
+                            )
+                            if score > best_score:
+                                best_score = score
+                                found = cand
         if found is None:
             # Relaxed fallback for very compact/round creatures
             for cf in (0.80, 0.92):
@@ -500,6 +545,8 @@ def build_dynamic_ring_subject(
                     for ys in (0.10, 0.22, 0.34):
                         for xs in xs_list:
                             cand = _eval_placement(cf, z, xs, ys, bot_y_frac=0.45, bot_x_frac=1.05, rear_side=rear_side)
+                            if cand["crown_clipped_cells"] > 12:
+                                continue
                             if cand["kept_cells"] < 55 or cand["clipped_cells"] < 50:
                                 continue
                             score = min(cand["kept_cells"], 1200) + min(cand["clipped_cells"], 1200) + z * 300.0
@@ -508,6 +555,19 @@ def build_dynamic_ring_subject(
                                 found = cand
         if found is not None:
             best = found
+
+    # Safety net: if a very wide creature STILL bridges top-to-bottom around the ring,
+    # never guillotine the upper crown! Preserve all exterior pixels in the upper hemisphere
+    # (y < gcy - 0.10 * gr_inner) so the head/horns/wings always pop out cleanly.
+    if best["crown_clipped_cells"] >= 18:
+        ext_map = best["ext"]
+        keep_ext = best["keep_ext"]
+        cut_y = int(round(gcy - gr_inner * 0.05))
+        for gy in range(0, max(0, cut_y)):
+            row = gy * gw
+            for gx in range(gw):
+                if ext_map[row + gx]:
+                    keep_ext[row + gx] = 1
 
     scaled_full = cutout.resize((best["fw"], best["fh"]), Image.Resampling.LANCZOS)
     canvas = Image.new("RGBA", (size, size), (0, 0, 0, 0))
