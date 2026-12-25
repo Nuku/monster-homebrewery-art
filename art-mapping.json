@@ -85093,6 +85093,102 @@
           }
         }
       }
+    },
+    "HtrdSWlJzDf7dMOO": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-3-bestiary/hellbound-robber.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/hellbound-robber.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/hellbound-robber.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "p0RvcmcEe8zfoMkT": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-3-bestiary/hellbound-rogue.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/hellbound-rogue.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/hellbound-rogue.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "sfStaEmGGvXWftsn": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-3-bestiary/horrid-nightmare.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/horrid-nightmare.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/horrid-nightmare.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
+    },
+    "FmZ8bz1ItIzxuu1D": {
+      "actor": "modules/monster-homebrewery-art/art/portraits/pf2e/pfs-season-3-bestiary/iron-ring-bosun.webp",
+      "token": {
+        "randomImg": false,
+        "texture": {
+          "src": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/iron-ring-bosun.webp",
+          "scaleX": 1.75,
+          "scaleY": 1.75
+        },
+        "ring": {
+          "enabled": true,
+          "subject": {
+            "texture": "modules/monster-homebrewery-art/art/tokens/pf2e/pfs-season-3-bestiary/iron-ring-bosun.webp",
+            "scale": 1.75
+          }
+        },
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": false
+          }
+        }
+      }
     }
   }
 }
