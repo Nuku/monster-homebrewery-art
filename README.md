@@ -48,7 +48,7 @@ https://github.com/SolMayer/Birreria-dei-Mostri/releases/latest/download/module.
 
 ---
 
-## Coverage Summary (`v1.25.0`)
+## Coverage Summary (`v1.25.1`)
 
 | Category | Packs | Mapped Actors |
 | --- | ---: | ---: |
